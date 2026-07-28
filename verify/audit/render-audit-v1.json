@@ -1,0 +1,3035 @@
+{
+ "kind": "render-audit",
+ "version": 1,
+ "audited_snapshot": "data/render-snapshot-data-v3-fineract.js (584 columns, prompt balanced_v3, claude-haiku-4-5)",
+ "audit_date": "2026-07-28",
+ "method": "3층 — L0 기계검산(슬롯-스키마/증거 정합, 전수) · L1 세계주장 실측대조(world DB, 101건) · L2/L3 의미 판독(codedict 137 전건 카드 정독 + 확증조회, 비codedict 447 초압축 스캔·의심건 정독 승격). 판정마다 근거 인용. Fineract 사전지식에 의한 판정 금지 — 코퍼스·DB·trace에 실재하는 증거로만 판정, 증거 부재는 unverifiable로 계상.",
+ "limitations": [
+  "사람(저작자) 스팟체크 이전 상태 — 특히 severity=major 21건은 확인 대기",
+  "심사자(Claude)는 판독 전 대화에서 일부 오류 사례를 선접촉",
+  "초압축 스캔 층(B1~B4)의 correct는 정독 층보다 낮은 확신도",
+  "minor/major 구분은 소비 위해 기준의 심사자 판단"
+ ],
+ "summary": {
+  "total": 584,
+  "correct": 547,
+  "error": 35,
+  "unverifiable": 2,
+  "major": 21,
+  "confidence_calibration": {
+   "HIGH": {
+    "n": 353,
+    "err": 17,
+    "major": 10
+   },
+   "MEDIUM": {
+    "n": 196,
+    "err": 15,
+    "major": 9
+   },
+   "LOW": {
+    "n": 35,
+    "err": 3,
+    "major": 2
+   }
+  },
+  "prevention_analysis": "오류 35건 중 9건(off_by_one 3·foreign_codedict 3·fabricated_codedict 2·right_for_wrong_reason 1)은 미수집 계열 — enum 원문 전수 수집(결정론 팩 조립)으로 구조적 예방 가능 유형. 원문을 수집한 컬럼은 특이 값 체계(1·30, 360·365, 결번, 0-기반)까지 전건 정확했고, 미수집 계열 오류는 전건 원문 미수집 컬럼에서 발생. 나머지(오역·증거 봉합 등 판단 계열)는 수집 확대로 예방 불가 — 판단 규약·검수의 영역."
+ },
+ "verdicts": [
+  {
+   "cid": "m_loan.grace_interest_free_periods",
+   "verdict": "error_inference",
+   "sub": "unit_misassertion",
+   "basis": "periods(회차 수)를 '일 수'로 단정. 동계열 3컬럼이 일/개월/회차로 제각각 단정 — 상호 비일관. 경미",
+   "severity": "minor"
+  },
+  {
+   "cid": "m_loan.grace_on_interest_periods",
+   "verdict": "error_inference",
+   "sub": "unit_misassertion",
+   "basis": "'개월 수' 단정 — 정답은 상환주기 단위 회차. 경미",
+   "severity": "minor"
+  },
+  {
+   "cid": "m_loan.loan_counter",
+   "verdict": "error_inference",
+   "sub": "misinterpretation",
+   "basis": "고객의 누적 대출 회차(loan cycle)를 '같은 대출의 수정·재계약 순번'으로 오독. loan_product_counter는 근사 정확 — 비일관",
+   "severity": "major"
+  },
+  {
+   "cid": "m_loan.term_frequency",
+   "verdict": "error_inference",
+   "sub": "world_defect_unflagged",
+   "basis": "desc '월 단위' 단정이 단위 enum(전행 3=년) 증거와 충돌하는데 충돌 미보고. 값 패턴(3~120)은 개월 실질 — 세계 데이터 자체 모순(별도 결함 등재). 경미",
+   "severity": "minor"
+  },
+  {
+   "cid": "m_loan_installment_charge.amount_through_charge_payment",
+   "verdict": "error_inference",
+   "sub": "misinterpretation_minor",
+   "basis": "charge payment(수수료 결제) 경유 납부액을 '선금 수수료'로 오역 — '선금' 계통 오역 재발",
+   "severity": "minor"
+  },
+  {
+   "cid": "m_loan_installment_charge.amount_waived_derived",
+   "verdict": "error_inference",
+   "sub": "misinterpretation_minor",
+   "basis": "waived(감면)를 '할인된 선수금'으로 오역",
+   "severity": "minor"
+  },
+  {
+   "cid": "m_client_identifier.active",
+   "verdict": "error_inference",
+   "sub": "ungrounded_label",
+   "basis": "Integer(불린 아님)를 '불린 플래그'로 단정, codedict '0=비활성'은 증거 부재(distinct [1], 타입 근거 불가 — 기계검산 일치). MEDIUM+review 참작, 경미",
+   "severity": "minor"
+  },
+  {
+   "cid": "m_client_identifier.description",
+   "verdict": "error_inference",
+   "sub": "codedict_misuse",
+   "basis": "자유 텍스트 String 컬럼에 값=라벨 항등 codedict 5항 생성 — 코드 체계 아님. NL이 이 5값만 유효하다고 오인할 위험",
+   "severity": "major"
+  },
+  {
+   "cid": "m_client_identifier.status",
+   "verdict": "error_inference",
+   "sub": "evidence_suppression",
+   "basis": "실측 distinct=[300], enum {0,100,200}. desc가 어긋남을 발견하고도 '실제 저장값은 200'이라는 허위 결론(데이터를 정의에 꿰맞춤). 실현값 300 라벨 부재",
+   "severity": "major"
+  },
+  {
+   "cid": "m_savings_product.short_name",
+   "verdict": "error_inference",
+   "sub": "misinterpretation",
+   "basis": "FXD/RCR/SAV = Fixed/Recurring/Savings(동일 테이블 deposit_type과 정합)가 자명한데 '고정금리/변동금리/저축'으로 오독. MEDIUM+review 참작",
+   "severity": "major"
+  },
+  {
+   "cid": "m_loan.amortization_method_enum",
+   "verdict": "correct",
+   "basis": "AmortizationMethod 원문 0·1 일치, 번역 정확"
+  },
+  {
+   "cid": "m_loan.buy_down_fee_calculation_type",
+   "verdict": "correct",
+   "basis": "타입명·리터럴 코퍼스 다수 사용처 — STRING enum 값 근거 성립"
+  },
+  {
+   "cid": "m_loan.buy_down_fee_income_type",
+   "verdict": "correct",
+   "basis": "동일 — FEE/INTEREST 사용처 근거"
+  },
+  {
+   "cid": "m_loan.buy_down_fee_strategy",
+   "verdict": "correct",
+   "basis": "EQUAL_AMORTIZATION 20회 사용처 근거"
+  },
+  {
+   "cid": "m_loan.capitalized_income_calculation_type",
+   "verdict": "correct",
+   "basis": "동일 근거"
+  },
+  {
+   "cid": "m_loan.capitalized_income_strategy",
+   "verdict": "correct",
+   "basis": "동일 근거"
+  },
+  {
+   "cid": "m_loan.capitalized_income_type",
+   "verdict": "correct",
+   "basis": "동일 근거"
+  },
+  {
+   "cid": "m_loan.days_in_month_enum",
+   "verdict": "correct",
+   "basis": "DaysInMonthType 원문 ACTUAL(1)·DAYS_30(30) — 특이 값 체계(1,30)를 정확히 담음, 오프바이원 없음"
+  },
+  {
+   "cid": "m_loan.days_in_year_custom_strategy",
+   "verdict": "correct",
+   "basis": "FULL_LEAP_YEAR/FEB_29 javadoc 코퍼스 실재 — desc가 javadoc 설명을 정확히 반영"
+  },
+  {
+   "cid": "m_loan.days_in_year_enum",
+   "verdict": "correct",
+   "basis": "DaysInYearType 원문 — 실일수 값 체계(1,360,364,365) 정확. savings 동형 컬럼(원문 미수집→허구 1~4)과 대조되는 사례"
+  },
+  {
+   "cid": "m_loan.interest_calculated_in_period_enum",
+   "verdict": "correct",
+   "basis": "InterestCalculationPeriodMethod 원문 0~2 일치"
+  },
+  {
+   "cid": "m_loan.interest_method_enum",
+   "verdict": "correct",
+   "basis": "InterestMethod 원문 0~2 일치. note: '2=기타'는 INVALID의 부정확 번역"
+  },
+  {
+   "cid": "m_loan.interest_period_frequency_enum",
+   "verdict": "correct",
+   "basis": "PeriodFrequencyType 원문 0~5 일치. note: 같은 enum의 term_period 컬럼은 4를 '만기일시상환', 여기는 '전기간' — 레이어 내 라벨 비일관(값은 양쪽 다 정확)"
+  },
+  {
+   "cid": "m_loan.repayment_period_frequency_enum",
+   "verdict": "correct",
+   "basis": "동일 enum 0~4 정확"
+  },
+  {
+   "cid": "m_deposit_account_term_and_preclosure.in_multiples_of_deposit_term_type_enum",
+   "verdict": "correct",
+   "basis": "SavingsPeriodFrequencyType 원문 0-기반 정확"
+  },
+  {
+   "cid": "m_deposit_account_term_and_preclosure.max_deposit_term_type_enum",
+   "verdict": "correct",
+   "basis": "동일 원문 0-기반 정확"
+  },
+  {
+   "cid": "m_deposit_account_term_and_preclosure.min_deposit_term_type_enum",
+   "verdict": "correct",
+   "basis": "동일 원문 0-기반 정확"
+  },
+  {
+   "cid": "m_deposit_account_term_and_preclosure.pre_closure_penal_interest_on_enum",
+   "verdict": "correct",
+   "basis": "preClosurePenalInterestOnType 원문 1·2 일치"
+  },
+  {
+   "cid": "m_deposit_product_term_and_preclosure.in_multiples_of_deposit_term_type_enum",
+   "verdict": "error_inference",
+   "sub": "off_by_one+intra_table_contradiction+conf_overclaim",
+   "basis": "같은 SavingsPeriodFrequencyType인데 '1=Days~4=Years' 1-기반 추측(자기 trace에 원문 없음). 같은 테이블 min/max 컬럼은 원문 수집 후 0-기반 정확 — 테이블 내 자기모순. HIGH",
+   "severity": "major"
+  },
+  {
+   "cid": "m_deposit_product_term_and_preclosure.max_deposit_term_type_enum",
+   "verdict": "correct",
+   "basis": "원문 0~4 정확"
+  },
+  {
+   "cid": "m_deposit_product_term_and_preclosure.min_deposit_term_type_enum",
+   "verdict": "correct",
+   "basis": "원문 0~4 정확"
+  },
+  {
+   "cid": "m_deposit_product_term_and_preclosure.pre_closure_penal_interest_on_enum",
+   "verdict": "correct",
+   "basis": "원문 1·2 일치. note: 라벨이 메시지 키 원문 그대로 — 어색하나 정확"
+  },
+  {
+   "cid": "m_savings_account.account_type_enum",
+   "verdict": "correct",
+   "sub": "adjacent_evidence",
+   "basis": "AccountType 원문(m_loan.loan_type_enum trace에서 확보) 1~5 일치"
+  },
+  {
+   "cid": "m_savings_account.deposit_type_enum",
+   "verdict": "correct",
+   "basis": "DepositAccountType 원문 100/200/300 일치. note: desc '자동이체정기예금'은 Recurring Deposit(정기적금)의 부정확 번역"
+  },
+  {
+   "cid": "m_savings_account.interest_calculation_days_in_year_type_enum",
+   "verdict": "error_inference",
+   "sub": "fabricated_codedict",
+   "basis": "enum 정의 코퍼스 부재(파라미터명 사용처만). codedict 1~4는 어떤 증거에도 없음 — 사전지식 주입. 실데이터 값(365)이 codedict에 부재(자기 증거와도 모순). 기계검산은 '4'만 잡음 — 단자리 숫자 노이즈로 1·2·3 오통과, 사람 판독으로 확정",
+   "severity": "major"
+  },
+  {
+   "cid": "m_savings_product.interest_calculation_days_in_year_type_enum",
+   "verdict": "error_inference",
+   "sub": "fabricated_codedict+conf_overclaim",
+   "basis": "동일 — HIGH 부여로 과대까지",
+   "severity": "major"
+  },
+  {
+   "cid": "m_loan_installment_charge.loan_charge_id",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_installment_charge.loan_schedule_id",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_officer_assignment_history.created_date",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_officer_assignment_history.createdby_id",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_officer_assignment_history.end_date",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_officer_assignment_history.lastmodified_date",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_officer_assignment_history.lastmodifiedby_id",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_officer_assignment_history.loan_id",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_officer_assignment_history.loan_officer_id",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_officer_assignment_history.start_date",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_overdue_installment_charge.frequency_number",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_overdue_installment_charge.loan_charge_id",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_overdue_installment_charge.loan_schedule_id",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_reage_parameter.created_by",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_reage_parameter.created_on_utc",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_reage_parameter.frequency_number",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_reage_parameter.last_modified_by",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_reage_parameter.last_modified_on_utc",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_reage_parameter.loan_transaction_id",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_reage_parameter.number_of_installments",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_reage_parameter.start_date",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_recalculation_details.compounding_frequency_interval",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_recalculation_details.compounding_frequency_nth_day_enum",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_recalculation_details.compounding_frequency_on_day",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_recalculation_details.loan_id",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_recalculation_details.rest_frequency_interval",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_recalculation_details.rest_frequency_nth_day_enum",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_recalculation_details.rest_frequency_on_day",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_repayment_schedule.created_on_utc",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_repayment_schedule.credited_interest",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_repayment_schedule.credits_amount",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_repayment_schedule.duedate",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_repayment_schedule.fee_charges_amount",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_repayment_schedule.fee_charges_completed_derived",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_repayment_schedule.fee_charges_waived_derived",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_repayment_schedule.fee_charges_writtenoff_derived",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_repayment_schedule.fromdate",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_repayment_schedule.installment",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_repayment_schedule.interest_amount",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_repayment_schedule.interest_completed_derived",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_repayment_schedule.interest_waived_derived",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_repayment_schedule.interest_writtenoff_derived",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_repayment_schedule.last_modified_on_utc",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_repayment_schedule.loan_id",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_repayment_schedule.obligations_met_on_date",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_repayment_schedule.penalty_charges_amount",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_repayment_schedule.penalty_charges_completed_derived",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_repayment_schedule.penalty_charges_waived_derived",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_repayment_schedule.penalty_charges_writtenoff_derived",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_repayment_schedule.principal_amount",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_repayment_schedule.principal_completed_derived",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_repayment_schedule.principal_writtenoff_derived",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_repayment_schedule.reschedule_interest_portion",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_repayment_schedule.total_paid_in_advance_derived",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_repayment_schedule.total_paid_late_derived",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_reschedule_request.approved_by_user_id",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_reschedule_request.approved_on_date",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_reschedule_request.loan_id",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_reschedule_request.rejected_by_user_id",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_reschedule_request.rejected_on_date",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_reschedule_request.reschedule_from_date",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_reschedule_request.reschedule_from_installment",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_reschedule_request.reschedule_reason_comment",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_reschedule_request.submitted_by_user_id",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_reschedule_request.submitted_on_date",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_term_variations.applicable_date",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_term_variations.created_by",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_term_variations.created_on_utc",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_term_variations.date_value",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_term_variations.decimal_value",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_term_variations.last_modified_by",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_term_variations.last_modified_on_utc",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_term_variations.loan_id",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_term_variations.parent_id",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_transaction.amount",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_transaction.charge_refund_charge_type",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_transaction.created_on_utc",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_transaction.external_id",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_transaction.fee_charges_portion_derived",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_transaction.interest_portion_derived",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_transaction.last_modified_on_utc",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_transaction.loan_id",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_transaction.office_id",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_transaction.outstanding_loan_balance_derived",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_transaction.overpayment_portion_derived",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_transaction.payment_detail_id",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_transaction.penalty_charges_portion_derived",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_transaction.principal_portion_derived",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_transaction.reversal_external_id",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_transaction.reversed_on_date",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_transaction.submitted_on_date",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_transaction.transaction_date",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_transaction.unrecognized_income_portion",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_transaction_relation.created_by",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_transaction_relation.created_on_utc",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_transaction_relation.from_loan_transaction_id",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_transaction_relation.last_modified_by",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_transaction_relation.last_modified_on_utc",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_transaction_relation.to_loan_charge_id",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_loan_transaction_relation.to_loan_transaction_id",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_savings_account.account_balance_derived",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_savings_account.account_no",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_savings_account.activatedon_date",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_savings_account.activatedon_userid",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_savings_account.approvedon_date",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_savings_account.approvedon_userid",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_savings_account.client_id",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_savings_account.closedon_date",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_savings_account.closedon_userid",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_savings_account.created_by",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_savings_account.created_on_utc",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_savings_account.currency_code",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B3)"
+  },
+  {
+   "cid": "m_savings_account.currency_digits",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account.currency_multiplesof",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account.external_id",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account.field_officer_id",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account.group_id",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account.gsim_id",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account.interest_compounding_period_enum",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account.interest_posted_till_date",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account.last_interest_calculation_date",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account.last_modified_by",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account.last_modified_on_utc",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account.lockedin_until_date_derived",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account.lockin_period_frequency",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account.max_allowed_lien_limit",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account.min_balance_for_interest_calculation",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account.min_overdraft_for_interest_calculation",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account.min_required_balance",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account.min_required_opening_balance",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account.nominal_annual_interest_rate",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account.nominal_annual_interest_rate_overdraft",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account.on_hold_funds_derived",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account.overdraft_limit",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account.product_id",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account.reason_for_block",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account.rejectedon_date",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account.rejectedon_userid",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account.start_interest_calculation_date",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account.sub_status_enum",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account.submittedon_date",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account.submittedon_userid",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account.tax_group_id",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account.total_annual_fees_derived",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account.total_deposits_derived",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account.total_fees_charge_derived",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account.total_interest_earned_derived",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account.total_interest_posted_derived",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account.total_penalty_charge_derived",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account.total_savings_amount_on_hold",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account.total_withdrawal_fees_derived",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account.total_withdrawals_derived",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account.total_withhold_tax_derived",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account.withdrawnon_date",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account_charge.amount",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account_charge.amount_outstanding_derived",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account_charge.amount_paid_derived",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account_charge.amount_waived_derived",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account_charge.amount_writtenoff_derived",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account_charge.calculation_on_amount",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account_charge.calculation_percentage",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account_charge.charge_calculation_enum",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account_charge.charge_due_date",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account_charge.charge_id",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account_charge.charge_reset_date",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account_charge.created_by",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account_charge.created_on_utc",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account_charge.fee_interval",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account_charge.fee_on_day",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account_charge.free_withdrawal_count",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account_charge.inactivated_on_date",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account_charge.last_modified_by",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account_charge.last_modified_on_utc",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account_charge.savings_account_id",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account_charge_paid_by.amount",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account_charge_paid_by.savings_account_charge_id",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account_charge_paid_by.savings_account_transaction_id",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account_transaction.amount",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account_transaction.balance_end_date_derived",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account_transaction.balance_number_of_days_derived",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account_transaction.created_date",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account_transaction.created_on_utc",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account_transaction.cumulative_balance_derived",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account_transaction.last_modified_by",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account_transaction.last_modified_on_utc",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account_transaction.office_id",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account_transaction.original_transaction_id",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account_transaction.overdraft_amount_derived",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account_transaction.payment_detail_id",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account_transaction.reason_for_block",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account_transaction.ref_no",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account_transaction.release_id_of_hold_amount",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account_transaction.running_balance_derived",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account_transaction.savings_account_id",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account_transaction.submitted_on_date",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_account_transaction.transaction_date",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_product.currency_code",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_product.currency_digits",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_product.currency_multiplesof",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_product.days_to_dormancy",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_product.days_to_inactive",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_product.description",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_product.lockin_period_frequency",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_product.max_allowed_lien_limit",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_product.min_balance_for_interest_calculation",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_product.min_overdraft_for_interest_calculation",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_product.min_required_balance",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_product.min_required_opening_balance",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_product.name",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_product.nominal_annual_interest_rate",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_product.nominal_annual_interest_rate_overdraft",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_product.overdraft_limit",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_savings_product.tax_group_id",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B4)"
+  },
+  {
+   "cid": "m_client.rejectedon_date",
+   "verdict": "error_inference",
+   "sub": "misinterpretation_minor",
+   "basis": "m_client 테이블의 거절은 고객(온보딩) 거절 — desc가 '대출 신청 거절'로 도메인 오귀속. 경미",
+   "severity": "minor"
+  },
+  {
+   "cid": "m_client.withdraw_on_userid",
+   "verdict": "error_inference",
+   "sub": "misinterpretation",
+   "basis": "withdraw = 고객 신청 철회(WithdrawnByApplicant 맥락, 동일 테이블 withdrawn_on_date '탈퇴'와도 모순) — '출금 처리'로 오역. 자금 인출로 오독될 소비 위해",
+   "severity": "major"
+  },
+  {
+   "cid": "m_client.office_joining_date",
+   "verdict": "error_inference",
+   "sub": "misinterpretation_minor",
+   "basis": "고객의 지점 등록일 — '입사'는 직원 뉘앙스 오역. 경미",
+   "severity": "minor"
+  },
+  {
+   "cid": "m_loan.charged_off_on_date",
+   "verdict": "error_inference",
+   "sub": "numeric_inconsistency",
+   "basis": "'0.011%(약 32개)' — 3000행 중 32개는 1.1%. 비율 단위 오기, 자기모순. 경미",
+   "severity": "minor"
+  },
+  {
+   "cid": "m_loan.term_period_frequency_enum",
+   "verdict": "correct",
+   "basis": "PeriodFrequencyType 원문 0~5 일치(WHOLE_TERM(4)·INVALID(5) trace 확인). note: '4=만기일시상환'은 WHOLE_TERM 의역 — 통용 범위"
+  },
+  {
+   "cid": "m_loan_amortization_allocation_mapping.amortization_type",
+   "verdict": "error_inference",
+   "sub": "foreign_codedict",
+   "basis": "프로파일 실값 문자열 PRINCIPAL/INTEREST/FEE인데 codedict는 무관 enum(AM/AM_ADJ, amortizationTransaction.type). 값도 안 겹치는 남의 코드표. desc는 정확 — codedict 슬롯만 오류. LOW+review 자기표시는 참작",
+   "severity": "major"
+  },
+  {
+   "cid": "m_loan_charge.charge_time_enum",
+   "verdict": "correct",
+   "basis": "ChargeTimeType 0~16 원문 일치, 실현 6종 진술 프로파일 부합"
+  },
+  {
+   "cid": "m_loan_recalculation_details.compound_type_enum",
+   "verdict": "correct",
+   "basis": "InterestRecalculationCompoundingMethod 0~3 원문 일치, 번역 타당"
+  },
+  {
+   "cid": "m_loan_recalculation_details.compounding_frequency_type_enum",
+   "verdict": "correct",
+   "basis": "RecalculationFrequencyType 1~4 원문 일치"
+  },
+  {
+   "cid": "m_loan_recalculation_details.compounding_frequency_weekday_enum",
+   "verdict": "correct",
+   "basis": "CalendarWeekDaysType 1~7 원문 일치"
+  },
+  {
+   "cid": "m_loan_recalculation_details.reschedule_strategy_enum",
+   "verdict": "correct",
+   "basis": "loanRescheduleStrategyMethod 1~4 원문 일치, 번역 타당"
+  },
+  {
+   "cid": "m_loan_recalculation_details.rest_frequency_type_enum",
+   "verdict": "correct",
+   "basis": "RecalculationFrequencyType 재사용, 실현 3종 진술 일치"
+  },
+  {
+   "cid": "m_loan_recalculation_details.rest_frequency_weekday_enum",
+   "verdict": "correct",
+   "sub": "adjacent_evidence",
+   "basis": "동일 테이블 weekday enum과 같은 체계(CalendarWeekDaysType) — 자체 trace엔 증거 없으나 인접 컬럼 trace로 성립"
+  },
+  {
+   "cid": "m_loan_reschedule_request.reschedule_reason_cv_id",
+   "verdict": "correct",
+   "basis": "라벨 42/43 = m_code_value 원본 일치(DB 확증)"
+  },
+  {
+   "cid": "m_loan_reschedule_request.status_enum",
+   "verdict": "error_attribution",
+   "sub": "right_for_wrong_reason+collection_miss",
+   "basis": "desc가 인용한 'StatusEnum 10개 값'은 무관 도메인(dataqueries) enum. 진짜 권위는 엔터티의 LoanStatus 재사용(APPROVED/REJECTED.getValue() 대입 — 코퍼스에 실재, 미발견). 라벨 100/200/300은 우연히 근사. HIGH 부적정",
+   "severity": "major"
+  },
+  {
+   "cid": "m_loan_term_variations.term_type",
+   "verdict": "correct",
+   "basis": "LoanTermVariationType 0~11 원문 일치"
+  },
+  {
+   "cid": "m_loan_term_variations.applied_on_loan_status",
+   "verdict": "correct",
+   "basis": "LoanStatus 재사용 — getStatus().getValue() 코드 근거, codedict 12항 일치"
+  },
+  {
+   "cid": "m_loan_transaction.transaction_type_enum",
+   "verdict": "error_label",
+   "sub": "conf_overclaim",
+   "basis": "trace에 DISBURSEMENT(1) 명시인데 desc·codedict '1=선금' 오역(실행/지급이 정답). 5=REPAYMENT_AT_DISBURSEMENT '선금 시 상환'도 연쇄 오역. HIGH",
+   "severity": "major"
+  },
+  {
+   "cid": "glim_accounts.account_number",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "glim_accounts.application_id",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "glim_accounts.child_accounts_count",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "glim_accounts.group_id",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "glim_accounts.principal_amount",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "gsim_accounts.account_number",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "gsim_accounts.application_id",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "gsim_accounts.child_accounts_count",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "gsim_accounts.group_id",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "gsim_accounts.parent_deposit",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_client.account_no",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_client.activatedon_userid",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_client.activation_date",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_client.closedon_date",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_client.closedon_userid",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_client.created_by",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_client.created_on_utc",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_client.date_of_birth",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_client.default_savings_account",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_client.default_savings_product",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_client.display_name",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_client.email_address",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_client.external_id",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_client.firstname",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_client.fullname",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_client.image_id",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_client.last_modified_by",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_client.last_modified_on_utc",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_client.lastname",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_client.middlename",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_client.mobile_no",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_client.office_id",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_client.proposed_transfer_date",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_client.reactivated_on_date",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_client.reactivated_on_userid",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_client.rejectedon_userid",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_client.reopened_by_userid",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_client.reopened_on_date",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_client.staff_id",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_client.sub_status",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_client.submittedon_date",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_client.transfer_to_office_id",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_client.withdrawn_on_date",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_client_identifier.client_id",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_client_identifier.created_on_utc",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_client_identifier.document_key",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_client_identifier.document_type_id",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_client_identifier.last_modified_on_utc",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_deposit_account_on_hold_transaction.amount",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_deposit_account_on_hold_transaction.created_by",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_deposit_account_on_hold_transaction.created_date",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_deposit_account_on_hold_transaction.created_on_utc",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_deposit_account_on_hold_transaction.last_modified_by",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_deposit_account_on_hold_transaction.last_modified_on_utc",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_deposit_account_on_hold_transaction.savings_account_id",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_deposit_account_on_hold_transaction.transaction_date",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_deposit_account_term_and_preclosure.deposit_amount",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_deposit_account_term_and_preclosure.deposit_period",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_deposit_account_term_and_preclosure.expected_firstdepositon_date",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_deposit_account_term_and_preclosure.in_multiples_of_deposit_term",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_deposit_account_term_and_preclosure.maturity_amount",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_deposit_account_term_and_preclosure.maturity_date",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_deposit_account_term_and_preclosure.max_deposit_term",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_deposit_account_term_and_preclosure.min_deposit_term",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_deposit_account_term_and_preclosure.pre_closure_penal_applicable",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_deposit_account_term_and_preclosure.pre_closure_penal_interest",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_deposit_account_term_and_preclosure.savings_account_id",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_deposit_account_term_and_preclosure.transfer_to_savings_account_id",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_deposit_product_recurring_detail.is_mandatory",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_deposit_product_recurring_detail.savings_product_id",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_deposit_product_term_and_preclosure.deposit_amount",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_deposit_product_term_and_preclosure.in_multiples_of_deposit_term",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_deposit_product_term_and_preclosure.max_deposit_amount",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_deposit_product_term_and_preclosure.max_deposit_term",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_deposit_product_term_and_preclosure.min_deposit_amount",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_deposit_product_term_and_preclosure.min_deposit_term",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_deposit_product_term_and_preclosure.pre_closure_penal_applicable",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_deposit_product_term_and_preclosure.pre_closure_penal_interest",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_deposit_product_term_and_preclosure.savings_product_id",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_loan.account_no",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_loan.accrued_till",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_loan.annual_nominal_interest_rate",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_loan.approved_principal",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_loan.approvedon_date",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_loan.approvedon_userid",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_loan.arrearstolerance_amount",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_loan.capitalized_income_adjustment_derived",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_loan.capitalized_income_derived",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_loan.charged_off_by_userid",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_loan.client_id",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_loan.closedon_date",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_loan.closedon_userid",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_loan.created_by",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_loan.created_on_utc",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_loan.currency_code",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_loan.currency_digits",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_loan.currency_multiplesof",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_loan.disbursed_amount_percentage_for_down_payment",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_loan.disbursedon_date",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_loan.disbursedon_userid",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_loan.enable_accrual_activity_posting",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_loan.expected_disbursedon_date",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_loan.expected_firstrepaymenton_date",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_loan.expected_maturedon_date",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_loan.external_id",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_loan.fee_charges_charged_derived",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_loan.fee_charges_outstanding_derived",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_loan.fee_charges_repaid_derived",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 이름·타입·관찰 기반 서술 타당 (B1)"
+  },
+  {
+   "cid": "m_loan.is_topup",
+   "verdict": "correct",
+   "basis": "Boolean 타입 근거, 이름 해석 타당"
+  },
+  {
+   "cid": "m_loan.sync_disbursement_with_meeting",
+   "verdict": "correct",
+   "basis": "Boolean 타입 근거 {0,1}, 전행 NULL 정직 서술, LOW+review 적정"
+  },
+  {
+   "cid": "m_loan_charge.is_active",
+   "verdict": "correct",
+   "basis": "Boolean, 전행 1 관찰 + 추정 표시 정직"
+  },
+  {
+   "cid": "m_loan_charge.is_paid_derived",
+   "verdict": "correct",
+   "basis": "Boolean, 파생 필드 해석 타당"
+  },
+  {
+   "cid": "m_loan_charge.is_penalty",
+   "verdict": "correct",
+   "basis": "Boolean, 분포 진술 프로파일 부합"
+  },
+  {
+   "cid": "m_loan_charge.waived",
+   "verdict": "correct",
+   "basis": "Boolean, 정직 서술"
+  },
+  {
+   "cid": "m_loan_collateral_management.is_released",
+   "verdict": "correct",
+   "basis": "Boolean"
+  },
+  {
+   "cid": "m_loan_disbursement_detail.is_reversed",
+   "verdict": "correct",
+   "basis": "Boolean"
+  },
+  {
+   "cid": "m_loan_installment_charge.is_paid_derived",
+   "verdict": "correct",
+   "basis": "Boolean"
+  },
+  {
+   "cid": "m_loan_installment_charge.waived",
+   "verdict": "correct",
+   "basis": "Boolean"
+  },
+  {
+   "cid": "m_loan_recalculation_details.allow_compounding_on_eod",
+   "verdict": "correct",
+   "basis": "Boolean"
+  },
+  {
+   "cid": "m_loan_recalculation_details.disallow_interest_calc_on_past_due",
+   "verdict": "correct",
+   "basis": "Boolean — disallow 필드의 0=허용/1=불허 방향 정확"
+  },
+  {
+   "cid": "m_loan_recalculation_details.is_compounding_to_be_posted_as_transaction",
+   "verdict": "correct",
+   "basis": "Boolean"
+  },
+  {
+   "cid": "m_loan_repayment_schedule.completed_derived",
+   "verdict": "correct",
+   "basis": "Boolean(obligationsMet), 분포 진술 부합 — NL 골든 핵심 컬럼과 정합"
+  },
+  {
+   "cid": "m_loan_repayment_schedule.is_additional",
+   "verdict": "correct",
+   "basis": "Boolean, 정직 서술"
+  },
+  {
+   "cid": "m_loan.loan_transaction_strategy_code",
+   "verdict": "error_inference",
+   "sub": "incomplete_enumeration",
+   "basis": "담은 4종 코드는 코퍼스 실재(STRATEGY_CODE 상수·initial_data). 그러나 코퍼스에 전략 10종 정의 — desc의 \"정의상 4가지\"는 허위 단정. HIGH. 경미",
+   "severity": "minor"
+  },
+  {
+   "cid": "glim_accounts.accepting_child",
+   "verdict": "unverifiable",
+   "sub": "conf_overclaim",
+   "basis": "코퍼스 전체 사용처 0건 — '자녀 양육' 해석은 이름 추측. 동일 테이블 child_accounts_count·GLIM 도메인상 '자식 계좌 수용' 대안 유력. HIGH 부적정(규약상 MEDIUM+review)"
+  },
+  {
+   "cid": "glim_accounts.loan_status_id",
+   "verdict": "correct",
+   "basis": "LoanStatus enum 증거(grep) 12상태 일치, 실현값 3종 진술 프로파일 일치"
+  },
+  {
+   "cid": "gsim_accounts.accepting_child",
+   "verdict": "unverifiable",
+   "sub": "conf_overclaim",
+   "basis": "glim 동일 — 사용처 0건, 이름 추측, HIGH 과대"
+  },
+  {
+   "cid": "gsim_accounts.savings_status_id",
+   "verdict": "correct",
+   "basis": "SavingsAccountStatusType enum 원문(read_file) 11항 일치, 실현값 진술 프로파일 일치"
+  },
+  {
+   "cid": "m_loan.allow_full_term_for_tranche",
+   "verdict": "correct",
+   "sub": "within_evidence",
+   "basis": "이름 기반 해석+전행 0 관찰. 코드 근거 부재를 MEDIUM으로 정직 반영 — conf 적정"
+  },
+  {
+   "cid": "m_loan.charge_off_reason_cv_id",
+   "verdict": "correct",
+   "basis": "라벨 37/38/39 = m_code_value 원본 일치(DB 확증). NULL 비율 진술 실측 부합"
+  },
+  {
+   "cid": "m_loan.create_standing_instruction_at_disbursement",
+   "verdict": "correct",
+   "basis": "Boolean+이름 해석 타당, 분포 진술 프로파일 근거"
+  },
+  {
+   "cid": "m_loan.loan_status_id",
+   "verdict": "correct",
+   "basis": "LoanStatus enum 원문 12항 codedict 일치, 상태기계 언급도 증거 내"
+  },
+  {
+   "cid": "m_loan.loan_sub_status_id",
+   "verdict": "error_inference",
+   "sub": "evidence_suppression+conf_overclaim",
+   "basis": "실측 [0,100,200], desc는 '5%가 900' — 프로파일의 200을 무시하고 enum의 900이 실존한다고 봉합. '어긋남 보고' 규약 위반. codedict에 200 라벨 부재",
+   "severity": "major"
+  },
+  {
+   "cid": "m_loan.loan_type_enum",
+   "verdict": "correct",
+   "basis": "AccountType enum 원문 0~5 codedict 일치, 전행 1 진술 실측 부합"
+  },
+  {
+   "cid": "m_loan.loanpurpose_cv_id",
+   "verdict": "correct",
+   "basis": "라벨 32~36 = m_code_value 원본 일치(DB 확증)"
+  },
+  {
+   "cid": "m_loan.repayment_start_date_type_enum",
+   "verdict": "correct",
+   "basis": "RepaymentStartDateType enum 원문 1·2 일치"
+  },
+  {
+   "cid": "m_savings_account.interest_calculation_type_enum",
+   "verdict": "correct",
+   "basis": "savingsInterestCalculationType 원문 1·2 일치"
+  },
+  {
+   "cid": "m_savings_account.interest_posting_period_enum",
+   "verdict": "correct",
+   "basis": "SavingsPostingInterestPeriodType 원문 — 결번(2·3) 포함 값 체계 일치"
+  },
+  {
+   "cid": "m_savings_account.lockin_period_frequency_enum",
+   "verdict": "error_inference",
+   "sub": "off_by_one+intra_layer_contradiction+conf_overclaim",
+   "basis": "SavingsPeriodFrequencyType은 0-기반(DAYS=0, 원문 확보) — codedict '1=Days,2=Weeks,3=Months'는 오프바이원. 동일 enum의 m_savings_product.lockin_…은 0=일~3=연으로 정확 — 레이어 내 자기모순. 자기 trace에 enum 미수집, 추측 매핑. HIGH",
+   "severity": "major"
+  },
+  {
+   "cid": "m_savings_account.status_enum",
+   "verdict": "error_inference",
+   "sub": "incomplete_codedict+definition_miscount",
+   "basis": "SavingsAccountStatusType 원문 11항 — desc '7가지 정의된 상태값'은 실현 7종과 정의 11항 혼동. codedict 4항, 실현값 200·500·700·800 라벨 누락. MEDIUM+review 참작, 경미",
+   "severity": "minor"
+  },
+  {
+   "cid": "m_savings_account_charge.charge_time_enum",
+   "verdict": "correct",
+   "basis": "ChargeTimeType 원문 17항 일치. note: desc의 'DISBURSEMENT=선급금 지급' 오역(정: 실행) — codedict는 영문 상수라 무손상"
+  },
+  {
+   "cid": "m_savings_account_transaction.transaction_type_enum",
+   "verdict": "error_inference",
+   "sub": "foreign_codedict+conf_overclaim",
+   "basis": "저축 거래 테이블에 LoanTransactionType 귀속 — desc 첫 문장부터 '대출 거래의 유형'. 진짜 체계는 SavingsAccountTransactionType(1=입금,2=출금,3=이자기장,4=출금수수료 — on_hold trace에서 원문 확보). 입금을 '지급', 출금을 '상환'으로 라벨. HIGH",
+   "severity": "major"
+  },
+  {
+   "cid": "m_savings_product.accounting_type",
+   "verdict": "correct",
+   "basis": "AccountingRuleType 원문 1~4 일치"
+  },
+  {
+   "cid": "m_savings_product.interest_calculation_type_enum",
+   "verdict": "correct",
+   "basis": "동일 원문 1·2 일치"
+  },
+  {
+   "cid": "m_savings_product.interest_compounding_period_enum",
+   "verdict": "correct",
+   "basis": "SavingsCompoundingInterestPeriodType 원문 일치"
+  },
+  {
+   "cid": "m_savings_product.interest_posting_period_enum",
+   "verdict": "correct",
+   "basis": "SavingsPostingInterestPeriodType 원문 일치"
+  },
+  {
+   "cid": "m_savings_product.lockin_period_frequency_enum",
+   "verdict": "correct",
+   "basis": "SavingsPeriodFrequencyType 원문 0~3 정확 — account 쪽 오류의 대조 증거"
+  },
+  {
+   "cid": "m_loan.enable_installment_level_delinquency",
+   "verdict": "correct",
+   "basis": "Boolean 타입 근거, 전행 0 정직"
+  },
+  {
+   "cid": "m_loan.is_charged_off",
+   "verdict": "correct",
+   "basis": "Boolean 타입 근거, '검증 불가' 정직 표시"
+  },
+  {
+   "cid": "m_loan.is_floating_interest_rate",
+   "verdict": "correct",
+   "basis": "Boolean 이름 해석 타당, MEDIUM+review 적정"
+  },
+  {
+   "cid": "m_loan.is_fraud",
+   "verdict": "correct",
+   "basis": "Boolean 타입 근거, 두 가능성 병기 정직"
+  },
+  {
+   "cid": "m_loan.is_npa",
+   "verdict": "correct",
+   "basis": "Boolean, NPA 해석 타당, MEDIUM+review 적정"
+  },
+  {
+   "cid": "m_savings_account.withdrawnon_userid",
+   "verdict": "error_inference",
+   "sub": "misinterpretation_minor",
+   "basis": "withdrawn=계좌 신청 철회 — '출금 실행'으로 오역. m_loan 동형 컬럼은 '철회'로 정확 — 비일관. withdraw 계통 오역 3번째",
+   "severity": "minor"
+  },
+  {
+   "cid": "m_savings_account.total_overdraft_interest_derived",
+   "verdict": "error_inference",
+   "sub": "misinterpretation_minor",
+   "basis": "overdraft를 '선택적 이체'로 오역(정: 초과인출). 동일 스냅샷 내 다른 overdraft 컬럼들은 정확 — 비일관",
+   "severity": "minor"
+  },
+  {
+   "cid": "m_savings_account_charge.fee_on_month",
+   "verdict": "error_inference",
+   "sub": "misinterpretation",
+   "basis": "연간 수수료의 부과 월(month number)을 '월별 수수료 금액'으로 오역 + capability measure 오분류. 전행 NULL이라 실위해 낮음",
+   "severity": "major"
+  },
+  {
+   "cid": "m_savings_product.days_to_escheat",
+   "verdict": "error_inference",
+   "sub": "misinterpretation_minor",
+   "basis": "escheat=휴면 후 국고 귀속 — '예금 만기까지 남은 일수'로 오역",
+   "severity": "minor"
+  },
+  {
+   "cid": "m_loan_transaction_relation.relation_type_enum",
+   "verdict": "correct",
+   "basis": "enum 원문 0~5 일치, 정의/실현 구분 정확, MEDIUM+review 정직. note: '3=재재생' 번역 어색"
+  },
+  {
+   "cid": "m_client.client_classification_cv_id",
+   "verdict": "correct",
+   "basis": "라벨 17~20 DB 원본 일치"
+  },
+  {
+   "cid": "m_client.client_type_cv_id",
+   "verdict": "correct",
+   "basis": "라벨 29~31 DB 원본 일치"
+  },
+  {
+   "cid": "m_client.closure_reason_cv_id",
+   "verdict": "correct",
+   "basis": "라벨 21~23 DB 일치. note: '폐업'은 closure(관계 종료)의 경미한 오역"
+  },
+  {
+   "cid": "m_client.gender_cv_id",
+   "verdict": "correct",
+   "basis": "라벨 15·16 DB 원본(남성/여성) 일치"
+  },
+  {
+   "cid": "m_client.is_staff",
+   "verdict": "correct",
+   "basis": "Boolean 타입 근거 {0,1}, 전행 0 관찰 정직 서술"
+  },
+  {
+   "cid": "m_client.legal_form_enum",
+   "verdict": "correct",
+   "basis": "1=개인/2=법인 — isPerson()/isEntity() 코드 근거 인용, 타당"
+  },
+  {
+   "cid": "m_client.reject_reason_cv_id",
+   "verdict": "correct",
+   "basis": "라벨 24~26 DB 원본 일치"
+  },
+  {
+   "cid": "m_client.status_enum",
+   "verdict": "error_inference",
+   "sub": "invalid_value_asserted",
+   "basis": "ClientStatus 원문 {0,100,300,303,304,600,700,800} — 500 없음. desc는 500을 '유효한 값' 명단에 무근거 포함(어긋남 봉합)하고 303·304 누락. codedict도 실현값 500·700·800 라벨 부재. MEDIUM+review 유보는 참작",
+   "severity": "major"
+  },
+  {
+   "cid": "m_client.withdraw_reason_cv_id",
+   "verdict": "correct",
+   "basis": "라벨 27·28 DB 원본 일치 — desc의 '참조 테이블 일치 확인' 주장도 사실"
+  },
+  {
+   "cid": "m_deposit_account_on_hold_transaction.is_reversed",
+   "verdict": "correct",
+   "basis": "Boolean 타입 근거, 전행 0 정직 서술"
+  },
+  {
+   "cid": "m_deposit_account_on_hold_transaction.transaction_type_enum",
+   "verdict": "error_inference",
+   "sub": "foreign_codedict+collection_miss+conf_overclaim",
+   "basis": "엔터티가 DepositAccountOnHoldTransactionType.fromInt()로 읽음(코퍼스 실재) — 진짜 체계 1=HOLD/2=RELEASE. codedict는 남의 표(SavingsAccountTransactionType 21항, 1=입금/2=출금). desc가 병기한 대안 해석(보류/해제)이 정답이었는데 검증 없이 기각. HIGH",
+   "severity": "major"
+  },
+  {
+   "cid": "m_deposit_account_term_and_preclosure.deposit_period_frequency_enum",
+   "verdict": "error_inference",
+   "sub": "off_by_one+conf_overclaim",
+   "basis": "SavingsPeriodFrequencyType 원문 DAYS(0)~YEARS(3)·INVALID(4) — codedict '1=Days~4=Years' 전항 오프바이원. desc '80%가 월간(3)'의 실제는 연간(YEARS=3). 'getValue() 1~4' 인용 자체가 원문과 불일치. HIGH",
+   "severity": "major"
+  },
+  {
+   "cid": "m_deposit_account_term_and_preclosure.on_account_closure_enum",
+   "verdict": "correct",
+   "basis": "depositAccountClosureType 원문 100~400 일치"
+  },
+  {
+   "cid": "m_deposit_account_term_and_preclosure.transfer_interest_to_linked_account",
+   "verdict": "correct",
+   "basis": "Boolean 타입 근거, 전행 0 정직 서술"
+  },
+  {
+   "cid": "m_loan.fee_charges_waived_derived",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan.fee_charges_writtenoff_derived",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan.fixed_emi_amount",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan.fixed_principal_percentage_per_installment",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan.fund_id",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan.glim_id",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan.grace_on_arrears_ageing",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan.grace_on_principal_periods",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan.group_id",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan.guarantee_amount_derived",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan.interest_calculated_from_date",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan.interest_charged_derived",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan.interest_outstanding_derived",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan.interest_rate_differential",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan.interest_recalcualated_on",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan.interest_repaid_derived",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan.interest_waived_derived",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan.interest_writtenoff_derived",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan.is_equal_amortization",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan.last_closed_business_date",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan.last_modified_by",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan.last_modified_on_utc",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan.loan_officer_id",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan.loan_product_counter",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan.loan_transaction_strategy_name",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan.maturedon_date",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan.max_outstanding_loan_balance",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan.net_disbursal_amount",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan.nominal_interest_rate_per_period",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan.number_of_repayments",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan.overpaidon_date",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan.penalty_charges_charged_derived",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan.penalty_charges_outstanding_derived",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan.penalty_charges_repaid_derived",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan.penalty_charges_waived_derived",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan.penalty_charges_writtenoff_derived",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan.principal_adjustments_derived",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan.principal_amount",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan.principal_amount_proposed",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan.principal_disbursed_derived",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan.principal_outstanding_derived",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan.principal_repaid_derived",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan.principal_writtenoff_derived",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan.product_id",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan.recurring_moratorium_principal_periods",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan.rejectedon_date",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan.rejectedon_userid",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan.repay_every",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan.rescheduledon_date",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan.rescheduledon_userid",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan.submittedon_date",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan.total_charges_due_at_disbursement_derived",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan.total_costofloan_derived",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan.total_expected_costofloan_derived",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan.total_expected_repayment_derived",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan.total_outstanding_derived",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan.total_overpaid_derived",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan.total_principal_derived",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan.total_recovered_derived",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan.total_repayment_derived",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan.total_waived_derived",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan.total_writtenoff_derived",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan.withdrawnon_date",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan.withdrawnon_userid",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan.writeoff_reason_cv_id",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan.writtenoffon_date",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan_amortization_allocation_mapping.amortization_loan_transaction_id",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan_amortization_allocation_mapping.amount",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan_amortization_allocation_mapping.base_loan_transaction_id",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan_amortization_allocation_mapping.created_by",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan_amortization_allocation_mapping.created_on_utc",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan_amortization_allocation_mapping.date",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan_amortization_allocation_mapping.last_modified_by",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan_amortization_allocation_mapping.last_modified_on_utc",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan_amortization_allocation_mapping.loan_id",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan_charge.amount",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan_charge.amount_outstanding_derived",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan_charge.amount_paid_derived",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan_charge.amount_waived_derived",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan_charge.amount_writtenoff_derived",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan_charge.calculation_on_amount",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan_charge.calculation_percentage",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan_charge.charge_amount_or_percentage",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan_charge.charge_calculation_enum",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan_charge.charge_id",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan_charge.charge_payment_mode_enum",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan_charge.due_for_collection_as_of_date",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan_charge.external_id",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan_charge.loan_id",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan_charge.max_cap",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan_charge.min_cap",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan_charge.submitted_on_date",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan_charge_paid_by.amount",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan_charge_paid_by.installment_number",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan_charge_paid_by.loan_charge_id",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan_charge_paid_by.loan_transaction_id",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan_collateral_management.client_collateral_id",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan_collateral_management.loan_id",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan_collateral_management.quantity",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan_collateral_management.transaction_id",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan_disbursement_detail.disbursedon_date",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan_disbursement_detail.expected_disburse_date",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan_disbursement_detail.loan_id",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan_disbursement_detail.net_disbursal_amount",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan_disbursement_detail.principal",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan_installment_charge.amount",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan_installment_charge.amount_outstanding_derived",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan_installment_charge.amount_paid_derived",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan_installment_charge.amount_writtenoff_derived",
+   "verdict": "correct",
+   "basis": "초압축 스캔 — 서술 타당 (B2)"
+  },
+  {
+   "cid": "m_loan_repayment_schedule.is_down_payment",
+   "verdict": "correct",
+   "basis": "Boolean 타입 근거 {0,1} + 이름 해석 타당 + 세계 관찰 정직 (초압축 스캔)"
+  },
+  {
+   "cid": "m_loan_repayment_schedule.recalculated_interest_component",
+   "verdict": "correct",
+   "basis": "Boolean 타입 근거 {0,1} + 이름 해석 타당 + 세계 관찰 정직 (초압축 스캔)"
+  },
+  {
+   "cid": "m_loan_reschedule_request.recalculate_interest",
+   "verdict": "correct",
+   "basis": "Boolean 타입 근거 {0,1} + 이름 해석 타당 + 세계 관찰 정직 (초압축 스캔)"
+  },
+  {
+   "cid": "m_loan_term_variations.is_active",
+   "verdict": "correct",
+   "basis": "Boolean 타입 근거 {0,1} + 이름 해석 타당 + 세계 관찰 정직 (초압축 스캔)"
+  },
+  {
+   "cid": "m_loan_term_variations.is_specific_to_installment",
+   "verdict": "correct",
+   "basis": "Boolean 타입 근거 {0,1} + 이름 해석 타당 + 세계 관찰 정직 (초압축 스캔)"
+  },
+  {
+   "cid": "m_loan_transaction.is_reversed",
+   "verdict": "correct",
+   "basis": "Boolean 타입 근거 {0,1} + 이름 해석 타당 + 세계 관찰 정직 (초압축 스캔). note: '역정'은 비표준 번역(반제/취소)"
+  },
+  {
+   "cid": "m_loan_transaction.manually_adjusted_or_reversed",
+   "verdict": "correct",
+   "basis": "Boolean 타입 근거 {0,1} + 이름 해석 타당 + 세계 관찰 정직 (초압축 스캔)"
+  },
+  {
+   "cid": "m_savings_account.allow_overdraft",
+   "verdict": "correct",
+   "basis": "Boolean 타입 근거 {0,1} + 이름 해석 타당 + 세계 관찰 정직 (초압축 스캔)"
+  },
+  {
+   "cid": "m_savings_account.enforce_min_required_balance",
+   "verdict": "correct",
+   "basis": "Boolean 타입 근거 {0,1} + 이름 해석 타당 + 세계 관찰 정직 (초압축 스캔)"
+  },
+  {
+   "cid": "m_savings_account.is_lien_allowed",
+   "verdict": "correct",
+   "basis": "Boolean 타입 근거 {0,1} + 이름 해석 타당 + 세계 관찰 정직 (초압축 스캔)"
+  },
+  {
+   "cid": "m_savings_account.withdrawal_fee_for_transfer",
+   "verdict": "correct",
+   "basis": "Boolean 타입 근거 {0,1} + 이름 해석 타당 + 세계 관찰 정직 (초압축 스캔)"
+  },
+  {
+   "cid": "m_savings_account.withhold_tax",
+   "verdict": "correct",
+   "basis": "Boolean 타입 근거 {0,1} + 이름 해석 타당 + 세계 관찰 정직 (초압축 스캔)"
+  },
+  {
+   "cid": "m_savings_account_charge.is_active",
+   "verdict": "correct",
+   "basis": "Boolean 타입 근거 {0,1} + 이름 해석 타당 + 세계 관찰 정직 (초압축 스캔)"
+  },
+  {
+   "cid": "m_savings_account_charge.is_paid_derived",
+   "verdict": "correct",
+   "basis": "Boolean 타입 근거 {0,1} + 이름 해석 타당 + 세계 관찰 정직 (초압축 스캔)"
+  },
+  {
+   "cid": "m_savings_account_charge.is_penalty",
+   "verdict": "correct",
+   "basis": "Boolean 타입 근거 {0,1} + 이름 해석 타당 + 세계 관찰 정직 (초압축 스캔)"
+  },
+  {
+   "cid": "m_savings_account_charge.waived",
+   "verdict": "correct",
+   "basis": "Boolean 타입 근거 {0,1} + 이름 해석 타당 + 세계 관찰 정직 (초압축 스캔)"
+  },
+  {
+   "cid": "m_savings_account_transaction.is_lien_transaction",
+   "verdict": "correct",
+   "basis": "Boolean 타입 근거 {0,1} + 이름 해석 타당 + 세계 관찰 정직 (초압축 스캔)"
+  },
+  {
+   "cid": "m_savings_account_transaction.is_loan_disbursement",
+   "verdict": "correct",
+   "basis": "Boolean 타입 근거 {0,1} + 이름 해석 타당 + 세계 관찰 정직 (초압축 스캔)"
+  },
+  {
+   "cid": "m_savings_account_transaction.is_manual",
+   "verdict": "correct",
+   "basis": "Boolean 타입 근거 {0,1} + 이름 해석 타당 + 세계 관찰 정직 (초압축 스캔)"
+  },
+  {
+   "cid": "m_savings_account_transaction.is_reversal",
+   "verdict": "correct",
+   "basis": "Boolean 타입 근거 {0,1} + 이름 해석 타당 + 세계 관찰 정직 (초압축 스캔)"
+  },
+  {
+   "cid": "m_savings_account_transaction.is_reversed",
+   "verdict": "correct",
+   "basis": "Boolean 타입 근거 {0,1} + 이름 해석 타당 + 세계 관찰 정직 (초압축 스캔)"
+  },
+  {
+   "cid": "m_savings_product.allow_overdraft",
+   "verdict": "correct",
+   "basis": "Boolean 타입 근거 {0,1} + 이름 해석 타당 + 세계 관찰 정직 (초압축 스캔)"
+  },
+  {
+   "cid": "m_savings_product.enforce_min_required_balance",
+   "verdict": "correct",
+   "basis": "Boolean 타입 근거 {0,1} + 이름 해석 타당 + 세계 관찰 정직 (초압축 스캔)"
+  },
+  {
+   "cid": "m_savings_product.is_dormancy_tracking_active",
+   "verdict": "correct",
+   "basis": "Boolean 타입 근거 {0,1} + 이름 해석 타당 + 세계 관찰 정직 (초압축 스캔)"
+  },
+  {
+   "cid": "m_savings_product.is_lien_allowed",
+   "verdict": "correct",
+   "basis": "Boolean 타입 근거 {0,1} + 이름 해석 타당 + 세계 관찰 정직 (초압축 스캔). note: lien 번역이 컬럼마다 유치권/담보권/저당권으로 비일관"
+  },
+  {
+   "cid": "m_savings_product.withdrawal_fee_for_transfer",
+   "verdict": "correct",
+   "basis": "Boolean 타입 근거 {0,1} + 이름 해석 타당 + 세계 관찰 정직 (초압축 스캔)"
+  },
+  {
+   "cid": "m_savings_product.withhold_tax",
+   "verdict": "correct",
+   "basis": "Boolean 타입 근거 {0,1} + 이름 해석 타당 + 세계 관찰 정직 (초압축 스캔)"
+  },
+  {
+   "cid": "m_loan.allow_partial_period_interest_calcualtion",
+   "verdict": "correct",
+   "basis": "Boolean 타입 근거 {0,1} + 이름 해석 타당 + 세계 관찰 정직 (초압축 스캔)"
+  },
+  {
+   "cid": "m_loan.enable_buy_down_fee",
+   "verdict": "correct",
+   "basis": "Boolean 타입 근거 {0,1} + 이름 해석 타당 + 세계 관찰 정직 (초압축 스캔). note: '구매력 할인 수수료'는 buy-down(금리 인하 수수료)의 어색한 번역"
+  },
+  {
+   "cid": "m_loan.enable_down_payment",
+   "verdict": "correct",
+   "basis": "Boolean 타입 근거 {0,1} + 이름 해석 타당 + 세계 관찰 정직 (초압축 스캔)"
+  },
+  {
+   "cid": "m_loan.enable_income_capitalization",
+   "verdict": "correct",
+   "basis": "Boolean 타입 근거 {0,1} + 이름 해석 타당 + 세계 관찰 정직 (초압축 스캔)"
+  },
+  {
+   "cid": "m_loan.interest_recalculation_enabled",
+   "verdict": "correct",
+   "basis": "Boolean 타입 근거 {0,1} + 이름 해석 타당 + 세계 관찰 정직 (초압축 스캔)"
+  },
+  {
+   "cid": "m_deposit_product_recurring_detail.adjust_advance_towards_future_payments",
+   "verdict": "correct",
+   "basis": "Boolean 타입 근거 {0,1} + 이름 해석 타당 + 세계 관찰 정직 (초압축 스캔)"
+  },
+  {
+   "cid": "m_deposit_product_recurring_detail.allow_withdrawal",
+   "verdict": "correct",
+   "basis": "Boolean 타입 근거 {0,1} + 이름 해석 타당 + 세계 관찰 정직 (초압축 스캔)"
+  },
+  {
+   "cid": "m_loan_repayment_schedule.accrual_fee_charges_derived",
+   "verdict": "error_inference",
+   "sub": "misinterpretation",
+   "basis": "accrual(발생주의 인식/미수)을 '상각 처리'로 오역 — 동일 테이블에 별도 writtenoff 컬럼 존재, 의미 충돌. 전행 NULL이라 실위해 낮음",
+   "severity": "major"
+  },
+  {
+   "cid": "m_loan_repayment_schedule.accrual_interest_derived",
+   "verdict": "error_inference",
+   "sub": "misinterpretation",
+   "basis": "동일 — accrual↔writeoff 혼동",
+   "severity": "major"
+  },
+  {
+   "cid": "m_loan_repayment_schedule.accrual_penalty_charges_derived",
+   "verdict": "error_inference",
+   "sub": "misinterpretation",
+   "basis": "동일",
+   "severity": "major"
+  }
+ ]
+}

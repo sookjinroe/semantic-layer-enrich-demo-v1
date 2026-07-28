@@ -1,0 +1,2 @@
+{"defect":"world","id":"W-1","desc":"m_loan.term_frequency 값 패턴은 개월(3,6,12,24,36,60,84,120)인데 term_period_frequency_enum 전행 3(YEARS) — 합성 생성 스크립트의 단위 모순"}
+{"defect":"signal","id":"S-1","desc":"deposit_amount 프로파일 cardinality 553 vs DB 실측 565 — 신호 추출 파이프라인 편차"}
