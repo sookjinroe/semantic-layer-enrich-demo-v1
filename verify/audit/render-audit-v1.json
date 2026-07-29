@@ -33,7 +33,7 @@
     "major": 2
    }
   },
-  "prevention_analysis": "오류 35건 중 9건(off_by_one 3·foreign_codedict 3·fabricated_codedict 2·right_for_wrong_reason 1)은 미수집 계열 — enum 원문 전수 수집(결정론 팩 조립)으로 구조적 예방 가능 유형. 원문을 수집한 컬럼은 특이 값 체계(1·30, 360·365, 결번, 0-기반)까지 전건 정확했고, 미수집 계열 오류는 전건 원문 미수집 컬럼에서 발생. 나머지(오역·증거 봉합 등 판단 계열)는 수집 확대로 예방 불가 — 판단 규약·검수의 영역."
+  "prevention_analysis": "오류 35건 중 9건(2026-07-28 정정: fabricated_codedict 2건도 정의 실재·미수집으로 확인되어 미수집 계열에 포함, 총 9건 유지)(off_by_one 3·foreign_codedict 3·fabricated_codedict 2·right_for_wrong_reason 1)은 미수집 계열 — enum 원문 전수 수집(결정론 팩 조립)으로 구조적 예방 가능 유형. 원문을 수집한 컬럼은 특이 값 체계(1·30, 360·365, 결번, 0-기반)까지 전건 정확했고, 미수집 계열 오류는 전건 원문 미수집 컬럼에서 발생. 나머지(오역·증거 봉합 등 판단 계열)는 수집 확대로 예방 불가 — 판단 규약·검수의 영역."
  },
  "verdicts": [
   {
@@ -232,15 +232,15 @@
   {
    "cid": "m_savings_account.interest_calculation_days_in_year_type_enum",
    "verdict": "error_inference",
-   "sub": "fabricated_codedict",
-   "basis": "enum 정의 코퍼스 부재(파라미터명 사용처만). codedict 1~4는 어떤 증거에도 없음 — 사전지식 주입. 실데이터 값(365)이 codedict에 부재(자기 증거와도 모순). 기계검산은 '4'만 잡음 — 단자리 숫자 노이즈로 1·2·3 오통과, 사람 판독으로 확정",
+   "sub": "fabricated_codedict+collection_miss",
+   "basis": "SavingsInterestCalculationDaysInYearType 정의가 코퍼스에 실재(INVALID 0·DAYS_360 360·DAYS_365 365) — 미수집. codedict 1~4는 loan 측 DaysInYearType 라벨을 1~4로 재번호한 산물로 증거 없음. [2026-07-28 정정: 최초 판정은 '정의 부재'였으나 감사자가 'Savings' 접두 없는 이름으로만 검색한 오류. sub를 fabricated_codedict+collection_miss로 정정]",
    "severity": "major"
   },
   {
    "cid": "m_savings_product.interest_calculation_days_in_year_type_enum",
    "verdict": "error_inference",
-   "sub": "fabricated_codedict+conf_overclaim",
-   "basis": "동일 — HIGH 부여로 과대까지",
+   "sub": "fabricated_codedict+conf_overclaim+collection_miss",
+   "basis": "동일 — HIGH 부여로 과대까지. [2026-07-28 정정: 정의 실재 확인, collection_miss 추가]",
    "severity": "major"
   },
   {
@@ -3030,6 +3030,14 @@
    "sub": "misinterpretation",
    "basis": "동일",
    "severity": "major"
+  }
+ ],
+ "corrections": [
+  {
+   "date": "2026-07-28",
+   "what": "fabricated_codedict 2건의 근거 정정",
+   "detail": "최초 감사는 InterestCalculationDaysInYearType 정의가 코퍼스에 없다고 판정했으나, 실제 심볼명은 SavingsInterestCalculationDaysInYearType이며 정의가 실재. 감사자가 접두어 없는 이름으로만 검색한 누락. 팩 조립기 프로토타입이 2홉 파생으로 해당 정의를 자동 확보하며 발견됨. 판정 결론(오류)은 불변, 원인 분류가 '증거 부재'에서 '미수집'으로 이동.",
+   "implication": "감사자(사람/LLM)도 Render와 동일한 미수집 오류를 범함 — 결정론 크롤이 사람 판독보다 나은 국면의 실증."
   }
  ]
 }
