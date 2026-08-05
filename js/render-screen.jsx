@@ -92,6 +92,10 @@ function RenderScreen() {
   const getPromptId     = () => "balanced_v3";
   const getSnapshotSrc  = () => window.RenderSnapshotV3;
   const snapshotFilename = "render-snapshot-v3.json";
+  // 스냅샷 헤더의 mode — data/render-snapshot-data-v3*.js 및 verify/record_snapshot.js
+  // (OUT_MODE)와 같은 값이어야 한다. 선언이 없어 saveSnapshot()이 ReferenceError로
+  // 죽고 있었다(2026-08-05 발견). Render v2 제거 때 mode 상태가 사라지면서 남은 참조.
+  const snapshotMode = "v3";
   const headerTitle = "Render v3 · 구조화 슬롯";
   const headerSub   = "description + capability · codedict · format · aggregation 을 슬롯으로 저작 — NL2SQL 이 구조화된 슬롯을 그대로 참조";
   const [results, setResults] = rUseState({});
@@ -339,7 +343,7 @@ function RenderScreen() {
   // ---- 스냅샷 ----
   function saveSnapshot() {
     // 필터는 view용이므로 저장 시 무시하고 results 전체 대상.
-    const snap = { version: 1, kind: "render", mode, model: window.RenderAPI.getModel(),
+    const snap = { version: 1, kind: "render", mode: snapshotMode, model: window.RenderAPI.getModel(),
       prompt_id: getPromptId(), created: new Date().toISOString(),
       results: Object.fromEntries(Object.entries(results).filter(([c, r]) => r && r.trace)
         .map(([c, r]) => [c, { trace: r.trace, answer: r.answer }])) };
