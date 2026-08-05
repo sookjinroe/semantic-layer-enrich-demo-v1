@@ -6,6 +6,11 @@ require("../data/corpus-index.js");   // window.CORPUS
 const store = global.window.SIGNAL_STORE;
 const corpus = global.window.CORPUS;
 const Agent = require("../js/agent.js");
+// agent.js가 f005404("Render v2 완전 제거")에서 system 필수 가드를 도입했는데
+// 이 하니스는 그 전에 마지막으로 손댄 뒤 갱신되지 않아 계속 죽어 있었다.
+// scriptModel은 프롬프트를 무시하지만(미리 정한 액션을 반환), 실행 경로를 실전과
+// 같게 두기 위해 실제 프롬프트를 주입한다.
+const SYSTEM = require("../js/prompt-v3.js").BALANCED;
 
 let pass = 0, fail = 0;
 function assert(name, cond, extra) {
@@ -42,7 +47,7 @@ function scriptModel(steps) {
 
   // ── 2) 루프 구동 + 경로 도달 가능성 ──────────────────────────────────────
   console.log("\n== 루프: control(JOIN_DT) — dig 없이 즉답 ==");
-  const rCtrl = await Agent.run("CUST_BASE_INFO.JOIN_DT", { store, corpus, callModel: scriptModel([
+  const rCtrl = await Agent.run("CUST_BASE_INFO.JOIN_DT", { store, corpus, system: SYSTEM, callModel: scriptModel([
     { action: "op", op: "peek_orm", thinking: "정체 확인" },
     { action: "answer", description: "고객 가입일자(YYYY-MM-DD).", confidence: "HIGH",
       evidence: ["orm", "profile"], conflicts: [], route_to_human: { needed: false, reason: "" },
@@ -52,7 +57,7 @@ function scriptModel(steps) {
   assert("control: dig 0 (op 1=peek_orm만)", rCtrl.ops === 1, "ops=" + rCtrl.ops);
 
   console.log("\n== 루프: 크럭스(LOAN_STAT_CD) — 올바른 경로(연결 검증) ==");
-  const rGood = await Agent.run("LOAN_APPL_HIST.LOAN_STAT_CD", { store, corpus, callModel: scriptModel([
+  const rGood = await Agent.run("LOAN_APPL_HIST.LOAN_STAT_CD", { store, corpus, system: SYSTEM, callModel: scriptModel([
     { action: "op", op: "peek_orm", thinking: "enum 확인" },
     { action: "op", op: "peek_profile", thinking: "값공간" },
     { action: "op", op: "grep_code", args: { query: "loanStatusCode" }, thinking: "필드명으로 권위 탐색" },
@@ -79,7 +84,7 @@ function scriptModel(steps) {
     acct.content.includes("정상") && acct.content.includes("휴면"));
 
   console.log("\n== 루프: floor(CHNL_CD) — 권위 부재 → LOW + 사람 ==");
-  const rFloor = await Agent.run("CONTACT_LOG.CHNL_CD", { store, corpus, callModel: scriptModel([
+  const rFloor = await Agent.run("CONTACT_LOG.CHNL_CD", { store, corpus, system: SYSTEM, callModel: scriptModel([
     { action: "op", op: "peek_orm", thinking: "enum 확인" },
     { action: "op", op: "peek_profile", thinking: "값공간" },
     { action: "op", op: "grep_code", args: { query: "channelCode" }, thinking: "라벨 탐색" },
@@ -95,7 +100,7 @@ function scriptModel(steps) {
   assert("floor: 잔여정보 유지(값공간 언급)", /01|값/.test(rFloor.answer.description));
 
   console.log("\n== 상한 강제 종결 ==");
-  const rCap = await Agent.run("CONTACT_LOG.CHNL_CD", { store, corpus, callModel: scriptModel([
+  const rCap = await Agent.run("CONTACT_LOG.CHNL_CD", { store, corpus, system: SYSTEM, callModel: scriptModel([
     { action: "op", op: "grep_code", args: { query: "zzz_nomatch_" + Math.random() }, thinking: "무한 탐색" },
   ]) });
   // 매번 다른 인자가 아니라 같은 인자라 seen 가드 걸림 → 결국 상한/강제종결로 answer
