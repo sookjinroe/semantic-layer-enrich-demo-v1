@@ -85,10 +85,29 @@ window.RenderAPI = (function () {
     if (mode && NON_CHAT_MODES.has(String(mode).toLowerCase())) return false;
     return !NON_CHAT_NAME.test(id);
   }
-  // 기본 모델 선호 순위 — JSON 계약 준수·응답 속도 실측 기준 (2026-08-04).
-  const PREFERRED = ["deepseek-ai/DeepSeek-V4-Flash_no_think",
-                     "Qwen/Qwen3.6-27B_no_think",
-                     "Qwen/Qwen3.5-122B-A10B-FP8_no_think"];
+  // 기본 모델 선호 순위 — mock 10컬럼 전수 품질 비교 실측 (2026-08-05).
+  //
+  // 처음엔 DeepSeek을 기본으로 뒀다. 근거는 "이 앱의 userBlocks가 접두 불변 설계라
+  // 프리픽스 캐싱 이득이 큰데, 실측상 DeepSeek 백엔드만 캐싱이 작동한다"였다.
+  // 품질을 재고 나서 뒤집었다 — 캐싱으로 아끼는 것보다 잃는 게 크다.
+  //
+  // DeepSeek이 이 코퍼스가 설계한 함정 두 곳에서 라벨을 지어냈다:
+  //  · LOAN_STAT_CD — 정본(LoanApplicationService)은 01~04뿐이고 데이터엔 05가 있다.
+  //    Qwen은 codedict 4개 + MEDIUM + needs_review로 충돌을 드러냈다.
+  //    DeepSeek은 05를 "취소"로, 04를 "반려"(정본은 "거절")로 발명하고 HIGH·
+  //    needs_review=false로 검수 게이트까지 닫았다.
+  //  · CHNL_CD — 권위가 어디에도 없는 컬럼. 둘 다 codedict는 비웠으나 DeepSeek은
+  //    description에 "01(전화)·02(방문)…"을 발명했다(프롬프트 §슬롯 명시적 위반).
+  // 조사도 덜 판다(총 ops 27 vs 34): BILL_YM의 format을 실데이터 대조 없이 채우고,
+  // ISSUE_STAT_CD는 read_file로 권위를 열어보지 않은 채 codedict를 확정했다.
+  // 속도도 2.2배 느리다(누적 333s vs 150s).
+  //
+  // 이 앱의 목적이 "라벨-권위를 검증 가능하게 근거 짓는 것"이므로 권위 없는 자리에서
+  // 지어내는 모델은 쓸 수 없다. NL2SQL-Agent의 기본값과도 이로써 같은 실체가 된다.
+  // (Qwen3.5-122B-A10B-FP8_no_think는 같은 백엔드의 다른 이름이다 — local-config.example.js 참고)
+  const PREFERRED = ["Qwen/Qwen3.6-27B_no_think",
+                     "Qwen/Qwen3.5-122B-A10B-FP8_no_think",
+                     "deepseek-ai/DeepSeek-V4-Flash_no_think"];
 
   async function fetchModels() {
     const key = getKey();
