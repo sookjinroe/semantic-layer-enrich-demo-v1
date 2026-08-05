@@ -1,9 +1,12 @@
 // ============================================================
 // record_snapshot.js — 실제 모델로 전 컬럼 실행 → 스냅샷 녹화 + 결과 요약.
 //
-// 환경변수:
-//   ANTHROPIC_KEY    : 필수
-//   RENDER_MODEL     : 모델 (기본 claude-sonnet-4-6)
+// 2026-08-05 사내 LLM 게이트웨이(OpenAI 호환)로 이관 — js/live-api.js와 같은 계약.
+//
+// 환경변수 (없으면 리포 루트의 .env에서 읽음):
+//   LLM_API_KEY      : 필수 (구 ANTHROPIC_KEY도 인식)
+//   LLM_BASE_URL     : 기본 http://172.21.135.113:4000/v1
+//   LLM_MODEL        : 모델 (구 RENDER_MODEL도 인식)
 //   RENDER_RAW_LOG   : "1" 이면 각 컬럼의 raw 모델 응답을 data/_raw_<cid>.txt 로 덤프.
 //
 // 산출물:
@@ -20,10 +23,21 @@ const corpus = global.window.CORPUS;
 const Agent = require("../js/agent.js");
 const PromptV3 = require("../js/prompt-v3.js");
 
-const KEY = process.env.ANTHROPIC_KEY;
-const MODEL = process.env.RENDER_MODEL || "claude-sonnet-4-6";
+// .env 폴백 — 브라우저 쪽(js/live-api.js)과 같은 파일을 읽는다.
+const ENV = (() => {
+  try {
+    const t = fs.readFileSync(path.join(__dirname, "..", ".env"), "utf8");
+    const g = (re) => { const m = t.match(re); return m && m[1]; };
+    return { key: g(/^\s*(?:LLM_API_KEY|ANTHROPIC_API_KEY)\s*=\s*["']?([^\s"'#]+)/m),
+             base: g(/^\s*LLM_BASE_URL\s*=\s*["']?([^\s"'#]+)/m) };
+  } catch (e) { return {}; }
+})();
+const KEY = process.env.LLM_API_KEY || process.env.ANTHROPIC_KEY || ENV.key;
+const BASE = (process.env.LLM_BASE_URL || ENV.base || "http://172.21.135.113:4000/v1").replace(/\/+$/, "");
+const MODEL = process.env.LLM_MODEL || process.env.RENDER_MODEL || "deepseek-ai/DeepSeek-V4-Flash_no_think";
+const MAX_TOKENS = +(process.env.LLM_MAX_TOKENS || 4000);
 const RAW_LOG = process.env.RENDER_RAW_LOG === "1";
-if (!KEY) { console.error("ANTHROPIC_KEY 필요"); process.exit(1); }
+if (!KEY) { console.error("LLM_API_KEY 필요 (.env 또는 환경변수)"); process.exit(1); }
 
 const PROMPT_ID = "balanced_v3";
 const SYSTEM_PROMPT = PromptV3.BALANCED;
@@ -36,18 +50,33 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 // raw 응답 누적 — 컬럼별. RAW_LOG 켜져 있으면 파일로 덤프.
 const rawByCol = {};
 
+// agent.js의 userBlocks는 content 블록 배열을 준다(캐시 블록 설계).
+// OpenAI 포맷은 단일 문자열이므로 합친다 — js/live-api.js의 flattenUser와 같은 동작.
+function flattenUser(user) {
+  if (typeof user === "string") return user;
+  if (Array.isArray(user)) return user.map((b) => (typeof b === "string" ? b : (b && b.text) || "")).join("\n");
+  return String(user == null ? "" : user);
+}
+
 async function callModel({ system, user }, cid) {
   for (let attempt = 0; attempt < 3; attempt++) {
     try {
-      const res = await fetch("https://api.anthropic.com/v1/messages", {
+      const res = await fetch(BASE + "/chat/completions", {
         method: "POST",
-        headers: { "content-type": "application/json", "x-api-key": KEY, "anthropic-version": "2023-06-01" },
-        body: JSON.stringify({ model: MODEL, max_tokens: 2048, system, messages: [{ role: "user", content: user }] }),
+        headers: { "content-type": "application/json", authorization: "Bearer " + KEY },
+        body: JSON.stringify({ model: MODEL, max_tokens: MAX_TOKENS,
+          messages: [{ role: "system", content: system },
+                     { role: "user", content: flattenUser(user) }] }),
       });
       if (res.status === 429 || res.status >= 500) { await sleep(1500 * (attempt + 1)); continue; }
+      if (!res.ok) throw new Error(`HTTP ${res.status} ${(await res.text()).slice(0, 300)}`);
       const d = await res.json();
-      if (!d.content) throw new Error(JSON.stringify(d).slice(0, 200));
-      const text = d.content.filter((b) => b.type === "text").map((b) => b.text).join("\n");
+      const choice = (d.choices || [])[0];
+      if (!choice) throw new Error(JSON.stringify(d).slice(0, 200));
+      let text = (choice.message || {}).content;
+      if (Array.isArray(text)) text = text.map((p) => (typeof p === "string" ? p : (p && p.text) || "")).join("");
+      text = String(text || "").replace(/<think>[\s\S]*?<\/think>/gi, "").replace(/<\/?think>/gi, "").trim();
+      if (choice.finish_reason === "length") console.warn(`  ⚠ ${cid || ""} 응답이 max_tokens(${MAX_TOKENS})에서 잘림`);
       if (cid && RAW_LOG) {
         rawByCol[cid] = rawByCol[cid] || [];
         rawByCol[cid].push(text);

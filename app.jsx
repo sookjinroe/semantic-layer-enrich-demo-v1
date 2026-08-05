@@ -1,5 +1,6 @@
 // app.jsx — 통합 셸: 해시 키 부트스트랩 + 데이터셋 셀렉터 + 모델 선택 + 탭.
-//   '#k=sk-ant-...' 로 접속하면 localStorage 저장 후 주소에서 즉시 제거(서버 미전송).
+//   '#k=...' 로 접속하면 localStorage 저장 후 주소에서 즉시 제거(서버 미전송).
+//   2026-08-05: 사내 게이트웨이 키는 sk-ant- 형식이 아니라 접두사 강제를 제거.
 //
 // 탭 구성:
 //   intro     · 소개
@@ -11,8 +12,8 @@
 //   fineract   — Apache Fineract 24테이블 135컬럼 (외부 자연 발생물, 검증)
 //   좌측 상단 셀렉터로 전환. localStorage 유지, 전환 시 페이지 리로드.
 (function () {
-  const m = location.hash.match(/^#k=(sk-ant-[A-Za-z0-9_\-]+)/);
-  if (m) { localStorage.setItem("anthropic_key", m[1]); history.replaceState(null, "", location.pathname + location.search); }
+  const m = location.hash.match(/^#k=([A-Za-z0-9._\-]{8,})/);
+  if (m) { window.RenderAPI.setKey(m[1]); history.replaceState(null, "", location.pathname + location.search); }
 })();
 
 const DATASETS = {
@@ -103,7 +104,21 @@ function switchDataset(newId) {
 
 function AppShell() {
   const [tab, setTab] = aUseState("intro");
+  // 모델 목록은 게이트웨이 /models에서 비동기로 온다 — 도착하면 다시 그린다.
+  const [models, setModels] = aUseState(window.RenderAPI.getModels());
+  const [modelsErr, setModelsErr] = aUseState(null);
   const [model, setModelState] = aUseState(window.RenderAPI.getModel());
+  aUseEffect(() => {
+    const sync = () => {
+      setModels(window.RenderAPI.getModels().slice());
+      setModelsErr(window.RenderAPI.getModelsError());
+      setModelState(window.RenderAPI.getModel());
+    };
+    const off = window.RenderAPI.onModels(sync);
+    // 목록이 마운트보다 먼저 도착했으면 리스너가 못 받는다 — ready에 한 번 더 건다.
+    window.RenderAPI.modelsReady.then(sync, sync);
+    return off;
+  }, []);
   const dataset = window.RENDER_DATASET || "mock";
   const tabs = [
     ["intro",    "소개"],
@@ -124,10 +139,15 @@ function AppShell() {
               color: tab === k ? "var(--text)" : "var(--dim)",
               borderBottom: tab === k ? "2px solid var(--accent)" : "2px solid transparent" }}>{label}</div>))}
         <div style={{ flex: 1 }} />
-        <select value={model} onChange={(e) => { window.RenderAPI.setModel(e.target.value); setModelState(e.target.value); }}
-          style={{ fontFamily: "var(--mono)", fontSize: 13.5, background: "rgba(0,0,0,0.3)", color: "var(--text)",
+        <select value={model} disabled={!models.length}
+          title={modelsErr ? "모델 목록 로드 실패: " + modelsErr : window.RenderAPI.baseUrl()}
+          onChange={(e) => { window.RenderAPI.setModel(e.target.value); setModelState(e.target.value); }}
+          style={{ fontFamily: "var(--mono)", fontSize: 13.5, background: "rgba(0,0,0,0.3)",
+            color: models.length ? "var(--text)" : "var(--low, #e06b5e)",
             border: "1px solid var(--rule)", borderRadius: 4, padding: "4px 8px", marginBottom: 7 }}>
-          {window.RenderAPI.MODELS.map((m) => <option key={m.id} value={m.id}>{m.label}</option>)}
+          {models.length
+            ? models.map((m) => <option key={m.id} value={m.id}>{m.label}</option>)
+            : <option value="">{modelsErr ? "모델 목록 실패 — 키·게이트웨이 확인" : "모델 목록 로딩…"}</option>}
         </select>
         <div style={{ fontFamily: "var(--mono)", fontSize: 12.5, color: "var(--dim)", paddingBottom: 10, marginLeft: 12 }}>corpus-v1</div>
       </div>

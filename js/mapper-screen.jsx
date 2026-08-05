@@ -369,7 +369,8 @@
   function MKeyBox() {
     return (
       <div style={{ border: "1px solid var(--rule)", borderRadius: 6, padding: "9px 12px", marginBottom: 8, fontSize: 12.5, color: "var(--med)", lineHeight: 1.55 }}>
-        API 키 미설정 — 주소에 <span style={mono}>#k=sk-ant-…</span> 로 접속하면 저장됩니다. 키 없이 보려면 '스냅샷 불러오기'.
+        API 키 미설정 — 주소에 <span style={mono}>#k=키</span> 로 접속하거나 Render 탭에서 입력하면 저장됩니다.
+        게이트웨이: <span style={mono}>{window.RenderAPI.baseUrl()}</span>. 키 없이 보려면 '스냅샷 불러오기'.
       </div>
     );
   }

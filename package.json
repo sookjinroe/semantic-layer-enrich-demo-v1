@@ -6,7 +6,9 @@
   "scripts": {
     "build": "python3 build/build_signals.py && python3 build/build_corpus.py",
     "check:data": "python3 verify/check_data.py",
-    "check:harness": "node verify/harness_test.js"
+    "check:harness": "node verify/harness_test.js",
+    "check:api": "node verify/live_api_test.js",
+    "check:gateway": "node verify/gateway_test.js"
   },
   "devDependencies": {
     "@babel/core": "^7",

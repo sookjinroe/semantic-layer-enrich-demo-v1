@@ -30,18 +30,21 @@ build/build_corpus.py    tier-2 코퍼스 번들러        → data/corpus-index
 corpus/**                tier-2 코드 코퍼스 (ORM·서비스·ETL·공통코드)
 data/                    생성된 번들 (store · corpus · 스냅샷)
 js/agent.js              에이전트 코어 (도구·루프·시스템 프롬프트)
-js/live-api.js           Anthropic API 어댑터 (브라우저 직접 호출)
+js/live-api.js           사내 LLM 게이트웨이 어댑터 (OpenAI 호환 · 브라우저 직접 호출)
 app.jsx · index.html     UI (컬럼 목록 + 에이전트 트레이스 + 산출 카드)
 verify/                  검증 (invariant 29 · 하니스 19 · 렌더 스모크)
 ```
 
 ## 실행
-**GitHub Pages (라이브):** 페이지 상단 `⚙ key`로 본인 Anthropic 키 입력(브라우저에만 저장) →
-모델 선택 → 컬럼의 `실행`. 라이브 실행이 곧 가설 검증.
-- 키는 리포에 커밋 금지(시크릿 스캐닝 대상). `local-config.example.js` → `local-config.js`(gitignore) 로 로컬 주입 가능.
-- 라이브 실행 후 `스냅샷 저장` → `data/render-snapshot-data.js` 교체 시 키 없이 재생 가능.
+모델은 **사내 LLM 게이트웨이**(OpenAI 호환, `http://172.21.135.113:4000/v1`)를 쓴다. 사내망 필요.
 
-**로컬 dev:** `python3 -m http.server 8080` 후 접속.
+**로컬 (권장):** `cp .env.example .env`로 키를 넣고 `python3 -m http.server 8080` 후 접속.
+키는 화면에서 직접 넣어도 된다(브라우저에만 저장, 리포엔 안 남음).
+- 세부 설정(모델 고정·max_tokens 등)은 `local-config.example.js` → `local-config.js`(gitignore) 참고.
+- 라이브 실행 후 `스냅샷 저장` → `data/render-snapshot-data*.js` 교체 시 키 없이 재생 가능.
+
+**GitHub Pages:** 스냅샷 재생만 동작. 게이트웨이가 http라 https 페이지에서는
+mixed content로 차단되어 **라이브 실행은 불가**. 로컬 또는 사내 호스팅에서 실행할 것.
 
 ## 빌드 / 검증
 ```
@@ -49,4 +52,6 @@ python3 build/build_signals.py    # tier-1 store
 python3 build/build_corpus.py     # tier-2 코퍼스 번들
 python3 verify/check_data.py      # invariant 29
 node    verify/harness_test.js    # 하니스 19 (도구·루프·경로 도달성)
+node    verify/live_api_test.js   # 게이트웨이 어댑터 회귀 28 (네트워크 불필요)
+node    verify/gateway_test.js    # 게이트웨이 연결·모델별 JSON 계약 (--all로 전수)
 ```

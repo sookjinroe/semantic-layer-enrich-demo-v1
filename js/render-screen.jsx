@@ -669,14 +669,28 @@ function Summary({ dist, total, dig, human }) {
 
 function KeyBox() {
   const [k, setK] = rUseState("");
+  const [msg, setMsg] = rUseState(null);
+  // 저장 전에 /models로 연결을 확인한다 — 키·게이트웨이 도달 실패를 첫 실행까지
+  // 끌고 가지 않기 위해. (2026-08-05 사내 게이트웨이 이관)
+  async function save() {
+    setMsg({ tone: "var(--dim)", text: "확인 중…" });
+    window.RenderAPI.setKey(k);
+    const r = await window.RenderAPI.testConnection();
+    if (r.ok) { setMsg({ tone: "var(--accent)", text: `연결 확인 — 모델 ${r.models.length}개` }); location.reload(); }
+    else setMsg({ tone: "var(--low, #e06b5e)", text: "실패: " + r.error });
+  }
   return (
     <div style={{ border: "1px dashed var(--rule)", borderRadius: 5, padding: "8px 10px", marginBottom: 10 }}>
-      <div style={{ fontSize: 13.5, color: "var(--muted, var(--dim))", marginBottom: 5 }}>라이브 실행하려면 Anthropic 키 입력 (localStorage 저장 · 리포엔 안 남음). 키 없이도 '스냅샷 불러오기'로 기록 재생 가능.</div>
-      <div style={{ display: "flex", gap: 6 }}>
-        <input value={k} onChange={(e) => setK(e.target.value)} placeholder="sk-ant-…" type="password"
-          style={{ ...rmono, flex: 1, fontSize: 14, background: "rgba(0,0,0,0.3)", border: "1px solid var(--rule)", borderRadius: 4, color: "var(--text)", padding: "4px 8px" }} />
-        <Btn on={k.length > 10} color="var(--accent)" onClick={() => { localStorage.setItem("anthropic_key", k); location.reload(); }}>저장</Btn>
+      <div style={{ fontSize: 13.5, color: "var(--muted, var(--dim))", marginBottom: 5 }}>
+        라이브 실행하려면 사내 LLM 게이트웨이 키 입력 (localStorage 저장 · 리포엔 안 남음) — <span style={rmono}>{window.RenderAPI.baseUrl()}</span>. 키 없이도 '스냅샷 불러오기'로 기록 재생 가능.
       </div>
+      <div style={{ display: "flex", gap: 6 }}>
+        <input value={k} onChange={(e) => setK(e.target.value)} placeholder="게이트웨이 API 키" type="password"
+          onKeyDown={(e) => { if (e.key === "Enter" && k.length > 8) save(); }}
+          style={{ ...rmono, flex: 1, fontSize: 14, background: "rgba(0,0,0,0.3)", border: "1px solid var(--rule)", borderRadius: 4, color: "var(--text)", padding: "4px 8px" }} />
+        <Btn on={k.length > 8} color="var(--accent)" onClick={save}>저장</Btn>
+      </div>
+      {msg && <div style={{ ...rmono, fontSize: 12.5, color: msg.tone, marginTop: 5 }}>{msg.text}</div>}
     </div>);
 }
 function Btn({ on, color, onClick, children }) {
