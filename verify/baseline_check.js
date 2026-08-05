@@ -1,0 +1,166 @@
+// ============================================================
+// verify/baseline_check.js — 렌더 산출물 L0 기계 검산 (스냅샷 무관).
+//
+//   node verify/baseline_check.js <스냅샷경로> [--json 출력경로]
+//   node verify/baseline_check.js data/render-snapshot-data-v3-fineract.js
+//   node verify/baseline_check.js "C:/.../render-snapshot-v3 (24).json"
+//
+// 목적: 팩 전환 전후·모델 간 산출물을 '같은 자'로 재기 위한 고정 기준선.
+//   verify/audit/render-audit-v1.json(2026-07-28, claude-haiku 584컬럼)의 L0 검산을
+//   재구현했다. 원본 산출물(render-audit-machine-findings.json)은 있으나 그것을
+//   만든 코드가 리포에 없어, 메시지 형식에서 규칙을 역설계하고 근거 축을 보강했다.
+//
+// 원 감사와 달라진 점 — V1(유령값)을 근거 유무로 3분한다:
+//   프롬프트 §codedict는 "권위에 도달했으면 정의 전체를 담는다 — 데이터에 아직
+//   나타나지 않은 값도 포함한다"고 요구한다. 따라서 '실데이터에 없는 값'이 곧
+//   오류가 아니다. reftable 그룹 정의로 뒷받침되면 정당한 저작이다.
+//   원 감사의 V1 89건은 이 구분 없이 세어져 있어 과다 계상 소지가 있다.
+//     ungrounded : 실데이터에도 reftable에도 없음      → 근거 없는 값 (major)
+//     reftable   : 실데이터엔 없으나 그룹 정의에 있음   → 정당 (권위 도달)
+//     observed   : 실데이터에 있음                     → 정당
+//
+// 판정은 '규율 위반'이지 '정답 여부'가 아니다. 라벨의 옳고 그름은 여기서 재지
+// 않는다 — 한국어 번역이 허용되어 문자열 대조가 성립하지 않기 때문이다.
+// ============================================================
+const fs = require("fs"), path = require("path");
+
+const ROOT = path.join(__dirname, "..");
+function loadSnapshot(p) {
+  const abs = path.isAbsolute(p) ? p : path.join(ROOT, p);
+  const txt = fs.readFileSync(abs, "utf8");
+  if (/\.json$/i.test(abs)) return JSON.parse(txt);
+  // window.RenderSnapshotV3 = {...};  형태의 js 번들
+  const g = { window: {} };
+  new Function("window", txt)(g.window);
+  const k = Object.keys(g.window).find((x) => g.window[x] && g.window[x].results);
+  if (!k) throw new Error("스냅샷 전역을 못 찾음: " + abs);
+  return g.window[k];
+}
+function loadStore() {
+  const g = { window: {} };
+  new Function("window", fs.readFileSync(path.join(ROOT, "data/signal-store-fineract.js"), "utf8"))(g.window);
+  return g.window.SIGNAL_STORE;
+}
+
+// reftable 그룹 확정 규칙 — 이름 토큰 일치 ∧ 값집합 포함 ∧ 값 3종 이상.
+// 값 1~2종에서는 우연 일치가 대량 발생하므로(코드성 컬럼 104개가 1~2종) 가드가 필수다.
+const norm = (s) => String(s).toLowerCase().replace(/[^a-z0-9]/g, "");
+const strip = (n) => norm(n).replace(/(cvid|id|enum|type|code|status)$/, "");
+function linkGroup(col, dump) {
+  const p = col.profile;
+  if (!p || !p.present || !(p.distinct_sample || []).length) return null;
+  const vals = p.distinct_sample.map(String);
+  if (vals.length < 3) return null;
+  const cands = Object.entries(dump)
+    .filter(([, rows]) => vals.every((v) => rows[v] !== undefined))
+    .map(([g]) => g);
+  const base = strip(col.schema.name);
+  if (base.length <= 2) return null;
+  const named = cands.filter((g) => norm(g).includes(base) || base.includes(norm(g).replace(/enum$/, "")));
+  return named.length === 1 ? named[0] : null;
+}
+
+function check(snap, store) {
+  const dump = store.reftable_dump, cols = store.columns;
+  const F = {};                                  // 규칙 → [[cid, 설명]]
+  const add = (r, cid, msg) => (F[r] = F[r] || []).push([cid, msg]);
+  const linked = {};
+  let n = 0, withCd = 0;
+
+  for (const [cid, res] of Object.entries(snap.results || {})) {
+    const a = res.answer; if (!a) continue;
+    n++;
+    const col = cols[cid] || {};
+    const prof = col.profile || {};
+    const orm = col.orm || {};
+    const distinct = new Set((prof.distinct_sample || []).map(String));
+    // 프로파일이 비어 있으면 실데이터 대조 자체가 불가 — 오류가 아니라 '미확인'이다.
+    // (원 감사의 W1_codedict_미확인값이 이 경우다. 재현 15/15 일치)
+    const unverifiable = distinct.size === 0;
+    const cd = a.codedict || [];
+    const cap = (a.capability || {}).primary || null;
+    const alts = (a.capability || {}).alternatives || [];
+    const agg = (a.aggregation || {}).additive || null;
+
+    // ── codedict ──
+    if (cd.length) {
+      withCd++;
+      const g = linkGroup(col, dump);
+      if (g) linked[cid] = g;
+      const rows = g ? dump[g] : null;
+      const ghost = [], byRef = [];
+      for (const e of cd) {
+        const v = String(e.value);
+        if (distinct.has(v)) continue;
+        if (rows && rows[v] !== undefined) { byRef.push(v); continue; }
+        ghost.push(v);
+      }
+      if (unverifiable)
+        add("W1_codedict_미확인값", cid, `[${cd.map((e) => String(e.value)).join(", ")}] (프로파일 비어 대조 불가)`);
+      else if (ghost.length)
+        add("V1_codedict_근거없는값", cid, `codedict [${ghost.join(", ")}] 은 실데이터에도 reftable에도 없음`);
+      if (byRef.length) add("I_codedict_정의보강", cid, `[${byRef.join(", ")}] 은 그룹 '${g}' 정의로 뒷받침 (정당)`);
+      // 그룹이 확정됐는데 정의에 없는 값을 담았으면 남의 코드표 의심
+      if (rows) {
+        const outside = cd.map((e) => String(e.value)).filter((v) => rows[v] === undefined);
+        if (outside.length) add("V6_그룹정의_이탈", cid, `그룹 '${g}' 정의 밖 값 [${outside.join(", ")}]`);
+      }
+      const labeled = new Set(cd.map((e) => String(e.value)));
+      const miss = [...distinct].filter((v) => !labeled.has(v));
+      if (miss.length) add("W2_codedict_누락값", cid, `distinct [${miss.join(", ")}] 라벨 없음`);
+    } else if (cap === "dimension_categorical" && distinct.size && distinct.size <= 12) {
+      add("W8_범주인데_codedict없음", cid, `distinct ${distinct.size}종인데 codedict 비어 있음`);
+    }
+
+    // ── capability / aggregation ──
+    if (!cap) add("V5_capability_미채움", cid, "primary=None");
+    // additive="no"(합산 무의미)는 비-measure에 붙어도 해롭지 않다 — 합산을 부추기는
+    // semi/yes만 위반으로 센다. 원 감사와 W4 10/10 · V4 2/2 일치.
+    const sums = agg === "semi" || agg === "yes";
+    if (sums && cap !== "measure") add("W4_additive_비measure", cid, `additive=${agg}, capability=${cap}`);
+    if (sums && /Date|Time|Instant/.test(String(orm.java_type || "")))
+      add("V4_additive_타입모순", cid, `additive=${agg}, java_type=${orm.java_type}`);
+
+    // ── confidence 규율 (프롬프트 §confidence) ──
+    if (alts.length && a.confidence === "HIGH")
+      add("V7_alternatives있는데_HIGH", cid, `alternatives=${JSON.stringify(alts)}`);
+    if (a.confidence === "LOW" && a.needs_review === false)
+      add("W7_LOW인데_review아님", cid, "");
+    if (a.needs_review === false && /미확인|확인 필요|찾지 못|없음|불가/.test(String(a.review_note || "")))
+      add("W9_미확인언급_review아님", cid, String(a.review_note).replace(/\s+/g, " ").slice(0, 70));
+  }
+  return { F, n, withCd, linked };
+}
+
+// ── 실행 ──
+const args = process.argv.slice(2);
+const src = args[0];
+if (!src) { console.error("사용법: node verify/baseline_check.js <스냅샷경로> [--json 출력경로]"); process.exit(1); }
+const snap = loadSnapshot(src), store = loadStore();
+const { F, n, withCd, linked } = check(snap, store);
+
+const MAJOR = Object.keys(F).filter((k) => k.startsWith("V"));
+const MINOR = Object.keys(F).filter((k) => k.startsWith("W"));
+const INFO = Object.keys(F).filter((k) => k.startsWith("I"));
+const sum = (ks) => ks.reduce((s, k) => s + F[k].length, 0);
+
+console.log(`\n스냅샷 : ${src}`);
+console.log(`모델   : ${snap.model || "?"} · prompt ${snap.prompt_id || "?"} · ${snap.created || ""}`);
+console.log(`컬럼   : ${n} · codedict 보유 ${withCd} · reftable 그룹 확정 ${Object.keys(linked).length}`);
+console.log(`\n── major (소비 시 오답 유발) ── 합계 ${sum(MAJOR)}`);
+for (const k of MAJOR.sort()) console.log(`  ${k.padEnd(28)} ${String(F[k].length).padStart(4)}`);
+console.log(`\n── minor ── 합계 ${sum(MINOR)}`);
+for (const k of MINOR.sort()) console.log(`  ${k.padEnd(28)} ${String(F[k].length).padStart(4)}`);
+if (INFO.length) {
+  console.log(`\n── 참고 ──`);
+  for (const k of INFO.sort()) console.log(`  ${k.padEnd(28)} ${String(F[k].length).padStart(4)}`);
+}
+const ji = args.indexOf("--json");
+if (ji >= 0 && args[ji + 1]) {
+  const out = { kind: "render-baseline", version: 1, snapshot: src,
+    model: snap.model, prompt_id: snap.prompt_id, created: snap.created,
+    columns: n, with_codedict: withCd, linked_groups: linked,
+    totals: { major: sum(MAJOR), minor: sum(MINOR) }, findings: F };
+  fs.writeFileSync(args[ji + 1], JSON.stringify(out, null, 1));
+  console.log(`\n저장: ${args[ji + 1]}`);
+}

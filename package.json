@@ -8,6 +8,7 @@
     "check:data": "python3 verify/check_data.py",
     "check:harness": "node verify/harness_test.js",
     "check:api": "node verify/live_api_test.js",
+    "check:baseline": "node verify/baseline_check.js data/render-snapshot-data-v3-fineract.js",
     "check:gateway": "node verify/gateway_test.js"
   },
   "devDependencies": {
