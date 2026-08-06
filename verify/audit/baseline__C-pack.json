@@ -72,7 +72,7 @@
   "valued": 429
  },
  "totals": {
-  "major": 37,
+  "major": 30,
   "minor": 95
  },
  "findings": {
@@ -1702,34 +1702,34 @@
     "[5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 31, 32, 33, 36, 37, 39, 40, 41, 42, 43] 은 그룹 'transaction_type_enum' 정의로 뒷받침 (정당)"
    ]
   ],
-  "V6_그룹정의_이탈": [
+  "I_enum이_reftable보다_넓음": [
    [
     "glim_accounts.loan_status_id",
-    "그룹 'loan_status_id' 정의 밖 값 [303, 304]"
+    "[303, 304] 은 LoanStatus 정의에만 있음 (1차 권위 채택)"
    ],
    [
     "m_loan.loan_type_enum",
-    "그룹 'loan_type_enum' 정의 밖 값 [0, 3, 4, 5]"
+    "[0, 3, 4, 5] 은 AccountType 정의에만 있음 (1차 권위 채택)"
    ],
    [
     "m_loan.interest_period_frequency_enum",
-    "그룹 'interest_period_frequency_enum' 정의 밖 값 [0, 1, 4, 5]"
+    "[0, 1, 4, 5] 은 PeriodFrequencyType 정의에만 있음 (1차 권위 채택)"
    ],
    [
     "m_loan.repayment_period_frequency_enum",
-    "그룹 'repayment_period_frequency_enum' 정의 밖 값 [3, 4, 5]"
+    "[3, 4, 5] 은 PeriodFrequencyType 정의에만 있음 (1차 권위 채택)"
    ],
    [
     "m_loan.amortization_method_enum",
-    "그룹 'amortization_method_enum' 정의 밖 값 [2]"
+    "[2] 은 AmortizationMethod 정의에만 있음 (1차 권위 채택)"
    ],
    [
     "m_loan.term_period_frequency_enum",
-    "그룹 'term_period_frequency_enum' 정의 밖 값 [4, 5]"
+    "[4, 5] 은 PeriodFrequencyType 정의에만 있음 (1차 권위 채택)"
    ],
    [
     "m_loan.loan_status_id",
-    "그룹 'loan_status_id' 정의 밖 값 [303, 304]"
+    "[303, 304] 은 LoanStatus 정의에만 있음 (1차 권위 채택)"
    ]
   ],
   "W8_범주인데_codedict없음": [

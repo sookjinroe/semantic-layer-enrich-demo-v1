@@ -127,10 +127,19 @@ function check(snap, store) {
       else if (ghost.length)
         add("V1_codedict_근거없는값", cid, `codedict [${ghost.join(", ")}] 은 실데이터에도 reftable에도 없음`);
       if (byRef.length) add("I_codedict_정의보강", cid, `[${byRef.join(", ")}] 은 그룹 '${g}' 정의로 뒷받침 (정당)`);
-      // 그룹이 확정됐는데 정의에 없는 값을 담았으면 남의 코드표 의심
+      // 그룹이 확정됐는데 정의에 없는 값을 담았으면 남의 코드표 의심.
+      // 단 enum 선언은 1차 권위다 — reftable(r_enum_value 데이터)이 그 부분집합인 경우가
+      // 흔하다. 2026-08-06 실측: V6 7건이 전부 이 경우였고, 이탈값이 정확히 enum에만 있는
+      // 값이었다(loan_status_id reftable 10값 ⊂ LoanStatus enum 12값의 303·304 등).
+      // 에이전트는 프롬프트의 "권위에 도달했으면 정의 전체를 담는다"를 지킨 것이다.
       if (rows) {
-        const outside = cd.map((e) => String(e.value)).filter((v) => rows[v] === undefined);
+        const outside = cd.map((e) => String(e.value))
+          .filter((v) => rows[v] === undefined && !(enumCodes && enumCodes.has(v)));
         if (outside.length) add("V6_그룹정의_이탈", cid, `그룹 '${g}' 정의 밖 값 [${outside.join(", ")}]`);
+        const byEnumOnly = cd.map((e) => String(e.value))
+          .filter((v) => rows[v] === undefined && enumCodes && enumCodes.has(v));
+        if (byEnumOnly.length)
+          add("I_enum이_reftable보다_넓음", cid, `[${byEnumOnly.join(", ")}] 은 ${edef.type} 정의에만 있음 (1차 권위 채택)`);
       }
       const labeled = new Set(cd.map((e) => String(e.value)));
       const miss = [...distinct].filter((v) => !labeled.has(v));
