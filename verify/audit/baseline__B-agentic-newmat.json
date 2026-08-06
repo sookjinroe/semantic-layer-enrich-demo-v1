@@ -80,7 +80,7 @@
  },
  "totals": {
   "major": 39,
-  "minor": 162
+  "minor": 99
  },
  "findings": {
   "I_정당한_codedict_비움": [
@@ -211,324 +211,6 @@
    [
     "m_savings_account_transaction.office_id",
     "FK·감사 컬럼 — ④가 코드사전 대상에서 제외"
-   ]
-  ],
-  "W9_미확인언급_review아님": [
-   [
-    "m_client.image_id",
-    "컬럼은 외부 이미지 저장소 또는 시스템 내 이미지 엔티티의 외래키 역할을 하는 것으로 확인됨. 코드에서 EntityImageI"
-   ],
-   [
-    "m_client.firstname",
-    "프로필에서 '혜진', '지훈' 등 한글 이름이 관찰되어 컬럼명('firstname', 보통 영문명)과 실제 데이터가 불일치함."
-   ],
-   [
-    "m_loan.group_id",
-    "외래키 제약(1:N)과 Java 타입(Group)으로 역할은 명확하나, 실제 값이 전무하여 코드 매핑을 실데이터로 검증하지 못"
-   ],
-   [
-    "m_loan.glim_id",
-    "ORM 선언(@ManyToOne, java_type=GroupLoanIndividualMonitoringAccount)으로 컬"
-   ],
-   [
-    "m_loan.fund_id",
-    "ORM과 스키마 정의(@ManyToOne, FK 제약)를 통해 m_fund.id로의 외래키 관계가 명확히 확인됨. 다만 현재 "
-   ],
-   [
-    "m_loan.loan_transaction_strategy_code",
-    "실데이터에는 'mifos-standard-strategy' 단일 값만 존재하나, 공식적인 코드 정의(enum 또는 공통코드)는"
-   ],
-   [
-    "m_loan.loan_transaction_strategy_name",
-    "실데이터에는 '-' 값만 존재하지만, DB migration 스크립트에서 'Penalties, Fees, Interest, P"
-   ],
-   [
-    "m_loan.currency_code",
-    "ISO 4217 표준 3자리 문자열임을 코드 정의(MonetaryCurrency)로 확인했으나, 시스템 전체의 허용된 화폐 코"
-   ],
-   [
-    "m_loan.recurring_moratorium_principal_periods",
-    "원금 유예 기간 수(회차)임을 코드 주석과 필드명으로 확인했으나, 구체적인 라벨 매핑(enum)이나 비즈니스 규칙(예: 최대값"
-   ],
-   [
-    "m_loan.grace_interest_free_periods",
-    "ORM 및 도메인 코드에서 '이자 과금 유예 기간'으로 명확히 식별됨. 다만 실제 대출 건에서 전수 NULL 상태라 값의 분포"
-   ],
-   [
-    "m_loan.grace_on_arrears_ageing",
-    "실데이터(null_rate 100%)로 인해 실제 사용 값의 분포를 확인할 수 없음. Swagger 문서에서 예시값 3일이 제"
-   ],
-   [
-    "m_loan.enable_down_payment",
-    "실제 데이터에서는 '0'(False) 값만 관찰됨. 시스템 정의상 boolean 타입이므로 '1'(True) 값도 유효할 것으"
-   ],
-   [
-    "m_loan.disbursed_amount_percentage_for_down_payment",
-    "값이 비율(%)이므로 합계는 무의미함(예: 10%+20%=30%가 아님). 현재 데이터가 거의 비어 있어 실수치 분포 확인 불"
-   ],
-   [
-    "m_loan.sync_disbursement_with_meeting",
-    "실데이터에서 모든 값이 NULL 이므로 실제 비즈니스 의미(예: 일회성 방출 시에만 적용되는지 등)를 확인할 길이 없다. 코드"
-   ],
-   [
-    "m_loan.capitalized_income_derived",
-    "실데이터에서 모든 값이 0으로 동일하게 관측됨. 이 기능의 사용 사례가 없는지, 아니면 초기화 값이 0인 상태인지 확인 필요."
-   ],
-   [
-    "m_loan.principal_disbursed_derived",
-    "정의상 원금 지급 잔액/누적액으로, 시점별 스냅샷이므로 additive는 semi로 판단. 그러나 현재 데이터가 모두 0이라 "
-   ],
-   [
-    "m_loan.principal_writtenoff_derived",
-    "실데이터가 전수 0으로 관측되어 금액 특성을 실물로 검증하지 못함. 다만 ORM 이름(totalPrincipalWrittenO"
-   ],
-   [
-    "m_loan.interest_charged_derived",
-    "실데이터가 모두 0이며, 코드상 정의(enum)가 발견되지 않았습니다. 'derived' 접미사 및 'totalInterest"
-   ],
-   [
-    "m_loan.interest_writtenoff_derived",
-    "컬럼의 역할(이자 상각 누계액)과 성격(금액)은 명확하나, 시스템 내 실제 상각 데이터가 없어 실물 검증이 불가능함. 현재 전"
-   ],
-   [
-    "m_loan.interest_outstanding_derived",
-    "실데이터가 모두 0이라 집계 방향(반가산)과 컬럼 역할(측정치)이 이론적 정의에 기반함. 실제 거래 발생 시 금액이 쌓이는지 "
-   ],
-   [
-    "m_loan.penalty_charges_charged_derived",
-    "컬럼의 역할(위약금 금액)과 구조(NUMERIC, BigDecimal)는 명확하나, 현재 데이터베이스에 실제 위약금 발생 기록"
-   ],
-   [
-    "m_loan.penalty_charges_waived_derived",
-    "ORM 필드명(totalPenaltyChargesWaived)과 컬럼명(penalty_charges_waived_derived"
-   ],
-   [
-    "m_loan.fee_charges_outstanding_derived",
-    "ORM과 코드(LoanSummary.java)에서 '미납 수수료'라는 의미와 BigDecimal 타입, ADDITIVE 특성("
-   ],
-   [
-    "m_loan.total_waived_derived",
-    "현재 프로파일 데이터에서 해당 컬럼의 값이 전행 0 으로 확인되어 실제 사용 패턴이나 단위를 관찰할 수 없음. 'total_w"
-   ],
-   [
-    "m_loan.total_outstanding_derived",
-    "현재 샘플 데이터의 모든 값이 0이라 실제 값 분포를 통한 검증이 불가능하다. 그러나 ORM 정의(BigDecimal)와 필드"
-   ],
-   [
-    "m_loan.total_recovered_derived",
-    "실데이터가 모두 NULL(100%)이라 실제 저장 형식이나 값의 유효성을 검증하지 못함. 코드상 LoanBalanceServi"
-   ],
-   [
-    "m_loan.max_outstanding_loan_balance",
-    "현재 데이터는 모두 NULL(비어 있음)이나, 소멸되지 않은 최신 코드(Loan.java)에 정의가 명확히 존재함. '최대 한"
-   ],
-   [
-    "m_loan.interest_recalcualated_on",
-    "실제 데이터가 모두 NULL 로 인해 저장 형식을 Java.LocalDate 의 기본 형식(YYYY-MM-DD)으로 추정한 상"
-   ],
-   [
-    "m_loan.is_fraud",
-    "실데이터에서 distinct 값이 0(fraud 아님) 하나뿐이라 true(사기)일 경우의 라벨(예: '사기 의심', '확인된"
-   ],
-   [
-    "m_loan.fixed_principal_percentage_per_installment",
-    "실데이터가 모두 비어 있어(format, codedict 미확인) 실제 값 분포를 확인할 수 없음. capability는 '비"
-   ],
-   [
-    "m_loan.charged_off_by_userid",
-    "이 컬럼은 직원 ID(FK)이므로 코드 사전 적용 불가."
-   ],
-   [
-    "m_loan_charge.charge_payment_mode_enum",
-    "실데이터에는 0과 1 두 가지 값만 존재하나, Fineract의 코드 구조상 이 컬럼은 '납비 시기'를 의미하는 Enum(Lo"
-   ],
-   [
-    "m_loan_charge.amount_writtenoff_derived",
-    "실제 사용 데이터가 전무(100% NULL)하여 집계 특성의 실제 동작 검증이 불가능합니다. 코드상 잔액 조정 로직(amoun"
-   ],
-   [
-    "m_loan_charge_paid_by.installment_number",
-    "회차의 의미(1=첫 회차 등)는 컬럼명과 데이터 분포(1~12의 연속성)로 명확하나, 명시적인 Enum 정의나 코드 매핑은 코"
-   ],
-   [
-    "m_loan_installment_charge.is_paid_derived",
-    "ORM 은 불리언으로 선언되었으나 실데이터에는 0(미납) 만 존재한다. 1(납부) 값이 아직 생성되지 않은 상태이거나, 데이터"
-   ],
-   [
-    "m_loan_installment_charge.waived",
-    "ORM과 도메인 클래스(LoanInstallmentCharge 등)에서 명확히 boolean 타입으로 선언되어 있음(0 또는 "
-   ],
-   [
-    "m_loan_recalculation_details.rest_frequency_weekday_enum",
-    "별도 코드 정의는 없으나, Fineract의 DayOfWeekType 표준 관례(1=월~7=일)를 따름. 실데이터가 1~7로 "
-   ],
-   [
-    "m_loan_recalculation_details.disallow_interest_calc_on_past_due",
-    "컬럼 이름(disallowInterestCalculationOnPastDue)과 실데이터(0/1 분포)로 연체 시 이자 계산 "
-   ],
-   [
-    "m_loan_overdue_installment_charge.frequency_number",
-    "enum 선언이 발견되지 않아 정확한 라벨 매핑을 확인할 수 없음. 실데이터 상 1~5의 값을 가지며, API 명세에서 'fr"
-   ],
-   [
-    "m_loan_repayment_schedule.penalty_charges_writtenoff_derived",
-    "코드 정의와 데이터 구조상 명확한 금액 측정값이나, 현재 데이터셋에서 실제 채워진 값이 없어 실물 검증 불가. 상각 처리 로직"
-   ],
-   [
-    "m_loan_repayment_schedule.accrual_penalty_charges_derived",
-    "실데이터가 전무하여(null_rate=1.0) 값의 실제 분포를 검증하지 못함. 코드상 선언과 필드명(penaltyAccrue"
-   ],
-   [
-    "m_loan_repayment_schedule.recalculated_interest_component",
-    "ORM(java_type: boolean)과 스키마(type: INTEGER) 간 타입 불일치 있음(0/1 매핑 추정). 실데"
-   ],
-   [
-    "m_loan_term_variations.date_value",
-    "실데이터가 전무하여 저장 형식(YYYYMMDD 등)을 검증할 수 없음. ORM 정의(LocalDate)에 근거해 날짜형으로 판"
-   ],
-   [
-    "m_loan_term_variations.last_modified_by",
-    "last_modified_by 는 시스템 관리용 식별자로서 NL 질문의 집계나 필터링 대상이 되지 않음. 값 1,2,3 은 직"
-   ],
-   [
-    "m_loan_transaction_relation.created_by",
-    "ORM(AbstractAuditableCustom)에서 createdBy는 Long 타입이며, 코드상 audit 필드로 사용된"
-   ],
-   [
-    "m_deposit_account_on_hold_transaction.created_date",
-    "ORM 은 LocalDateTime(시각 포함)을 선언하나, 실제 데이터는 날짜만('YYYY-MM-DD') 저장되고 있다. 시"
-   ],
-   [
-    "m_deposit_account_on_hold_transaction.created_by",
-    "생성자 ID에 해당하는 코드 값 매핑(Enum 등)을 코드베이스에서 찾지 못했다. 일반적인 PK 참조용 Long 타입으로 판단"
-   ],
-   [
-    "m_deposit_account_on_hold_transaction.last_modified_by",
-    "실데이터가 단일 값(1)으로만 구성되어 있어 실제 운영 데이터에서 다양한 사용자 ID가 채워지는지 확인할 수 없음. 코드상 e"
-   ],
-   [
-    "m_deposit_product_term_and_preclosure.pre_closure_penal_applicable",
-    "ORM 상 타입은 boolean이며, 실데이터는 전부가 1(적용)로 고정되어 있어 0(미적용) 값이 존재하지 않습니다. 따라서"
-   ],
-   [
-    "m_deposit_product_term_and_preclosure.in_multiples_of_deposit_term",
-    "ENUM 또는 공통코드 정의가 코드베이스에서 확인되지 않았음. 컬럼명(in_multiples_of_deposit_term)과 "
-   ],
-   [
-    "m_savings_product.min_required_opening_balance",
-    "실데이터가 전행 누락(null_rate 100%)하여 현재 값을 검증할 수 없음. 컬럼명('min_required...')과 "
-   ],
-   [
-    "m_savings_product.allow_overdraft",
-    "ORM 상 boolean 필드지만 DB 에는 정수(0)로 저장됨. 실데이터에서 1(활성) 값이 관측되지 않아 '활성' 라벨은 "
-   ],
-   [
-    "m_savings_product.overdraft_limit",
-    "실데이터가 전체 NULL이어서 실제 운영 중인지 확인 불가. 그러나 스키마(DECIMAL)와 도메인 모델(BigDecimal)"
-   ],
-   [
-    "m_savings_product.nominal_annual_interest_rate_overdraft",
-    "현재 데이터는 모든 행이 0으로 채워져 있어 실제 사용 패턴(분포)을 확인할 수 없습니다. 금리 필드이므로 합산(additiv"
-   ],
-   [
-    "m_savings_product.min_balance_for_interest_calculation",
-    "데이터가 전무하여(100% NULL) 실제 비즈니스에서 어떻게 사용되는지 확인할 수는 없지만, 컬럼명('min_balance_"
-   ],
-   [
-    "m_savings_account.rejectedon_userid",
-    "ORM(ManyToOne)과 Java 코드(AppUser)가 명확하게 사용자 엔티티 참조임을 확인함. 실데이터가 전량 NULL"
-   ],
-   [
-    "m_savings_account.withdrawnon_date",
-    "실데이터가 전수 NULL이라 실제 저장 형식(YYYY-MM-DD인지 YYYYMMDD 등)을 검증할 수 없음. ORM 정의(Lo"
-   ],
-   [
-    "m_savings_account.reason_for_block",
-    "타입이 TEXT이며 enum 정의가 없어 코드사전이 존재하지 않습니다. 데이터가 전무(null_rate=1)하여 실제 사용 패"
-   ],
-   [
-    "m_savings_account.min_required_opening_balance",
-    "실제 데이터에서 값이 0으로 단일하게 고정되어 있습니다. '비요구'라는 라벨은 이 값이 실질적인 조건이 아님을 의미하는 업무적"
-   ],
-   [
-    "m_savings_account.allow_overdraft",
-    "ORM 상 boolean 타입이나 데이터상 0/1 정수형으로 저장되지만, 비즈니스적으로 명확한 '허용/불가' 라벨 매핑(enu"
-   ],
-   [
-    "m_savings_account.nominal_annual_interest_rate_overdraft",
-    "이름상 금리(비율) 컬럼으로 집계 시 합계는 무의미하므로 additive=no로 판단했습니다. 현재 데이터가 전량 0이어서 실"
-   ],
-   [
-    "m_savings_account.min_overdraft_for_interest_calculation",
-    "실데이터에서 모든 행이 0으로 동일하여(분포 없음), 현재 시스템에서 실제로 사용되는 임계값인지 또는 기본값인지 확인 필요. "
-   ],
-   [
-    "m_savings_account.start_interest_calculation_date",
-    "실데이터가 전량 NULL 이어서 실제 저장 형식(YYYY-MM-DD 등)을 확인할 수 없음. Java 타입(LocalDate)"
-   ],
-   [
-    "m_savings_account.total_penalty_charge_derived",
-    "실데이터가 전량 NULL이어서 값의 유효성이나 범위 확인 불가. 코드는 대출(Loan) 도메인에서 벌금 합계로 사용됨. 저장 "
-   ],
-   [
-    "m_savings_account_charge.fee_on_month",
-    "값이 1~31 범위의 일자(day)를 나타내는 것이 코드의 필드명(feeOnMonth)과 인접 컬럼(feeOnDay, feeI"
-   ],
-   [
-    "m_savings_account_charge.fee_on_day",
-    "코드를 통해 '월 내 일자'임을 확인했으나(1~31), 공식적인 코드 딕셔너리는 존재하지 않음. 실제 데이터가 모두 null "
-   ],
-   [
-    "m_savings_account_charge.charge_reset_date",
-    "데이터가 전량 NULL(100%)이라 실제 저장된 날짜 문자열 형식(YYYY-MM-DD인지 YYYYMMDD인지 등)을 검증할 "
-   ],
-   [
-    "m_savings_account_charge.free_withdrawal_count",
-    "실제 운영 데이터가 전무(100%가 0)하여 컬럼의 유효성 확인 불가. 'free_withdrawal_count' 명칭과 IN"
-   ],
-   [
-    "m_savings_account_charge.calculation_on_amount",
-    "ORM 과 코드(SavingsAccountCharge.java) 를 통해 '수수료 산정 기준 금액'임을 확인했다. 계산 유형에"
-   ],
-   [
-    "m_savings_account_charge.amount_paid_derived",
-    "실데이터에 값이 없음(null_rate 100%)으로 현재 시스템 내 예금 수수료 납부 이력이 미비하거나 테스트 데이터 상태일"
-   ],
-   [
-    "m_savings_account_charge.waived",
-    "ORM 상 boolean 타입으로 선언되어 있으나, 실제 DB 값은 정수(0)로 저장됨. 1차 권위(enum/상수 선언)를 찾"
-   ],
-   [
-    "m_savings_account_charge.last_modified_by",
-    "실데이터 상 유일한 값 '1'이 실제 사용자 ID인지, 혹은 시스템 계정/플러그홀더 값인지 확인 필요. 현재는 수정 추적 용도"
-   ],
-   [
-    "m_savings_account_transaction.office_id",
-    "실제 사용 데이터가 부족해(모두 0) 지점 목록을 확인할 수 없음. 하지만 Office 엔티티 참조 관계는 명확하므로 지점별로"
-   ],
-   [
-    "m_savings_account_transaction.running_balance_derived",
-    "실데이터가 전량 0으로 통일되어 있어 실제 값의 분포를 확인할 수 없음. 잔액(balance)은 시점 스냅샷이므로 동일 시점에"
-   ],
-   [
-    "m_savings_account_transaction.is_reversal",
-    "실데이터상 값이 '0'으로만 관측되어 현재 반전 건이 존재하지 않으나, ORM이 boolean으로 선언되어 있으므로 논리적 의"
-   ],
-   [
-    "m_savings_account_transaction.last_modified_by",
-    "프로파일상 모든 값이 NULL이므로 실제 사용 여부는 확인 불가능하나, AbstractAuditableCustom 상속 관계를"
-   ],
-   [
-    "m_savings_account_transaction.reason_for_block",
-    "ORM 및 코드 상에서 단순 String 타입으로 정의되어 있고, 관련 enum이나 공통코드 테이블 연결이 발견되지 않음. 비"
-   ],
-   [
-    "m_savings_account_transaction.created_on_utc",
-    "실데이터가 전량 NULL 이어서 저장 형식(예: YYYY-MM-DD HH:mm:ss.SSSZ 등)을 확인할 수 없음. Java"
-   ],
-   [
-    "m_savings_account_transaction.last_modified_on_utc",
-    "실데이터가 전량 NULL 이라 저장 형식을 프로파일이 아닌 Java 타입(OffsetDateTime) 과 표준 JDBC 연동 "
    ]
   ],
   "Z_전량NULL": [
@@ -1467,6 +1149,72 @@
    [
     "m_client.status_enum",
     "distinct [700, 800] 라벨 없음"
+   ]
+  ],
+  "W9_사람확인요청인데_게이트_없음": [
+   [
+    "m_client.status_enum",
+    "참조 테이블 'status_enum'에 정의된 값(0, 100, 300, 600) 중 실제 데이터에 존재하지 않는 '0(Invalid)'은 제외"
+   ],
+   [
+    "m_loan.glim_id",
+    "ORM 선언(@ManyToOne, java_type=GroupLoanIndividualMonitoringAccount)으로 컬럼의 역할(외래키)"
+   ],
+   [
+    "m_loan.fund_id",
+    "ORM과 스키마 정의(@ManyToOne, FK 제약)를 통해 m_fund.id로의 외래키 관계가 명확히 확인됨. 다만 현재 데이터가 전량 NU"
+   ],
+   [
+    "m_loan.loan_transaction_strategy_name",
+    "실데이터에는 '-' 값만 존재하지만, DB migration 스크립트에서 'Penalties, Fees, Interest, Principal o"
+   ],
+   [
+    "m_loan.total_repayment_derived",
+    "실제 데이터가 모두 0으로 통일되어 있어 '파생값(Derived)'이 아직 계산되지 않았는지, 혹은 특정 조건에서만 채워지는지 확인이 필요합니다"
+   ],
+   [
+    "m_loan.max_outstanding_loan_balance",
+    "현재 데이터는 모두 NULL(비어 있음)이나, 소멸되지 않은 최신 코드(Loan.java)에 정의가 명확히 존재함. '최대 한도액'이라는 업무 "
+   ],
+   [
+    "m_loan_transaction.manually_adjusted_or_reversed",
+    "ORM은 이 컬럼을 boolean 유형으로 선언하고 있으나, 실제 데이터베이스에는 정수형(0)로 저장되어 있습니다. 코드 내에서는 '0'을 'F"
+   ],
+   [
+    "m_deposit_account_term_and_preclosure.in_multiples_of_deposit_term",
+    "ORM과 도메인 코드(DepositTermDetail.java)를 통해 '예금 기간의 최소 배수 단위'임을 확인했습니다. 데이터가 모두 NULL"
+   ],
+   [
+    "m_deposit_product_term_and_preclosure.in_multiples_of_deposit_term",
+    "ENUM 또는 공통코드 정의가 코드베이스에서 확인되지 않았음. 컬럼명(in_multiples_of_deposit_term)과 NULL 데이터 분"
+   ],
+   [
+    "m_savings_product.short_name",
+    "코드값(FXD, RCR, SAV)의 정확한 업무 라벨(정기적금, 적립식 등)은 코드 매핑이 명시되어 있지 않아 누락됨. 다만 컬럼의 역할(상품 "
+   ],
+   [
+    "m_savings_product.overdraft_limit",
+    "실데이터가 전체 NULL이어서 실제 운영 중인지 확인 불가. 그러나 스키마(DECIMAL)와 도메인 모델(BigDecimal)이 명확히 일치하며"
+   ],
+   [
+    "m_savings_product.min_overdraft_for_interest_calculation",
+    "ORM 상 BigDecimal 타입이며, 프로파일상 모든 행이 0인 단일 값을 가진다. '최소 차입금'은 일반적으로 행별 설정값(설정값 기준)이"
+   ],
+   [
+    "m_savings_account.reason_for_block",
+    "타입이 TEXT이며 enum 정의가 없어 코드사전이 존재하지 않습니다. 데이터가 전무(null_rate=1)하여 실제 사용 패턴 확인이 불가합니"
+   ],
+   [
+    "m_savings_account.nominal_annual_interest_rate_overdraft",
+    "이름상 금리(비율) 컬럼으로 집계 시 합계는 무의미하므로 additive=no로 판단했습니다. 현재 데이터가 전량 0이어서 실제 적용 값의 범위"
+   ],
+   [
+    "m_savings_account.min_required_balance",
+    "최소 잔액 금액은 합산(additive)이 의미 없는 지표이므로 additive=no 로 설정함. 데이터가 전무하므로 현재 운영상 미사용 항목임"
+   ],
+   [
+    "m_savings_account_transaction.reason_for_block",
+    "ORM 및 코드 상에서 단순 String 타입으로 정의되어 있고, 관련 enum이나 공통코드 테이블 연결이 발견되지 않음. 비어 있는 값들이 자"
    ]
   ],
   "I_후보채택": [

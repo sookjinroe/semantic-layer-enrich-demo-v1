@@ -110,7 +110,7 @@
  },
  "totals": {
   "major": 20,
-  "minor": 191
+  "minor": 104
  },
  "findings": {
   "I_후보채택": [
@@ -441,6 +441,168 @@
    [
     "m_deposit_product_term_and_preclosure.pre_closure_penal_interest_on_enum",
     "value_only 후보 23개 중 'Customer Identifier' 채택"
+   ]
+  ],
+  "W9_사람확인요청인데_게이트_없음": [
+   [
+    "glim_accounts.application_id",
+    "FK 선언이 없으나 이름과 숫자 타입으로 참조키 역할이 명확함. 실제 데이터는 모두 0으로 통일되어 있어 현재 조회 이력이 없거나 시스템 초기 "
+   ],
+   [
+    "m_loan.accrued_till",
+    "컬럼명과 NULL 패턴(상각·만료 대출에만 채워짐 추정)으로 시간 차원 필터/그룹핑 역할은 명확함. 다만 단일값만 관찰되어 실제 다중값 여부와 "
+   ],
+   [
+    "m_client.is_staff",
+    "ORM에서 java_type이 boolean으로 선언되어 있으나, DB 타입은 INTEGER(0/1)로 저장됨. 코드값의 라벨 의미(0=직원 아"
+   ],
+   [
+    "m_client.middlename",
+    "텍스트 필드로, 고정된 코드 체계가 없어 보인다. NULL이 95.4%로 압도적이므로 조회 시 실질적 가치가 제한적이다. 필드의 실제 용도(예:"
+   ],
+   [
+    "m_deposit_account_term_and_preclosure.maturity_date",
+    "컬럼이 LocalDate 타입으로 선언되어 있어 날짜 필터링 용도는 확실하나, null_rate=1 로 현재 운영 데이터에 값이 없음. 실제 운"
+   ],
+   [
+    "m_savings_account.interest_calculation_days_in_year_type_enum",
+    "코드값과 라벨은 CommonEnumerations.java의 daysInYearType() 메서드에서 확인됨(DaysInYearType enum"
+   ],
+   [
+    "m_savings_account.interest_posting_period_enum",
+    "enum 선언(SavingsPostingInterestPeriodType)과 값 매핑은 코드에서 확인됨. 현재 프로파일은 값 4(월간)만 존재하"
+   ],
+   [
+    "m_loan.interest_rate_differential",
+    "NUMERIC 타입이고 현재 모든 행에서 0의 값만 존재하여 데이터 수준에서 실제 운영 범위를 확인할 수 없음. 금리 차등 정책에 대해 비즈니스"
+   ],
+   [
+    "m_loan_charge.amount_waived_derived",
+    "현재 전량 NULL 상태(null_rate=100%)로 실제 사용 이력이 없음. 금액 필드이므로 aggregation은 합계 기준으로 판정했으나"
+   ],
+   [
+    "m_loan_installment_charge.amount_writtenoff_derived",
+    "컬럼명과 타입(BigDecimal)에서 금액 필드로 확정되나, 전체 NULL 상태로 현재 운영 데이터에서 사용 중인지 확인 필요. 상각 처리 관"
+   ],
+   [
+    "m_loan_officer_assignment_history.createdby_id",
+    "사용자 ID 1, 2, 3과 실명·부서·이메일 등 사용자 엔티티의 연결이 코퍼스에 확인되지 않았다. 사용자 조회 테이블이나 AD 연동 설정을 확"
+   ],
+   [
+    "m_loan_recalculation_details.is_compounding_to_be_posted_as_transaction",
+    "ORM에서 Boolean 타입으로 선언되었고 프로파일에서 0/1 이진값만 확인됨. 표준 부울 의미로 해석했으나, 현재 모든 데이터가 0으로만 채"
+   ],
+   [
+    "m_loan_repayment_schedule.accrual_interest_derived",
+    "현재 null_rate=100% 상태로 실제 데이터가 없어 값의 저장 형식·정밀도·범위를 확인할 수 없음. 상각 이자 개념의 비즈니스 정의(언제"
+   ],
+   [
+    "m_loan_repayment_schedule.is_additional",
+    "ORM에서 boolean 타입으로 선언되었고 프로필에서 0/1 값만 확인됨. 라벨 1의 정확한 의미(추가 분할금 수정, 일부상환 추적 등)를 상"
+   ],
+   [
+    "m_loan_repayment_schedule.is_down_payment",
+    "ORM에서 java_type이 boolean으로 명시되어 있어 0/1 매핑은 확정. 다만 현재 데이터에 0만 존재하므로 값 1의 라벨이 실제 사"
+   ],
+   [
+    "m_loan_repayment_schedule.penalty_charges_writtenoff_derived",
+    "BigDecimal 타입이고 필드명에 '상각 처리됨(writtenoff)'을 나타내는 요금 컬럼이므로 금액 집계 대상으로 분류했으나, 현재 데이"
+   ],
+   [
+    "m_loan_reschedule_request.approved_on_date",
+    "ORM에서 LocalDate 타입으로 선언되어 날짜 필드임은 확실하나, 프로파일에서 전체 NULL(null_rate=1)이므로 실제 저장 형식을"
+   ],
+   [
+    "m_loan_reschedule_request.recalculate_interest",
+    "ORM에서 Boolean 타입으로 선언되어 있으나, 실제 저장 형식(0/1 또는 Y/N)은 데이터 부재로 확인 불가. 모든 행이 NULL이므로 "
+   ],
+   [
+    "m_loan_transaction.interest_portion_derived",
+    "이자 납입액은 거래 시점의 스냅샷이므로 SUM 은 같은 시점(또는 기간) 내 총이자에만 의미가 있다. 필드명의 'derived' 접미사는 계산 "
+   ],
+   [
+    "m_savings_account.min_overdraft_for_interest_calculation",
+    "카디널리티 1, 모든 값이 0으로 동일. 현재 데이터 범위에서는 실제 사용 이력이 관찰되지 않음. 초과인출 이자 계산 임계값의 동작 및 비즈니스"
+   ],
+   [
+    "m_savings_account.overdraft_limit",
+    "NUMERIC 타입의 금액 필드로 덧셈 집계가 자연스럽다. 다만 모든 데이터가 NULL이므로 실제 저장 형식(정수/소수점 자릿수)과 비즈니스 의"
+   ],
+   [
+    "m_savings_account.start_interest_calculation_date",
+    "ORM에서 LocalDate 타입으로 선언됨. 프로파일에서 100% NULL 상태이므로 저장 형식(YYYYMMDD 등)을 실데이터로 확인 불가."
+   ],
+   [
+    "m_savings_account.withhold_tax",
+    "정수 타입으로 저장된 불린 플래그(0/1). ORM에서 java_type이 boolean으로 선언되어 있어 역할은 명확하나, 코드값 라벨의 공식"
+   ],
+   [
+    "m_savings_account_charge.charge_reset_date",
+    "LocalDate 타입이므로 날짜 필드임은 확실하나, 프로파일에서 null_rate=1(모든 값 NULL)로 실제 저장 형식을 데이터로 확인할 "
+   ],
+   [
+    "m_savings_account_charge.free_withdrawal_count",
+    "카디널리티 1(모두 0)로 인해 실제 비즈니스 활용도가 불명확함. 이 컬럼이 현재 운영 중인 정책인지, 폐기된 필드인지 확인 필요. ORM에서 "
+   ],
+   [
+    "m_savings_account_transaction.is_lien_transaction",
+    "필드명과 ORM 자료형(Boolean)으로 0/1 불린 해석은 명확함. 다만 프로파일에서 값 1이 한 번도 관찰되지 않아 codedict의 라벨"
+   ],
+   [
+    "m_savings_account_transaction.payment_detail_id",
+    "ORM 선언에서 @ManyToOne 관계 확인. 현재 데이터가 100% NULL이므로 NL 쿼리에서 JOIN 대상으로 사용할 경우 모든 행이 필"
+   ],
+   [
+    "m_savings_account_transaction.release_id_of_hold_amount",
+    "컬럼이 100% NULL이라 실제 값의 형식과 의미를 확인할 수 없음. ORM에서 Long 타입이고 필드명이 ID를 나타내므로 거래를 참조하는 "
+   ],
+   [
+    "m_savings_product.min_required_balance",
+    "BigDecimal 타입이고 컬럼명이 금액 기준값을 시사하므로 measure로 분류했으나, 전체 행이 NULL(null_rate=1)이어서 실제"
+   ],
+   [
+    "m_savings_product.nominal_annual_interest_rate_overdraft",
+    "수치형 금리 필드로, 모든 데이터가 0으로 고정되어 있어 실제 운영 값의 형식(백분율/소수)과 범위를 확인할 수 없음. 초과인출 기능이 활성화된"
+   ],
+   [
+    "m_savings_product.overdraft_limit",
+    "BigDecimal 타입의 금액 필드로, 가산성 있는 금액이나 현재 프로덕션 데이터에서 100% NULL이므로 실제 활용 시기와 업무 정의를 상"
+   ],
+   [
+    "m_savings_product.withdrawal_fee_for_transfer",
+    "ORM에서 boolean 타입으로 선언되었으나 DB 스키마는 INTEGER. 프로파일에서 모든 행이 1값을 가짐 — 실제 운영 데이터에서 0값 "
+   ],
+   [
+    "m_loan.capitalized_income_derived",
+    "모든 행이 0 값이므로 현재 데이터에서 실제 사용 이력 없음. 필드명과 타입(금액)에 근거한 measure 분류이나, 실제 집계 적용 사례 또는"
+   ],
+   [
+    "m_loan.disbursed_amount_percentage_for_down_payment",
+    "현재 실데이터 프로파일이 없어 실제 저장 형식(정수/소수점 자릿수)과 값의 범위를 확인할 수 없음. 선금 비율의 가능한 범위(0~100, 또는 "
+   ],
+   [
+    "m_loan.grace_on_principal_periods",
+    "컬럼 의미와 범위는 코드 구조와 파라미터 명명으로 확인됨. 정수값(기간 수)이며 재무 계산에 덧셈 가능한 특성. 실제 데이터 분포가 없어 값의 "
+   ],
+   [
+    "m_loan.nominal_interest_rate_per_period",
+    "금리 데이터의 실제 저장 단위(예: 0.035 vs 3.5) 와 소수 자릿수 정책을 실데이터로 확인하지 못했음. 형식 선정 시 peek_prof"
+   ],
+   [
+    "m_loan.recurring_moratorium_principal_periods",
+    "구조적 역할(원금 유예 기간 개수)은 필드명과 JavaDoc, 대출 약관 조립 로직에서 명확하게 확인됨. 정수형 카운트 필드로 가산성(여러 대출"
+   ],
+   [
+    "m_deposit_account_term_and_preclosure.in_multiples_of_deposit_term",
+    "프로파일 데이터 없어 실제 값 범위·분포를 확인 불가. ORM과 코드에서 Integer 정수값으로 선언·사용되며, 형제 컬럼 minDeposit"
+   ],
+   [
+    "m_savings_account.account_balance_derived",
+    "NUMERIC(BigDecimal) 타입으로 금액 필드이며, 모든 행이 0의 동일 값을 가짐. 데이터가 아직 채워지지 않았거나 이 컬럼이 미사용"
+   ],
+   [
+    "m_savings_account.currency_code",
+    "VARCHAR(3) 선언과 usage에서 ISO 4217 통화 코드 저장 용도가 분명함. 다만 시스템 내 통화 코드 enum 정의나 마스터 테이"
    ]
   ],
   "I_정당한_codedict_비움": [
@@ -977,516 +1139,6 @@
    [
     "m_loan.repayment_period_frequency_enum",
     "[3, 4] 은 PeriodFrequencyType 정의에만 있음 (1차 권위 채택)"
-   ]
-  ],
-  "W9_미확인언급_review아님": [
-   [
-    "gsim_accounts.parent_deposit",
-    "BigDecimal 타입의 금액 항목으로 잔액 성격의 데이터로 보임. 실제 비즈니스 의미(모계좌 잔액의 스냅샷 vs 누적액)는"
-   ],
-   [
-    "m_loan.allow_full_term_for_tranche",
-    "ORM에서 java_type=boolean으로 선언되어 0/1 이진값 의도는 명확함. 현재 데이터는 0만 관찰되어 라벨 1의 "
-   ],
-   [
-    "m_loan.disbursedon_userid",
-    "사용자 ID 1, 2, 3은 AppUser 테이블의 PK로 매핑되지만, 각 사용자의 이름·부서·역할 정보는 ORM에서 확인할 "
-   ],
-   [
-    "m_client.created_by",
-    "created_by는 감사 추적용 사용자 ID 필드로 보이나, 사용자 마스터 테이블과의 FK 선언이 없고 ORM에 라벨 매핑도"
-   ],
-   [
-    "m_client.display_name",
-    "고객명의 정확한 용도(법정명 vs 별칭 vs 표시용 별명)와 데이터 출처(입력·추론·마스킹 여부)가 확인되지 않음. m_cli"
-   ],
-   [
-    "m_client.last_modified_by",
-    "사용자 ID 값(1)이 실제로 어떤 사용자를 가리키는지, 그리고 사용자 ID와 사용자명 매핑이 어디에 정의되어 있는지 확인 필"
-   ],
-   [
-    "m_client.middlename",
-    "텍스트 필드로, 고정된 코드 체계가 없어 보인다. NULL이 95.4%로 압도적이므로 조회 시 실질적 가치가 제한적이다. 필드"
-   ],
-   [
-    "m_deposit_account_on_hold_transaction.created_by",
-    "사용자 ID와 실제 사용자 정보의 매핑 정의를 확인할 수 없음. 이 컬럼이 특정 사용자 테이블의 FK인지, 아니면 시스템 내부"
-   ],
-   [
-    "m_deposit_account_term_and_preclosure.deposit_period",
-    "컬럼명과 데이터 분포(6, 12, 24, 36)로 정기예금 약정 기간임을 확인했으나, 이 값들이 시스템의 공식 기간 선택지 전"
-   ],
-   [
-    "m_deposit_account_term_and_preclosure.maturity_date",
-    "컬럼이 LocalDate 타입으로 선언되어 있어 날짜 필터링 용도는 확실하나, null_rate=1 로 현재 운영 데이터에 값"
-   ],
-   [
-    "m_deposit_account_term_and_preclosure.transfer_to_savings_account_id",
-    "Long 타입 ID 필드로, 저축성 계좌를 참조하는 외래키로 보임. 그러나 현재 전체 데이터가 NULL(null_rate 10"
-   ],
-   [
-    "m_savings_account.interest_calculation_days_in_year_type_enum",
-    "코드값과 라벨은 CommonEnumerations.java의 daysInYearType() 메서드에서 확인됨(DaysInYea"
-   ],
-   [
-    "m_savings_account.interest_posting_period_enum",
-    "enum 선언(SavingsPostingInterestPeriodType)과 값 매핑은 코드에서 확인됨. 현재 프로파일은 값 "
-   ],
-   [
-    "m_savings_account.total_savings_amount_on_hold",
-    "금액형 필드(BigDecimal)로 누적 가능한 측정값이 분명하나, 프로파일 전체가 NULL(null_rate=1)이어서 실제"
-   ],
-   [
-    "m_savings_account_charge.amount_outstanding_derived",
-    "파생 계산 필드('_derived' 접미사)로, 계산 로직은 ORM에 선언되지 않음. 집계 특성(semi-additive)은 "
-   ],
-   [
-    "m_loan.fixed_emi_amount",
-    "컬럼명과 타입(NUMERIC, BigDecimal)에서 금액 항목으로 판단했으나, 현재 데이터가 100% NULL이므로 실제 "
-   ],
-   [
-    "m_loan.fixed_principal_percentage_per_installment",
-    "BigDecimal 타입이고 이름상 비율(%)을 나타내나, 실제 데이터가 100% NULL 상태. 원금균등상환 상품에서만 채워"
-   ],
-   [
-    "m_loan.interest_rate_differential",
-    "NUMERIC 타입이고 현재 모든 행에서 0의 값만 존재하여 데이터 수준에서 실제 운영 범위를 확인할 수 없음. 금리 차등 정"
-   ],
-   [
-    "m_loan.interest_recalcualated_on",
-    "ORM에서 LocalDate 타입으로 선언되어 있으나 현재 데이터 상 모든 행이 NULL(null_rate=1)이므로 실제 저"
-   ],
-   [
-    "m_loan.is_charged_off",
-    "ORM 필드명 chargedOff 와 INTEGER 타입으로 정체가 명확함. 코드값 0과 1의 의미는 필드명 어원과 금융 도메"
-   ],
-   [
-    "m_loan.is_topup",
-    "ORM에서 boolean 타입으로 선언되었고 데이터는 0만 포함(1의 값 없음). 코드 정의나 라벨 권위 문서를 찾을 수 없어"
-   ],
-   [
-    "m_loan.loan_product_counter",
-    "필드명과 분포 패턴(1에 집중, 최댓값 7)으로 볼 때 고객별 상품 카운터로 추정되나, ORM에 enum 정의가 없고 코드값 "
-   ],
-   [
-    "m_loan.rescheduledon_userid",
-    "ORM에서 @ManyToOne AppUser 참조로 확인되었으나 프로파일에서 모든 행이 NULL(null_rate=1)이어서 "
-   ],
-   [
-    "m_loan.total_recovered_derived",
-    "LoanBalanceService.calculateTotalRecoveredPayments() 에서 loanTransactio"
-   ],
-   [
-    "m_loan_charge.amount_outstanding_derived",
-    "계산 로직과 구성 요소를 코드에서 확인하지 못함. 필드명의 derived 접미사와 프로파일의 높은 카디널리티(1127)로 파생"
-   ],
-   [
-    "m_loan_charge.amount_waived_derived",
-    "현재 전량 NULL 상태(null_rate=100%)로 실제 사용 이력이 없음. 금액 필드이므로 aggregation은 합계 "
-   ],
-   [
-    "m_loan_charge.amount_writtenoff_derived",
-    "데이터가 완전히 비어 있어 실제 저장 형식·사용 용도·계산 방식을 확인할 수 없음. 상각 처리(write-off) 금액의 누적"
-   ],
-   [
-    "m_loan_charge.external_id",
-    "ExternalId 는 고정된 코드값이 아니라 외부 시스템의 거래 식별자로, codedict 는 해당 사항 없음. 데이터 샘플"
-   ],
-   [
-    "m_loan_charge.max_cap",
-    "금액 타입과 한도(cap) 네이밍으로 semi-additive 측정값(같은 상품/시점 내에서만 합산 의미)으로 분류했으나, 비"
-   ],
-   [
-    "m_loan_charge.min_cap",
-    "금액 필드로 확인되었으나 실제 사용 이력이 거의 없음(NULL 90%). 대출 상품 기준 최소 한도 설정값인지 또는 거래별 한"
-   ],
-   [
-    "m_loan_collateral_management.is_released",
-    "ORM에서 java_type이 boolean으로 선언되어 있으므로 0/1의 불린 의미는 확실함. 다만 라벨('미해제'/'해제'"
-   ],
-   [
-    "m_loan_installment_charge.amount_paid_derived",
-    "컬럼명의 '_derived' 접미사는 계산·파생 필드를 시사하고, NUMERIC 타입·measure 역할은 명확함. 그러나 현"
-   ],
-   [
-    "m_loan_installment_charge.amount_waived_derived",
-    "컬럼명의 'waived'(감면/할인)와 'derived'(파생) 접미사로 보아 선수금 감면액을 나타내는 계산 필드로 추정되나,"
-   ],
-   [
-    "m_loan_installment_charge.amount_writtenoff_derived",
-    "컬럼명과 타입(BigDecimal)에서 금액 필드로 확정되나, 전체 NULL 상태로 현재 운영 데이터에서 사용 중인지 확인 필"
-   ],
-   [
-    "m_loan_installment_charge.is_paid_derived",
-    "ORM에서 boolean 타입으로 선언되어 0/1의 불린 값을 저장하는 구조는 명확함. 다만 현재 수집된 데이터에서는 0만 존"
-   ],
-   [
-    "m_loan_officer_assignment_history.lastmodifiedby_id",
-    "Integer 타입이고 3개의 서로 다른 값(1,2,3)을 가지므로 사용자 ID로 추정되나, 실제 사용자 엔티티와의 관계(FK"
-   ],
-   [
-    "m_loan_reage_parameter.created_by",
-    "사용자 ID 1이 누구인지, 그리고 이 테이블의 생성 권한이 의도적으로 단일 사용자로 제한되어 있는지 확인 필요. 현재 dis"
-   ],
-   [
-    "m_loan_reage_parameter.last_modified_by",
-    "사용자 ID의 의미(누가 값 1인지)와 사용자 ID 체계의 정의는 확인할 수 없음. 현재 데이터가 모두 같은 값으로 채워져 있"
-   ],
-   [
-    "m_loan_recalculation_details.compounding_frequency_on_day",
-    "컬럼 정의는 명확하나(월별 복리 계산 기준일자) 실제 데이터가 모두 NULL이고 코드 내 값 매핑이나 검증 로직이 없어 저장 "
-   ],
-   [
-    "m_loan_recalculation_details.rest_frequency_interval",
-    "restFrequencyType 과 함께 복합 개념(예: WEEKLY+7=매 7주)을 이루지만, restInterval 자체의"
-   ],
-   [
-    "m_loan_repayment_schedule.accrual_fee_charges_derived",
-    "현재 데이터 전무(null_rate 1.0) — 컬럼 의도와 실제 사용 시점을 재무팀에 확인 권장. 필드명(feeAccrued"
-   ],
-   [
-    "m_loan_repayment_schedule.accrual_interest_derived",
-    "현재 null_rate=100% 상태로 실제 데이터가 없어 값의 저장 형식·정밀도·범위를 확인할 수 없음. 상각 이자 개념의 "
-   ],
-   [
-    "m_loan_repayment_schedule.accrual_penalty_charges_derived",
-    "BigDecimal 타입이고 필드명이 'penaltyAccrued'로 누적액을 나타내므로 측정값(measure)으로 분류. 잔"
-   ],
-   [
-    "m_loan_repayment_schedule.fee_charges_completed_derived",
-    "필드명과 타입(BigDecimal)으로 수수료 금액이 명확하나, 프로파일에서 데이터가 전혀 채워진 적이 없음(null_rate"
-   ],
-   [
-    "m_loan_repayment_schedule.fee_charges_waived_derived",
-    "모든 행이 NULL(null_rate=100%). 필드는 BigDecimal 타입으로 금액을 저장하는 것으로 보이나, 실제 데"
-   ],
-   [
-    "m_loan_repayment_schedule.interest_writtenoff_derived",
-    "상각 처리된 대출에만 채워지거나, 특정 상품군에만 적용되는 컬럼일 가능성. 현재 프로덕션 데이터에 값이 없어 실제 저장 형식·"
-   ],
-   [
-    "m_loan_repayment_schedule.obligations_met_on_date",
-    "LocalDate 타입이고 실데이터 형식이 YYYY-MM-DD로 확인됨. 다만 null 비율이 87%로 매우 높고, 데이터베이"
-   ],
-   [
-    "m_loan_repayment_schedule.penalty_charges_waived_derived",
-    "컬럼명의 '_derived' 접미사와 BigDecimal 타입, '면제액'의 의미상 measure로 분류. 그러나 데이터가 1"
-   ],
-   [
-    "m_loan_repayment_schedule.penalty_charges_writtenoff_derived",
-    "BigDecimal 타입이고 필드명에 '상각 처리됨(writtenoff)'을 나타내는 요금 컬럼이므로 금액 집계 대상으로 분류"
-   ],
-   [
-    "m_loan_repayment_schedule.principal_writtenoff_derived",
-    "필드명의 'derived'는 계산 필드임을 나타냄. 현재 모든 행이 NULL이어서 실제 저장 형식과 비즈니스 정의(어떤 상각 "
-   ],
-   [
-    "m_loan_repayment_schedule.recalculated_interest_component",
-    "ORM 선언에서 java_type=boolean 으로 확인되어 0/1 불린 값 구조는 명확함. 그러나 프로파일에서 모든 행이 "
-   ],
-   [
-    "m_loan_repayment_schedule.reschedule_interest_portion",
-    "컬럼이 모두 NULL(null_rate 100%)인 상태로, 시스템에서 실제로 값이 입력되는지 미확인. BigDecimal 타"
-   ],
-   [
-    "m_loan_repayment_schedule.total_paid_in_advance_derived",
-    "컬럼명과 타입(NUMERIC, BigDecimal)으로는 누적 금액을 의미하는 것으로 보이나, 현재 데이터가 100% NULL"
-   ],
-   [
-    "m_loan_reschedule_request.approved_on_date",
-    "ORM에서 LocalDate 타입으로 선언되어 날짜 필드임은 확실하나, 프로파일에서 전체 NULL(null_rate=1)이므로"
-   ],
-   [
-    "m_loan_reschedule_request.recalculate_interest",
-    "ORM에서 Boolean 타입으로 선언되어 있으나, 실제 저장 형식(0/1 또는 Y/N)은 데이터 부재로 확인 불가. 모든 행"
-   ],
-   [
-    "m_loan_reschedule_request.rejected_on_date",
-    "ORM에서 LocalDate 타입으로 선언되어 있고 컬럼 이름에서 날짜 필드임이 명확하나, 현재 프로파일에서 100% NULL"
-   ],
-   [
-    "m_loan_term_variations.created_by",
-    "created_by는 사용자 ID로 보이나, ORM에 join_column이 없고 사용자 엔티티에 대한 FK 선언이 없음. 값"
-   ],
-   [
-    "m_loan_term_variations.decimal_value",
-    "NUMERIC 타입의 수치값이며 NULL이 없어 완전한 필드임. 상위값 분포상 금액으로 추정되나, 단위 정보(원, 백만원 등)"
-   ],
-   [
-    "m_loan_term_variations.last_modified_by",
-    "사용자 ID 값(1,2,3)의 실제 사용자명 또는 권한 정보 매핑이 시스템에 선언돼 있지 않음. 필요시 사용자 관리 테이블(m"
-   ],
-   [
-    "m_loan_transaction.external_id",
-    "외부 시스템 연계 식별자의 구체적인 생성 규칙과 사용처(어느 외부 시스템인지, 식별자의 의미 구조)가 확인되지 않음. 거래 추"
-   ],
-   [
-    "m_loan_transaction.fee_charges_portion_derived",
-    "BigDecimal 타입의 금액 필드이나 현재 모든 값이 0으로 고정되어 있어 실제 업무 용도 및 계산 방식 미확인. 필드명의"
-   ],
-   [
-    "m_loan_transaction.overpayment_portion_derived",
-    "java_type=BigDecimal 이고 필드명이 금액을 시사하므로 measure 로 분류했다. 그러나 100% null 이"
-   ],
-   [
-    "m_loan_transaction.unrecognized_income_portion",
-    "BigDecimal 타입 금액 컬럼이나 현재 데이터 행이 모두 NULL(null_rate=100%)이어서 실제 저장 값, 소수"
-   ],
-   [
-    "m_loan_transaction_relation.created_by",
-    "INTEGER 타입 단일값(0)이 모든 행을 채우고 있어 사용자 ID로서의 기능이 불명확함. 현재 상태로는 필터링 또는 분류의"
-   ],
-   [
-    "m_loan_transaction_relation.created_on_utc",
-    "ORM에서 OffsetDateTime 타입으로 선언됨. 프로파일에서 cardinality=1, 모든 값이 빈 문자열로 표시되어"
-   ],
-   [
-    "m_loan_transaction_relation.last_modified_by",
-    "감사 필드(lastModifiedBy)로서 사용자 ID를 저장하는 것으로 추정되나, 현재 데이터가 모두 0으로 채워져 있어 실"
-   ],
-   [
-    "m_savings_account.activatedon_userid",
-    "FK 대상 AppUser 테이블의 사용자 목록(ID 1,2,3에 대응하는 사용자명)을 확인할 수 없음. 이 컬럼을 필터 조건으"
-   ],
-   [
-    "m_savings_account.rejectedon_date",
-    "ORM에서 LocalDate 타입으로 선언되어 있으나, 프로필 상 현재 모든 행이 NULL(null_rate=1)이므로 저장 "
-   ],
-   [
-    "m_savings_account.start_interest_calculation_date",
-    "ORM에서 LocalDate 타입으로 선언됨. 프로파일에서 100% NULL 상태이므로 저장 형식(YYYYMMDD 등)을 실데"
-   ],
-   [
-    "m_savings_account.withdrawal_fee_for_transfer",
-    "ORM에서 boolean 타입으로 선언되었으나 INTEGER로 저장됨. 데이터에서는 값 1만 관찰되어 값 0(미적용)의 실제 "
-   ],
-   [
-    "m_savings_account.withdrawnon_date",
-    "ORM에서 LocalDate 타입으로 선언되었으나 profile에서 NULL 비율 100%로 확인됨. 실제 저장 형식(YYYY"
-   ],
-   [
-    "m_savings_account.withhold_tax",
-    "정수 타입으로 저장된 불린 플래그(0/1). ORM에서 java_type이 boolean으로 선언되어 있어 역할은 명확하나, "
-   ],
-   [
-    "m_savings_account_charge.amount_paid_derived",
-    "컬럼이 정의되어 있고 금액형(BigDecimal)이지만, 프로파일 상 모든 행이 NULL(null_rate=100%)로 실제 "
-   ],
-   [
-    "m_savings_account_charge.amount_writtenoff_derived",
-    "ORM에서 BigDecimal 타입으로 명확하나 현재 데이터가 100% NULL이어서 저장 형식과 실제 사용 컨텍스트를 검증할"
-   ],
-   [
-    "m_savings_account_charge.charge_due_date",
-    "LocalDate 타입이고 필드명이 'dueDate'로 시간 차원을 명확히 나타내나, 현재 데이터 전체가 NULL(null_r"
-   ],
-   [
-    "m_savings_account_charge.charge_reset_date",
-    "LocalDate 타입이므로 날짜 필드임은 확실하나, 프로파일에서 null_rate=1(모든 값 NULL)로 실제 저장 형식을"
-   ],
-   [
-    "m_savings_account_charge.created_by",
-    "created_by 필드의 값 1이 구체적으로 누구 또는 무엇을 나타내는지 확인할 수 없음. 사용자 마스터 테이블(m_user"
-   ],
-   [
-    "m_savings_account_charge.free_withdrawal_count",
-    "카디널리티 1(모두 0)로 인해 실제 비즈니스 활용도가 불명확함. 이 컬럼이 현재 운영 중인 정책인지, 폐기된 필드인지 확인 "
-   ],
-   [
-    "m_savings_account_charge.inactivated_on_date",
-    "ORM에서 LocalDate 타입으로 선언되어 있으나, 프로필에서 모든 행이 NULL(null_rate=1)이므로 실제 저장 "
-   ],
-   [
-    "m_savings_account_transaction.balance_number_of_days_derived",
-    "현재 데이터에서는 모든 값이 0이어서 실제 계산 규칙이나 실무 용도를 확인할 수 없음. 필드명의 'derived' 접미사와 정"
-   ],
-   [
-    "m_savings_account_transaction.created_on_utc",
-    "ORM 에서 OffsetDateTime 타입으로 선언되어 시간 필터와 시계열 집계에 사용 가능한 구조는 확인되었으나, 프로파일"
-   ],
-   [
-    "m_savings_account_transaction.cumulative_balance_derived",
-    "거래별 누적 잔액이므로 같은 계좌·시점 내에서만 합산이 의미 있음(반additive). 현재 데이터가 모두 0이라 실제 저장 "
-   ],
-   [
-    "m_savings_account_transaction.is_lien_transaction",
-    "필드명과 ORM 자료형(Boolean)으로 0/1 불린 해석은 명확함. 다만 프로파일에서 값 1이 한 번도 관찰되지 않아 co"
-   ],
-   [
-    "m_savings_account_transaction.last_modified_on_utc",
-    "ORM 정의상 OffsetDateTime 타입의 타임스탬프 필드이나, 현재 데이터베이스의 모든 행(cardinality=0, "
-   ],
-   [
-    "m_savings_account_transaction.release_id_of_hold_amount",
-    "컬럼이 100% NULL이라 실제 값의 형식과 의미를 확인할 수 없음. ORM에서 Long 타입이고 필드명이 ID를 나타내므로"
-   ],
-   [
-    "m_savings_product.description",
-    "컬럼은 TEXT 타입 문서 필드로 정의되어 있으나, 현재 모든 행이 NULL이므로 실제 데이터 형식과 비즈니스 용도를 확인할 "
-   ],
-   [
-    "m_savings_product.is_dormancy_tracking_active",
-    "ORM에서 Boolean 타입으로 선언되었고, 필드명이 명확한 플래그 의미를 가지고 있음. 그러나 현재 데이터 100%가 NU"
-   ],
-   [
-    "m_savings_product.min_balance_for_interest_calculation",
-    "현재 m_savings_product 테이블의 모든 행에서 NULL 값으로, 실제 저장되는 데이터와 사용 패턴을 확인할 수 없"
-   ],
-   [
-    "m_savings_product.min_overdraft_for_interest_calculation",
-    "현재 데이터에서는 모든 상품이 0으로 통일되어 있어 실제 사용 패턴을 확인할 수 없음. 초과출금 금액과의 비교 로직이나 이자 "
-   ],
-   [
-    "m_savings_product.min_required_balance",
-    "BigDecimal 타입이고 컬럼명이 금액 기준값을 시사하므로 measure로 분류했으나, 전체 행이 NULL(null_rat"
-   ],
-   [
-    "m_savings_product.min_required_opening_balance",
-    "금액 타입(BigDecimal) 컬럼이지만 현재 m_savings_product 테이블의 전 행이 NULL 상태여서 실제 값 "
-   ],
-   [
-    "m_savings_product.nominal_annual_interest_rate_overdraft",
-    "수치형 금리 필드로, 모든 데이터가 0으로 고정되어 있어 실제 운영 값의 형식(백분율/소수)과 범위를 확인할 수 없음. 초과인"
-   ],
-   [
-    "m_savings_product.overdraft_limit",
-    "BigDecimal 타입의 금액 필드로, 가산성 있는 금액이나 현재 프로덕션 데이터에서 100% NULL이므로 실제 활용 시기"
-   ],
-   [
-    "m_savings_product.tax_group_id",
-    "FK 대상 tax_group 테이블의 구조(id, name, taxAssociations 등)는 TaxGroupData 클래스"
-   ],
-   [
-    "m_loan.arrearstolerance_amount",
-    "컬럼명(arrearstolerance_amount)과 Java 타입(BigDecimal), DB 스키마(DECIMAL 19,6"
-   ],
-   [
-    "m_loan.capitalized_income_calculation_type",
-    "enum 선언에서 정의된 값은 FLAT 하나뿐이나, 현재 운영 데이터에서는 이 컬럼이 100% 비어 있어 실제 사용 여부와 추"
-   ],
-   [
-    "m_loan.capitalized_income_derived",
-    "모든 행이 0 값이므로 현재 데이터에서 실제 사용 이력 없음. 필드명과 타입(금액)에 근거한 measure 분류이나, 실제 집"
-   ],
-   [
-    "m_loan.currency_multiplesof",
-    "통화 마스터(CurrencyData, ApplicationCurrency, OrganisationCurrency, Moneta"
-   ],
-   [
-    "m_loan.disbursed_amount_percentage_for_down_payment",
-    "현재 실데이터 프로파일이 없어 실제 저장 형식(정수/소수점 자릿수)과 값의 범위를 확인할 수 없음. 선금 비율의 가능한 범위("
-   ],
-   [
-    "m_loan.enable_down_payment",
-    "ORM에서 java_type이 boolean으로 선언되어 타입과 역할(선금 가능 여부)은 확인됨. 프로파일이 없어 실제 데이터"
-   ],
-   [
-    "m_loan.fee_charges_writtenoff_derived",
-    "실제 데이터 샘플이 없어 금액 형식(소수 자릿수 6자리)과 계산 방식을 확인할 수 없음. ORM 정의상 BigDecimal(p"
-   ],
-   [
-    "m_loan.grace_interest_free_periods",
-    "ORM에서 Integer 타입·nullable 확인됨. 의도상 기간(일 수) 필드이나 실데이터 프로파일이 없어 실제 값 범위·"
-   ],
-   [
-    "m_loan.grace_on_arrears_ageing",
-    "컬럼의 역할과 데이터 타입(INTEGER, SMALLINT)은 명확함. SQL 사용(LoanArrearsAgeingUpdate"
-   ],
-   [
-    "m_loan.grace_on_interest_periods",
-    "ORM 선언과 DB 컬럼명이 일치하여 구조는 확정. Integer 타입이며 실데이터 프로파일이 없어 실제 값 범위·분포를 확인"
-   ],
-   [
-    "m_loan.grace_on_principal_periods",
-    "컬럼 의미와 범위는 코드 구조와 파라미터 명명으로 확인됨. 정수값(기간 수)이며 재무 계산에 덧셈 가능한 특성. 실제 데이터 "
-   ],
-   [
-    "m_loan.interest_writtenoff_derived",
-    "데이터 프로파일을 조회할 수 없어 실제 값 범위와 누적 방식을 직접 확인하지 못함. ORM 선언과 필드명(totalIntere"
-   ],
-   [
-    "m_loan.nominal_interest_rate_per_period",
-    "금리 데이터의 실제 저장 단위(예: 0.035 vs 3.5) 와 소수 자릿수 정책을 실데이터로 확인하지 못했음. 형식 선정 시"
-   ],
-   [
-    "m_loan.principal_writtenoff_derived",
-    "원금 잔액 컬럼으로, 시점별 스냅샷이므로 같은 기준일 내에서만 합산이 의미를 가짐(additive=semi). 현재 데이터 프"
-   ],
-   [
-    "m_loan.recurring_moratorium_principal_periods",
-    "구조적 역할(원금 유예 기간 개수)은 필드명과 JavaDoc, 대출 약관 조립 로직에서 명확하게 확인됨. 정수형 카운트 필드로"
-   ],
-   [
-    "m_loan.total_expected_costofloan_derived",
-    "ORM에 정의되어 있으나 프로파일 데이터가 없어 실제 값의 범위·null 비율·저장 단위(원/십원 등)를 확인할 수 없음. 필"
-   ],
-   [
-    "m_deposit_account_term_and_preclosure.in_multiples_of_deposit_term",
-    "프로파일 데이터 없어 실제 값 범위·분포를 확인 불가. ORM과 코드에서 Integer 정수값으로 선언·사용되며, 형제 컬럼 "
-   ],
-   [
-    "m_deposit_account_term_and_preclosure.max_deposit_term",
-    "컬럼은 순수 숫자값이며 실제 시맨틱은 maxDepositTermType과의 조합으로 결정된다(예: 값 12 + type=월 →"
-   ],
-   [
-    "m_deposit_account_term_and_preclosure.min_deposit_term",
-    "실 데이터 프로파일이 없어 실제 값 범위와 분포를 확인할 수 없음. ORM과 도메인 코드에서 역할은 명확함(기간 수치): 비교"
-   ],
-   [
-    "m_deposit_product_recurring_detail.allow_withdrawal",
-    "ORM에서 boolean 타입으로 선언되어 있으나, DB 컬럼이 INTEGER 이므로 실제 저장값(0/1)과 자바 boolea"
-   ],
-   [
-    "m_deposit_product_term_and_preclosure.in_multiples_of_deposit_term",
-    "컬럼은 비즈니스 로직상 예금 기간의 배수 제약값으로 사용되며, isValidInMultiplesOfPeriod() 메서드에서 "
-   ],
-   [
-    "m_deposit_product_term_and_preclosure.max_deposit_amount",
-    "BigDecimal 금액 필드로 역할은 명확하나, 실제 데이터 프로파일을 확인할 수 없음. additive='semi'는 금액"
-   ],
-   [
-    "m_deposit_product_term_and_preclosure.max_deposit_term",
-    "컬럼의 역할은 명확하나 비즈니스 맥락에서 집계 특성이 불명확함. 실데이터 프로파일이 없어 실제 값의 범위와 사용 패턴을 확인할"
-   ],
-   [
-    "m_deposit_product_term_and_preclosure.min_deposit_amount",
-    "현재 데이터가 없어 실제 값의 범위와 분포를 확인할 수 없음. 금액 필드로서 additive를 'semi'로 분류했으나(같은 "
-   ],
-   [
-    "m_deposit_product_term_and_preclosure.min_deposit_term",
-    "컬럼의 역할과 구조는 DepositTermDetail 엔티티의 검증 로직으로 명확함(minDepositTermType과 함께 "
-   ],
-   [
-    "m_deposit_product_term_and_preclosure.pre_closure_penal_interest",
-    "컬럼은 이율/비율 값으로 확인되었고 구조상 measure 임이 명확하나, 실데이터 프로파일이 없어 실제 저장 형식(예: 소수점"
-   ],
-   [
-    "m_deposit_product_term_and_preclosure.pre_closure_penal_interest_on_enum",
-    "Enum 정의는 PreClosurePenalInterestOnType.java에서 확인됨(값 1,2). 현재 데이터는 값 1만"
-   ],
-   [
-    "m_savings_account.account_balance_derived",
-    "NUMERIC(BigDecimal) 타입으로 금액 필드이며, 모든 행이 0의 동일 값을 가짐. 데이터가 아직 채워지지 않았거나"
-   ],
-   [
-    "m_savings_account.currency_code",
-    "VARCHAR(3) 선언과 usage에서 ISO 4217 통화 코드 저장 용도가 분명함. 다만 시스템 내 통화 코드 enum "
-   ],
-   [
-    "m_savings_account.interest_posted_till_date",
-    "ORM에서 LocalDate 타입으로 선언되어 시간 차원 컬럼으로 확정. 그러나 현재 프로파일 데이터가 없어 실제 저장 형식("
-   ],
-   [
-    "m_savings_account.total_annual_fees_derived",
-    "컬럼명과 타입(NUMERIC)으로 보아 수수료 합계 측정값이 분명하나, 현재 데이터가 전부 NULL(cardinality=0)"
-   ],
-   [
-    "m_savings_account.total_withdrawals_derived",
-    "계산 로직은 코드에서 확인됨(calculateTotalWithdrawals 메서드가 거래 목록 기반 누적). 실데이터 검증 불"
-   ],
-   [
-    "m_savings_product.currency_multiplesof",
-    "컬럼의 역할은 코드에서 명확함: 통화(CurrencyData)의 거래 최소 단위를 정의하며, Money 클래스에서 금액을 이 "
    ]
   ],
   "V1_codedict_근거없는값": [

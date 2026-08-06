@@ -185,8 +185,21 @@ function check(snap, store) {
       add("V7_alternatives있는데_HIGH", cid, `alternatives=${JSON.stringify(alts)}`);
     if (a.confidence === "LOW" && a.needs_review === false)
       add("W7_LOW인데_review아님", cid, "");
-    if (a.needs_review === false && /미확인|확인 필요|찾지 못|없음|불가/.test(String(a.review_note || "")))
-      add("W9_미확인언급_review아님", cid, String(a.review_note).replace(/\s+/g, " ").slice(0, 70));
+    // needs_review는 프롬프트에서 "검수자에게는 확인 요청"으로 정의된다. 그러니 모순은
+    // **사람에게 물어야 한다고 써놓고 게이트를 안 켠 경우**다.
+    //
+    // 초판은 /미확인|확인 필요|찾지 못|없음|불가/ 로 잡아 51건이 걸렸는데 전수 확인하니
+    // 대부분 오탐이었다(2026-08-06):
+    //   "불가" 20건 — "실데이터 기반 검증 불가" 류. 프롬프트가 "주변적 미확인(실물 대조
+    //                 불가, 사용 이력 없음)은 review_note에만 남기고 false로 둔다"고
+    //                 명시한 바로 그 경우다.
+    //   "없음" 13건 — "코드사전 대상이 아님", "라벨 매핑이 필요 없음" 류. 부재가 아니라
+    //                 해당 없음이다.
+    //   "확인 필요" 17건 — 여기서만 갈린다. "담당자에게 문의"는 위반이고,
+    //                 "근거를 유추했습니다"는 근거 강도 서술이라 위반이 아니다.
+    const ASK_HUMAN = /(담당자|개발자|운영|기획|현업|업무 ?담당)[^.]{0,20}(문의|확인)|(문의|확인)\s*(이|가)?\s*필요합?니?다?[^.]{0,10}$/;
+    if (a.needs_review === false && ASK_HUMAN.test(String(a.review_note || "")))
+      add("W9_사람확인요청인데_게이트_없음", cid, String(a.review_note).replace(/\s+/g, " ").slice(0, 80));
   }
   return { F, n, withCd, linked, bucket };
 }
