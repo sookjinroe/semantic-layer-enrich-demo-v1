@@ -41,6 +41,30 @@
     }
     return out;
   }
+  // 584 실측(2026-08-06)에서 나온 파싱 실패 10건은 세 가지 기계적 결함이었다.
+  // 프롬프트로는 못 막는다 — 이미 "JSON 하나로 답한다"고 명시돼 있다.
+  //
+  //  (1) 키의 여는 따옴표 누락 — 7건. 항상 codedict 키였고 항상 "alternatives":[] 직후다.
+  //        },\n codedict": [],     또는     },\ncodedict: [],
+  //  (2) 값 뒤 구분자가 쉼표가 아니라 마침표 — 1건.
+  //        "...(0: 아님, 1: 예)".\n"capability": {
+  //  (3) 문자열 안의 미이스케이프 따옴표 — 1건.
+  //        모든 값이 빈 문자열("")이라   ← 여기서 문자열이 닫혀버린다
+  function repairJsonShape(t) {
+    let s = t;
+    // (1) 줄 첫머리의 키에서 여는 따옴표가 빠진 경우. 값 자리의 문자열은 건드리지
+    //     않도록 "직전이 , 또는 { 또는 } 로 끝나는 줄" 뒤에서만 고친다.
+    s = s.replace(/([,{}])(\s*\n\s*)([A-Za-z_][A-Za-z0-9_]*)"\s*:/g, '$1$2"$3":');
+    s = s.replace(/([,{}])(\s*\n\s*)([A-Za-z_][A-Za-z0-9_]*)\s*:/g, (m, a, b, k) =>
+      /^(true|false|null)$/.test(k) ? m : `${a}${b}"${k}":`);
+    // (2) 문자열 값 끝의 마침표를 쉼표로. 다음 줄이 키로 시작할 때만.
+    s = s.replace(/"\s*\.\s*(\n\s*")/g, '",$1');
+    // (3) 문자열 안의 빈 따옴표쌍("")을 이스케이프. 한글 문맥에서만 나타났으므로
+    //     앞뒤가 공백·문장부호가 아닌 경우로 한정해 값 구분자와 헷갈리지 않게 한다.
+    s = s.replace(/([가-힣])\(""\)/g, '$1(\\"\\")');
+    return s;
+  }
+
   function balanced(t) {
     const s = t.indexOf("{"); if (s < 0) return null;
     let d = 0, inStr = false, esc = false;
@@ -55,13 +79,25 @@
     }
     return null;
   }
+  // 순서가 중요하다. repairRawNewlines는 따옴표 짝을 세어 문자열 내부를 판정하므로,
+  // 여는 따옴표가 빠진 입력에 먼저 걸면 짝이 어긋나 줄 구조를 뭉개고 shape 복구가
+  // 기대는 개행이 사라진다. 모양을 먼저 바로잡고 개행을 손본다.
   function parseAnswer(raw) {
-    let t = stripFences(raw);
-    try { return { ok: true, value: JSON.parse(t), via: "raw" }; } catch (e) {}
-    const t2 = repairRawNewlines(t);
-    try { return { ok: true, value: JSON.parse(t2), via: "newline_repair" }; } catch (e) {}
-    const b = balanced(t2);
-    if (b) return { ok: true, value: b, via: "balanced" };
+    const t = stripFences(raw);
+    const shape = repairJsonShape(t);
+    const cands = [
+      ["raw", t],
+      ["shape_repair", shape],
+      ["newline_repair", repairRawNewlines(t)],
+      ["shape+newline", repairRawNewlines(shape)],
+    ];
+    for (const [via, s] of cands) {
+      try { return { ok: true, value: JSON.parse(s), via }; } catch (e) {}
+    }
+    for (const [, s] of cands.slice(1)) {
+      const b = balanced(s);
+      if (b) return { ok: true, value: b, via: "balanced" };
+    }
     return { ok: false, raw: t };
   }
 
