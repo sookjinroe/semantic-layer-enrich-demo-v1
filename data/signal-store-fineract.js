@@ -26,6 +26,23 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=String",
+            "field=accountNumber → AccountNumber"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": [
+          {
+            "type": "AccountNumberPrefixType",
+            "strength": "low",
+            "matched_by": "field=accountNumber 가 AccountNumberPrefixType 선언 파일에 등장 (이름 유사도 0.55)"
+          }
+        ]
+      },
       "profile": {
         "present": true,
         "cardinality": 100,
@@ -70,6 +87,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Office",
+            "field=office → Office"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -118,6 +146,17 @@ window.SIGNAL_STORE = {
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Office",
+            "field=transferToOffice → TransferToOffice"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -155,6 +194,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Long",
+            "field=imageId → ImageId"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -198,6 +248,23 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=status → Status"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": [
+          {
+            "type": "LoanStatus",
+            "strength": "low",
+            "matched_by": "field=status 가 LoanStatus 선언 파일에 등장 (이름 유사도 0.56)"
+          }
+        ]
       },
       "profile": {
         "present": true,
@@ -248,6 +315,17 @@ window.SIGNAL_STORE = {
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=CodeValue",
+            "field=subStatus → SubStatus"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -281,6 +359,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LocalDate",
+            "field=activationDate → ActivationDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -324,6 +413,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LocalDate",
+            "field=officeJoiningDate → OfficeJoiningDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 68,
@@ -366,6 +466,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=String",
+            "field=firstname → Firstname"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 67,
@@ -407,6 +518,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=String",
+            "field=middlename → Middlename"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -456,6 +578,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=String",
+            "field=lastname → Lastname"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 29,
@@ -497,6 +630,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=String",
+            "field=fullname → Fullname"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -540,6 +684,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=String",
+            "field=displayName → DisplayName"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 94,
@@ -582,6 +737,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=String",
+            "field=mobileNo → MobileNo"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 96,
@@ -623,6 +789,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=String",
+            "field=emailAddress → EmailAddress"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -681,6 +858,17 @@ window.SIGNAL_STORE = {
           "term_period_frequency_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=boolean",
+            "field=isStaff → IsStaff"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -718,6 +906,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=ExternalId",
+            "field=externalId → ExternalId"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -760,6 +959,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LocalDate",
+            "field=dateOfBirth → DateOfBirth"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -806,6 +1016,17 @@ window.SIGNAL_STORE = {
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=CodeValue",
+            "field=gender → Gender"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 2,
@@ -848,6 +1069,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Staff",
+            "field=staff → Staff"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -904,6 +1136,17 @@ window.SIGNAL_STORE = {
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=CodeValue",
+            "field=closureReason → ClosureReason"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 3,
@@ -945,6 +1188,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LocalDate",
+            "field=closureDate → ClosureDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -1003,6 +1257,17 @@ window.SIGNAL_STORE = {
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=CodeValue",
+            "field=rejectionReason → RejectionReason"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 3,
@@ -1045,6 +1310,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LocalDate",
+            "field=rejectionDate → RejectionDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -1082,6 +1358,17 @@ window.SIGNAL_STORE = {
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=AppUser",
+            "field=rejectedBy → RejectedBy"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -1118,6 +1405,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=CodeValue",
+            "field=withdrawalReason → WithdrawalReason"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -1158,6 +1456,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LocalDate",
+            "field=withdrawalDate → WithdrawalDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -1204,6 +1513,17 @@ window.SIGNAL_STORE = {
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=AppUser",
+            "field=withdrawnBy → WithdrawnBy"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 2,
@@ -1243,6 +1563,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LocalDate",
+            "field=reactivateDate → ReactivateDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -1285,6 +1616,17 @@ window.SIGNAL_STORE = {
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=AppUser",
+            "field=reactivatedBy → ReactivatedBy"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -1325,6 +1667,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=AppUser",
+            "field=closedBy → ClosedBy"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -1367,6 +1720,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LocalDate",
+            "field=submittedOnDate → SubmittedOnDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -1412,6 +1776,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=AppUser",
+            "field=activatedBy → ActivatedBy"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -1474,6 +1849,17 @@ window.SIGNAL_STORE = {
           "transaction_type_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Long",
+            "field=savingsProductId → SavingsProductId"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 3,
@@ -1515,6 +1901,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Long",
+            "field=savingsAccountId → SavingsAccountId"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -1562,6 +1959,17 @@ window.SIGNAL_STORE = {
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=CodeValue",
+            "field=clientType → ClientType"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 3,
@@ -1606,6 +2014,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=CodeValue",
+            "field=clientClassification → ClientClassification"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -1674,6 +2093,28 @@ window.SIGNAL_STORE = {
           "transaction_type_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": true,
+          "type": "LegalForm",
+          "source": "corpus/fineract-core\\src\\main\\java\\org\\apache\\fineract\\portfolio\\client\\domain\\LegalForm.java",
+          "matched_by": "field=legalForm 정확 일치",
+          "values": [
+            {
+              "code": "1",
+              "constant": "PERSON",
+              "key": "legalFormType.person"
+            },
+            {
+              "code": "2",
+              "constant": "ENTITY",
+              "key": "legalFormType.entity"
+            }
+          ],
+          "label_note": "values[].key는 i18n 메시지 키다. 사람이 읽는 라벨은 리소스 번들에 있고 코퍼스에 없다."
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 2,
@@ -1714,6 +2155,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LocalDate",
+            "field=reopenedDate → ReopenedDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -1751,6 +2203,17 @@ window.SIGNAL_STORE = {
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=AppUser",
+            "field=reopenedBy → ReopenedBy"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -1784,6 +2247,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LocalDate",
+            "field=proposedTransferDate → ProposedTransferDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -1824,6 +2298,17 @@ window.SIGNAL_STORE = {
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Long",
+            "field=createdBy → CreatedBy"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -1862,6 +2347,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=OffsetDateTime",
+            "field=createdDate → CreatedDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -1902,6 +2398,17 @@ window.SIGNAL_STORE = {
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Long",
+            "field=lastModifiedBy → LastModifiedBy"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -1940,6 +2447,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=OffsetDateTime",
+            "field=lastModifiedDate → LastModifiedDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -1981,6 +2499,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Client",
+            "field=client → Client"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -2028,6 +2557,17 @@ window.SIGNAL_STORE = {
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=CodeValue",
+            "field=documentType → DocumentType"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 3,
@@ -2069,6 +2609,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=String",
+            "field=documentKey → DocumentKey"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -2116,6 +2667,23 @@ window.SIGNAL_STORE = {
           "status_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=status → Status"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": [
+          {
+            "type": "LoanStatus",
+            "strength": "low",
+            "matched_by": "field=status 가 LoanStatus 선언 파일에 등장 (이름 유사도 0.56)"
+          }
+        ]
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -2153,6 +2721,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=String",
+            "field=description → Description"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -2226,6 +2805,17 @@ window.SIGNAL_STORE = {
           "transaction_type_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=active → Active"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -2264,6 +2854,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=OffsetDateTime",
+            "field=createdDate → CreatedDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -2307,6 +2908,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=OffsetDateTime",
+            "field=lastModifiedDate → LastModifiedDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -2353,6 +2965,17 @@ window.SIGNAL_STORE = {
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Group",
+            "field=group → Group"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -2390,6 +3013,23 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=String",
+            "field=accountNumber → AccountNumber"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": [
+          {
+            "type": "AccountNumberPrefixType",
+            "strength": "low",
+            "matched_by": "field=accountNumber 가 AccountNumberPrefixType 선언 파일에 등장 (이름 유사도 0.55)"
+          }
+        ]
       },
       "profile": {
         "present": true,
@@ -2436,6 +3076,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=principalAmount → PrincipalAmount"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -2493,6 +3144,17 @@ window.SIGNAL_STORE = {
           "transaction_type_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Long",
+            "field=childAccountsCount → ChildAccountsCount"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 2,
@@ -2546,6 +3208,17 @@ window.SIGNAL_STORE = {
           "term_period_frequency_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Boolean",
+            "field=isAcceptingChild → IsAcceptingChild"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 2,
@@ -2589,6 +3262,78 @@ window.SIGNAL_STORE = {
         "candidates": [
           "loan_status_id"
         ]
+      },
+      "enum": {
+        "definition": {
+          "found": true,
+          "type": "LoanStatus",
+          "source": "corpus/fineract-core\\src\\main\\java\\org\\apache\\fineract\\portfolio\\loanaccount\\domain\\LoanStatus.java",
+          "matched_by": "field=loanStatus 정확 일치",
+          "values": [
+            {
+              "code": "0",
+              "constant": "INVALID",
+              "key": "loanStatusType.invalid"
+            },
+            {
+              "code": "100",
+              "constant": "SUBMITTED_AND_PENDING_APPROVAL",
+              "key": "loanStatusType.submitted.and.pending.approval"
+            },
+            {
+              "code": "200",
+              "constant": "APPROVED",
+              "key": "loanStatusType.approved"
+            },
+            {
+              "code": "300",
+              "constant": "ACTIVE",
+              "key": "loanStatusType.active"
+            },
+            {
+              "code": "303",
+              "constant": "TRANSFER_IN_PROGRESS",
+              "key": "loanStatusType.transfer.in.progress"
+            },
+            {
+              "code": "304",
+              "constant": "TRANSFER_ON_HOLD",
+              "key": "loanStatusType.transfer.on.hold"
+            },
+            {
+              "code": "400",
+              "constant": "WITHDRAWN_BY_CLIENT",
+              "key": "loanStatusType.withdrawn.by.client"
+            },
+            {
+              "code": "500",
+              "constant": "REJECTED",
+              "key": "loanStatusType.rejected"
+            },
+            {
+              "code": "600",
+              "constant": "CLOSED_OBLIGATIONS_MET",
+              "key": "loanStatusType.closed.obligations.met"
+            },
+            {
+              "code": "601",
+              "constant": "CLOSED_WRITTEN_OFF",
+              "key": "loanStatusType.closed.written.off"
+            },
+            {
+              "code": "602",
+              "constant": "CLOSED_RESCHEDULE_OUTSTANDING_AMOUNT",
+              "key": "loanStatusType.closed.reschedule.outstanding.amount"
+            },
+            {
+              "code": "700",
+              "constant": "OVERPAID",
+              "key": "loanStatusType.overpaid"
+            }
+          ],
+          "label_note": "values[].key는 i18n 메시지 키다. 사람이 읽는 라벨은 리소스 번들에 있고 코퍼스에 없다."
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -2645,6 +3390,17 @@ window.SIGNAL_STORE = {
           "term_period_frequency_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=applicationId → ApplicationId"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -2682,6 +3438,23 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=String",
+            "field=accountNumber → AccountNumber"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": [
+          {
+            "type": "AccountNumberPrefixType",
+            "strength": "low",
+            "matched_by": "field=accountNumber 가 AccountNumberPrefixType 선언 파일에 등장 (이름 유사도 0.55)"
+          }
+        ]
       },
       "profile": {
         "present": true,
@@ -2724,6 +3497,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=ExternalId",
+            "field=externalId → ExternalId"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -2769,6 +3553,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Client",
+            "field=client → Client"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -2816,6 +3611,17 @@ window.SIGNAL_STORE = {
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Group",
+            "field=group → Group"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -2852,6 +3658,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=GroupLoanIndividualMonitoringAccount",
+            "field=glim → Glim"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -2890,6 +3707,48 @@ window.SIGNAL_STORE = {
         "candidates": [
           "loan_type_enum"
         ]
+      },
+      "enum": {
+        "definition": {
+          "found": true,
+          "type": "AccountType",
+          "source": "corpus/fineract-core\\src\\main\\java\\org\\apache\\fineract\\portfolio\\accountdetails\\domain\\AccountType.java",
+          "matched_by": "java_type=AccountType 정확 일치",
+          "values": [
+            {
+              "code": "0",
+              "constant": "INVALID",
+              "key": "accountType.invalid"
+            },
+            {
+              "code": "1",
+              "constant": "INDIVIDUAL",
+              "key": "accountType.individual"
+            },
+            {
+              "code": "2",
+              "constant": "GROUP",
+              "key": "accountType.group"
+            },
+            {
+              "code": "3",
+              "constant": "JLG",
+              "key": "accountType.jlg"
+            },
+            {
+              "code": "4",
+              "constant": "GLIM",
+              "key": "accountType.glim"
+            },
+            {
+              "code": "5",
+              "constant": "GSIM",
+              "key": "accountType.gsim"
+            }
+          ],
+          "label_note": "values[].key는 i18n 메시지 키다. 사람이 읽는 라벨은 리소스 번들에 있고 코퍼스에 없다."
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -2931,6 +3790,23 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LoanProduct",
+            "field=loanProduct → LoanProduct"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": [
+          {
+            "type": "LoanProductParamType",
+            "strength": "low",
+            "matched_by": "field=loanProduct 가 LoanProductParamType 선언 파일에 등장 (이름 유사도 0.53)"
+          }
+        ]
       },
       "profile": {
         "present": true,
@@ -2979,6 +3855,17 @@ window.SIGNAL_STORE = {
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Fund",
+            "field=fund → Fund"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -3015,6 +3902,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Staff",
+            "field=loanOfficer → LoanOfficer"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -3071,6 +3969,17 @@ window.SIGNAL_STORE = {
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=CodeValue",
+            "field=loanPurpose → LoanPurpose"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 5,
@@ -3117,6 +4026,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=String",
+            "field=transactionProcessingStrategyCode → TransactionProcessingStrategyCode"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -3155,6 +4075,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=String",
+            "field=transactionProcessingStrategyName → TransactionProcessingStrategyName"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -3192,6 +4123,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=String",
+            "field=code → Code"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -3255,6 +4197,17 @@ window.SIGNAL_STORE = {
           "transaction_type_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=int",
+            "field=digitsAfterDecimal → DigitsAfterDecimal"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -3293,6 +4246,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=inMultiplesOf → InMultiplesOf"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -3326,6 +4290,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=principal → Principal"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -3369,6 +4344,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=nominalInterestRatePerPeriod → NominalInterestRatePerPeriod"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -3419,6 +4405,48 @@ window.SIGNAL_STORE = {
           "interest_period_frequency_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": true,
+          "type": "PeriodFrequencyType",
+          "source": "corpus/fineract-core\\src\\main\\java\\org\\apache\\fineract\\portfolio\\common\\domain\\PeriodFrequencyType.java",
+          "matched_by": "java_type=PeriodFrequencyType 정확 일치",
+          "values": [
+            {
+              "code": "0",
+              "constant": "DAYS",
+              "key": "periodFrequencyType.days"
+            },
+            {
+              "code": "1",
+              "constant": "WEEKS",
+              "key": "periodFrequencyType.weeks"
+            },
+            {
+              "code": "2",
+              "constant": "MONTHS",
+              "key": "periodFrequencyType.months"
+            },
+            {
+              "code": "3",
+              "constant": "YEARS",
+              "key": "periodFrequencyType.years"
+            },
+            {
+              "code": "4",
+              "constant": "WHOLE_TERM",
+              "key": "periodFrequencyType.whole_term"
+            },
+            {
+              "code": "5",
+              "constant": "INVALID",
+              "key": "periodFrequencyType.invalid"
+            }
+          ],
+          "label_note": "values[].key는 i18n 메시지 키다. 사람이 읽는 라벨은 리소스 번들에 있고 코퍼스에 없다."
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -3456,6 +4484,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=annualNominalInterestRate → AnnualNominalInterestRate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -3506,6 +4545,33 @@ window.SIGNAL_STORE = {
           "interest_method_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": true,
+          "type": "InterestMethod",
+          "source": "corpus/fineract-loan\\src\\main\\java\\org\\apache\\fineract\\portfolio\\loanproduct\\domain\\InterestMethod.java",
+          "matched_by": "java_type=InterestMethod 정확 일치",
+          "values": [
+            {
+              "code": "0",
+              "constant": "DECLINING_BALANCE",
+              "key": "interestType.declining.balance"
+            },
+            {
+              "code": "1",
+              "constant": "FLAT",
+              "key": "interestType.flat"
+            },
+            {
+              "code": "2",
+              "constant": "INVALID",
+              "key": "interestType.invalid"
+            }
+          ],
+          "label_note": "values[].key는 i18n 메시지 키다. 사람이 읽는 라벨은 리소스 번들에 있고 코퍼스에 없다."
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -3549,6 +4615,33 @@ window.SIGNAL_STORE = {
         "candidates": [
           "interest_calculated_in_period_enum"
         ]
+      },
+      "enum": {
+        "definition": {
+          "found": true,
+          "type": "InterestCalculationPeriodMethod",
+          "source": "corpus/fineract-loan\\src\\main\\java\\org\\apache\\fineract\\portfolio\\loanproduct\\domain\\InterestCalculationPeriodMethod.java",
+          "matched_by": "java_type=InterestCalculationPeriodMethod 정확 일치",
+          "values": [
+            {
+              "code": "0",
+              "constant": "DAILY",
+              "key": "interestCalculationPeriodType.daily"
+            },
+            {
+              "code": "1",
+              "constant": "SAME_AS_REPAYMENT_PERIOD",
+              "key": "interestCalculationPeriodType.same.as.repayment.period"
+            },
+            {
+              "code": "2",
+              "constant": "INVALID",
+              "key": "interestCalculationPeriodType.invalid"
+            }
+          ],
+          "label_note": "values[].key는 i18n 메시지 키다. 사람이 읽는 라벨은 리소스 번들에 있고 코퍼스에 없다."
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -3602,6 +4695,17 @@ window.SIGNAL_STORE = {
           "status_enum",
           "term_period_frequency_enum"
         ]
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=boolean",
+            "field=allowPartialPeriodInterestCalculation → AllowPartialPeriodInterestCalculation"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -3667,6 +4771,17 @@ window.SIGNAL_STORE = {
           "transaction_type_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=repayEvery → RepayEvery"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -3711,6 +4826,48 @@ window.SIGNAL_STORE = {
           "repayment_period_frequency_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": true,
+          "type": "PeriodFrequencyType",
+          "source": "corpus/fineract-core\\src\\main\\java\\org\\apache\\fineract\\portfolio\\common\\domain\\PeriodFrequencyType.java",
+          "matched_by": "java_type=PeriodFrequencyType 정확 일치",
+          "values": [
+            {
+              "code": "0",
+              "constant": "DAYS",
+              "key": "periodFrequencyType.days"
+            },
+            {
+              "code": "1",
+              "constant": "WEEKS",
+              "key": "periodFrequencyType.weeks"
+            },
+            {
+              "code": "2",
+              "constant": "MONTHS",
+              "key": "periodFrequencyType.months"
+            },
+            {
+              "code": "3",
+              "constant": "YEARS",
+              "key": "periodFrequencyType.years"
+            },
+            {
+              "code": "4",
+              "constant": "WHOLE_TERM",
+              "key": "periodFrequencyType.whole_term"
+            },
+            {
+              "code": "5",
+              "constant": "INVALID",
+              "key": "periodFrequencyType.invalid"
+            }
+          ],
+          "label_note": "values[].key는 i18n 메시지 키다. 사람이 읽는 라벨은 리소스 번들에 있고 코퍼스에 없다."
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -3748,6 +4905,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=numberOfRepayments → NumberOfRepayments"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -3801,6 +4969,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=graceOnPrincipalPayment → GraceOnPrincipalPayment"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -3834,6 +5013,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=recurringMoratoriumOnPrincipalPeriods → RecurringMoratoriumOnPrincipalPeriods"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -3869,6 +5059,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=graceOnInterestPayment → GraceOnInterestPayment"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -3902,6 +5103,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=graceOnInterestCharged → GraceOnInterestCharged"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -3943,6 +5155,33 @@ window.SIGNAL_STORE = {
           "amortization_method_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": true,
+          "type": "AmortizationMethod",
+          "source": "corpus/fineract-loan\\src\\main\\java\\org\\apache\\fineract\\portfolio\\loanproduct\\domain\\AmortizationMethod.java",
+          "matched_by": "java_type=AmortizationMethod 정확 일치",
+          "values": [
+            {
+              "code": "0",
+              "constant": "EQUAL_PRINCIPAL",
+              "key": "amortizationType.equal.principal"
+            },
+            {
+              "code": "1",
+              "constant": "EQUAL_INSTALLMENTS",
+              "key": "amortizationType.equal.installments"
+            },
+            {
+              "code": "2",
+              "constant": "INVALID",
+              "key": "amortizationType.invalid"
+            }
+          ],
+          "label_note": "values[].key는 i18n 메시지 키다. 사람이 읽는 라벨은 리소스 번들에 있고 코퍼스에 없다."
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -3981,6 +5220,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=inArrearsTolerance → InArrearsTolerance"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -4014,6 +5264,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=graceOnArrearsAgeing → GraceOnArrearsAgeing"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -4053,6 +5314,33 @@ window.SIGNAL_STORE = {
           "ClientTypeCategory"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": true,
+          "type": "DaysInMonthType",
+          "source": "corpus/fineract-core\\src\\main\\java\\org\\apache\\fineract\\portfolio\\common\\domain\\DaysInMonthType.java",
+          "matched_by": "field=daysInMonthType 정확 일치",
+          "values": [
+            {
+              "code": "0",
+              "constant": "INVALID",
+              "key": "DaysInMonthType.invalid"
+            },
+            {
+              "code": "1",
+              "constant": "ACTUAL",
+              "key": "DaysInMonthType.actual"
+            },
+            {
+              "code": "30",
+              "constant": "DAYS_30",
+              "key": "DaysInMonthType.days360"
+            }
+          ],
+          "label_note": "values[].key는 i18n 메시지 키다. 사람이 읽는 라벨은 리소스 번들에 있고 코퍼스에 없다."
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -4090,6 +5378,43 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": true,
+          "type": "DaysInYearType",
+          "source": "corpus/fineract-core\\src\\main\\java\\org\\apache\\fineract\\portfolio\\common\\domain\\DaysInYearType.java",
+          "matched_by": "field=daysInYearType 정확 일치",
+          "values": [
+            {
+              "code": "0",
+              "constant": "INVALID",
+              "key": "DaysInYearType.invalid"
+            },
+            {
+              "code": "1",
+              "constant": "ACTUAL",
+              "key": "DaysInYearType.actual"
+            },
+            {
+              "code": "360",
+              "constant": "DAYS_360",
+              "key": "DaysInYearType.days360"
+            },
+            {
+              "code": "364",
+              "constant": "DAYS_364",
+              "key": "DaysInYearType.days364"
+            },
+            {
+              "code": "365",
+              "constant": "DAYS_365",
+              "key": "DaysInYearType.days365"
+            }
+          ],
+          "label_note": "values[].key는 i18n 메시지 키다. 사람이 읽는 라벨은 리소스 번들에 있고 코퍼스에 없다."
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -4144,6 +5469,17 @@ window.SIGNAL_STORE = {
           "term_period_frequency_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=boolean",
+            "field=isInterestRecalculationEnabled → IsInterestRecalculationEnabled"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -4196,6 +5532,17 @@ window.SIGNAL_STORE = {
           "status_enum",
           "term_period_frequency_enum"
         ]
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=boolean",
+            "field=isEqualAmortization → IsEqualAmortization"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -4250,6 +5597,17 @@ window.SIGNAL_STORE = {
           "term_period_frequency_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=boolean",
+            "field=enableDownPayment → EnableDownPayment"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -4287,6 +5645,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=disbursedAmountPercentageForDownPayment → DisbursedAmountPercentageForDownPayment"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -4337,6 +5706,17 @@ window.SIGNAL_STORE = {
           "term_period_frequency_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=boolean",
+            "field=enableAccrualActivityPosting → EnableAccrualActivityPosting"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -4376,6 +5756,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=DaysInYearCustomStrategyType",
+            "field=daysInYearCustomStrategy → DaysInYearCustomStrategy"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -4426,6 +5817,17 @@ window.SIGNAL_STORE = {
           "term_period_frequency_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=boolean",
+            "field=enableIncomeCapitalization → EnableIncomeCapitalization"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -4466,6 +5868,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LoanCapitalizedIncomeCalculationType",
+            "field=capitalizedIncomeCalculationType → CapitalizedIncomeCalculationType"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -4502,6 +5915,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LoanCapitalizedIncomeStrategy",
+            "field=capitalizedIncomeStrategy → CapitalizedIncomeStrategy"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -4537,6 +5961,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LoanCapitalizedIncomeType",
+            "field=capitalizedIncomeType → CapitalizedIncomeType"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -4587,6 +6022,17 @@ window.SIGNAL_STORE = {
           "term_period_frequency_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=boolean",
+            "field=enableBuyDownFee → EnableBuyDownFee"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -4627,6 +6073,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LoanBuyDownFeeCalculationType",
+            "field=buyDownFeeCalculationType → BuyDownFeeCalculationType"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -4662,6 +6119,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LoanBuyDownFeeStrategy",
+            "field=buyDownFeeStrategy → BuyDownFeeStrategy"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -4699,6 +6167,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LoanBuyDownFeeIncomeType",
+            "field=buyDownFeeIncomeType → BuyDownFeeIncomeType"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -4732,6 +6211,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=termFrequency → TermFrequency"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -4789,6 +6279,48 @@ window.SIGNAL_STORE = {
           "term_period_frequency_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": true,
+          "type": "PeriodFrequencyType",
+          "source": "corpus/fineract-core\\src\\main\\java\\org\\apache\\fineract\\portfolio\\common\\domain\\PeriodFrequencyType.java",
+          "matched_by": "java_type=PeriodFrequencyType 정확 일치",
+          "values": [
+            {
+              "code": "0",
+              "constant": "DAYS",
+              "key": "periodFrequencyType.days"
+            },
+            {
+              "code": "1",
+              "constant": "WEEKS",
+              "key": "periodFrequencyType.weeks"
+            },
+            {
+              "code": "2",
+              "constant": "MONTHS",
+              "key": "periodFrequencyType.months"
+            },
+            {
+              "code": "3",
+              "constant": "YEARS",
+              "key": "periodFrequencyType.years"
+            },
+            {
+              "code": "4",
+              "constant": "WHOLE_TERM",
+              "key": "periodFrequencyType.whole_term"
+            },
+            {
+              "code": "5",
+              "constant": "INVALID",
+              "key": "periodFrequencyType.invalid"
+            }
+          ],
+          "label_note": "values[].key는 i18n 메시지 키다. 사람이 읽는 라벨은 리소스 번들에 있고 코퍼스에 없다."
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -4832,6 +6364,78 @@ window.SIGNAL_STORE = {
         "candidates": [
           "loan_status_id"
         ]
+      },
+      "enum": {
+        "definition": {
+          "found": true,
+          "type": "LoanStatus",
+          "source": "corpus/fineract-core\\src\\main\\java\\org\\apache\\fineract\\portfolio\\loanaccount\\domain\\LoanStatus.java",
+          "matched_by": "java_type=LoanStatus 정확 일치",
+          "values": [
+            {
+              "code": "0",
+              "constant": "INVALID",
+              "key": "loanStatusType.invalid"
+            },
+            {
+              "code": "100",
+              "constant": "SUBMITTED_AND_PENDING_APPROVAL",
+              "key": "loanStatusType.submitted.and.pending.approval"
+            },
+            {
+              "code": "200",
+              "constant": "APPROVED",
+              "key": "loanStatusType.approved"
+            },
+            {
+              "code": "300",
+              "constant": "ACTIVE",
+              "key": "loanStatusType.active"
+            },
+            {
+              "code": "303",
+              "constant": "TRANSFER_IN_PROGRESS",
+              "key": "loanStatusType.transfer.in.progress"
+            },
+            {
+              "code": "304",
+              "constant": "TRANSFER_ON_HOLD",
+              "key": "loanStatusType.transfer.on.hold"
+            },
+            {
+              "code": "400",
+              "constant": "WITHDRAWN_BY_CLIENT",
+              "key": "loanStatusType.withdrawn.by.client"
+            },
+            {
+              "code": "500",
+              "constant": "REJECTED",
+              "key": "loanStatusType.rejected"
+            },
+            {
+              "code": "600",
+              "constant": "CLOSED_OBLIGATIONS_MET",
+              "key": "loanStatusType.closed.obligations.met"
+            },
+            {
+              "code": "601",
+              "constant": "CLOSED_WRITTEN_OFF",
+              "key": "loanStatusType.closed.written.off"
+            },
+            {
+              "code": "602",
+              "constant": "CLOSED_RESCHEDULE_OUTSTANDING_AMOUNT",
+              "key": "loanStatusType.closed.reschedule.outstanding.amount"
+            },
+            {
+              "code": "700",
+              "constant": "OVERPAID",
+              "key": "loanStatusType.overpaid"
+            }
+          ],
+          "label_note": "values[].key는 i18n 메시지 키다. 사람이 읽는 라벨은 리소스 번들에 있고 코퍼스에 없다."
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -4883,6 +6487,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Boolean",
+            "field=syncDisbursementWithMeeting → SyncDisbursementWithMeeting"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -4916,6 +6531,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LocalDate",
+            "field=submittedOnDate → SubmittedOnDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -4958,6 +6584,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LocalDate",
+            "field=rejectedOnDate → RejectedOnDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -5004,6 +6641,17 @@ window.SIGNAL_STORE = {
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=AppUser",
+            "field=rejectedBy → RejectedBy"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 3,
@@ -5046,6 +6694,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LocalDate",
+            "field=withdrawnOnDate → WithdrawnOnDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -5083,6 +6742,17 @@ window.SIGNAL_STORE = {
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=AppUser",
+            "field=withdrawnBy → WithdrawnBy"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -5116,6 +6786,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LocalDate",
+            "field=approvedOnDate → ApprovedOnDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -5162,6 +6843,17 @@ window.SIGNAL_STORE = {
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=AppUser",
+            "field=approvedBy → ApprovedBy"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 3,
@@ -5204,6 +6896,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LocalDate",
+            "field=expectedDisbursementDate → ExpectedDisbursementDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 115,
@@ -5245,6 +6948,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LocalDate",
+            "field=actualDisbursementDate → ActualDisbursementDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -5291,6 +7005,17 @@ window.SIGNAL_STORE = {
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=AppUser",
+            "field=disbursedBy → DisbursedBy"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 3,
@@ -5332,6 +7057,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LocalDate",
+            "field=closedOnDate → ClosedOnDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -5378,6 +7114,17 @@ window.SIGNAL_STORE = {
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=AppUser",
+            "field=closedBy → ClosedBy"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 3,
@@ -5419,6 +7166,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LocalDate",
+            "field=writtenOffOnDate → WrittenOffOnDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -5474,6 +7232,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LocalDate",
+            "field=rescheduledOnDate → RescheduledOnDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -5511,6 +7280,17 @@ window.SIGNAL_STORE = {
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=AppUser",
+            "field=rescheduledByUser → RescheduledByUser"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -5544,6 +7324,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LocalDate",
+            "field=expectedMaturityDate → ExpectedMaturityDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -5587,6 +7378,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LocalDate",
+            "field=actualMaturityDate → ActualMaturityDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 27,
@@ -5628,6 +7430,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LocalDate",
+            "field=expectedFirstRepaymentOnDate → ExpectedFirstRepaymentOnDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -5671,6 +7484,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LocalDate",
+            "field=interestChargedFromDate → InterestChargedFromDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 158,
@@ -5713,6 +7537,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=totalOverpaid → TotalOverpaid"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -5746,6 +7581,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LocalDate",
+            "field=overpaidOnDate → OverpaidOnDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -5800,6 +7646,17 @@ window.SIGNAL_STORE = {
           "loan_transaction_type_enum",
           "transaction_type_enum"
         ]
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=loanCounter → LoanCounter"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -5862,6 +7719,17 @@ window.SIGNAL_STORE = {
           "savings_transaction_type_enum",
           "transaction_type_enum"
         ]
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=loanProductCounter → LoanProductCounter"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -5928,6 +7796,17 @@ window.SIGNAL_STORE = {
           "term_period_frequency_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=totalPrincipal → TotalPrincipal"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -5980,6 +7859,17 @@ window.SIGNAL_STORE = {
           "status_enum",
           "term_period_frequency_enum"
         ]
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=totalCapitalizedIncome → TotalCapitalizedIncome"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -6034,6 +7924,17 @@ window.SIGNAL_STORE = {
           "term_period_frequency_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=totalCapitalizedIncomeAdjustment → TotalCapitalizedIncomeAdjustment"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -6086,6 +7987,17 @@ window.SIGNAL_STORE = {
           "status_enum",
           "term_period_frequency_enum"
         ]
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=totalPrincipalDisbursed → TotalPrincipalDisbursed"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -6140,6 +8052,17 @@ window.SIGNAL_STORE = {
           "term_period_frequency_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=totalPrincipalAdjustments → TotalPrincipalAdjustments"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -6192,6 +8115,17 @@ window.SIGNAL_STORE = {
           "status_enum",
           "term_period_frequency_enum"
         ]
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=totalPrincipalRepaid → TotalPrincipalRepaid"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -6246,6 +8180,17 @@ window.SIGNAL_STORE = {
           "term_period_frequency_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=totalPrincipalWrittenOff → TotalPrincipalWrittenOff"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -6298,6 +8243,17 @@ window.SIGNAL_STORE = {
           "status_enum",
           "term_period_frequency_enum"
         ]
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=totalPrincipalOutstanding → TotalPrincipalOutstanding"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -6352,6 +8308,17 @@ window.SIGNAL_STORE = {
           "term_period_frequency_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=totalInterestCharged → TotalInterestCharged"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -6404,6 +8371,17 @@ window.SIGNAL_STORE = {
           "status_enum",
           "term_period_frequency_enum"
         ]
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=totalInterestRepaid → TotalInterestRepaid"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -6458,6 +8436,17 @@ window.SIGNAL_STORE = {
           "term_period_frequency_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=totalInterestWaived → TotalInterestWaived"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -6510,6 +8499,17 @@ window.SIGNAL_STORE = {
           "status_enum",
           "term_period_frequency_enum"
         ]
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=totalInterestWrittenOff → TotalInterestWrittenOff"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -6564,6 +8564,17 @@ window.SIGNAL_STORE = {
           "term_period_frequency_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=totalInterestOutstanding → TotalInterestOutstanding"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -6617,6 +8628,17 @@ window.SIGNAL_STORE = {
           "term_period_frequency_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=totalFeeChargesCharged → TotalFeeChargesCharged"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -6654,6 +8676,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=totalFeeChargesDueAtDisbursement → TotalFeeChargesDueAtDisbursement"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -6703,6 +8736,17 @@ window.SIGNAL_STORE = {
           "status_enum",
           "term_period_frequency_enum"
         ]
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=totalFeeChargesRepaid → TotalFeeChargesRepaid"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -6757,6 +8801,17 @@ window.SIGNAL_STORE = {
           "term_period_frequency_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=totalFeeChargesWaived → TotalFeeChargesWaived"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -6809,6 +8864,17 @@ window.SIGNAL_STORE = {
           "status_enum",
           "term_period_frequency_enum"
         ]
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=totalFeeChargesWrittenOff → TotalFeeChargesWrittenOff"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -6863,6 +8929,17 @@ window.SIGNAL_STORE = {
           "term_period_frequency_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=totalFeeChargesOutstanding → TotalFeeChargesOutstanding"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -6915,6 +8992,17 @@ window.SIGNAL_STORE = {
           "status_enum",
           "term_period_frequency_enum"
         ]
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=totalPenaltyChargesCharged → TotalPenaltyChargesCharged"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -6969,6 +9057,17 @@ window.SIGNAL_STORE = {
           "term_period_frequency_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=totalPenaltyChargesRepaid → TotalPenaltyChargesRepaid"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -7021,6 +9120,17 @@ window.SIGNAL_STORE = {
           "status_enum",
           "term_period_frequency_enum"
         ]
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=totalPenaltyChargesWaived → TotalPenaltyChargesWaived"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -7075,6 +9185,17 @@ window.SIGNAL_STORE = {
           "term_period_frequency_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=totalPenaltyChargesWrittenOff → TotalPenaltyChargesWrittenOff"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -7127,6 +9248,17 @@ window.SIGNAL_STORE = {
           "status_enum",
           "term_period_frequency_enum"
         ]
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=totalPenaltyChargesOutstanding → TotalPenaltyChargesOutstanding"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -7181,6 +9313,17 @@ window.SIGNAL_STORE = {
           "term_period_frequency_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=totalExpectedRepayment → TotalExpectedRepayment"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -7233,6 +9376,17 @@ window.SIGNAL_STORE = {
           "status_enum",
           "term_period_frequency_enum"
         ]
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=totalRepayment → TotalRepayment"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -7287,6 +9441,17 @@ window.SIGNAL_STORE = {
           "term_period_frequency_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=totalExpectedCostOfLoan → TotalExpectedCostOfLoan"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -7339,6 +9504,17 @@ window.SIGNAL_STORE = {
           "status_enum",
           "term_period_frequency_enum"
         ]
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=totalCostOfLoan → TotalCostOfLoan"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -7393,6 +9569,17 @@ window.SIGNAL_STORE = {
           "term_period_frequency_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=totalWaived → TotalWaived"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -7445,6 +9632,17 @@ window.SIGNAL_STORE = {
           "status_enum",
           "term_period_frequency_enum"
         ]
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=totalWrittenOff → TotalWrittenOff"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -7499,6 +9697,17 @@ window.SIGNAL_STORE = {
           "term_period_frequency_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=totalOutstanding → TotalOutstanding"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -7536,6 +9745,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=proposedPrincipal → ProposedPrincipal"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -7580,6 +9800,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=approvedPrincipal → ApprovedPrincipal"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 300,
@@ -7622,6 +9853,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=netDisbursalAmount → NetDisbursalAmount"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -7666,6 +9908,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=fixedEmiAmount → FixedEmiAmount"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -7700,6 +9953,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=maxOutstandingLoanBalance → MaxOutstandingLoanBalance"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -7733,6 +9997,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=totalRecovered → TotalRecovered"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -7783,6 +10058,17 @@ window.SIGNAL_STORE = {
           "term_period_frequency_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=boolean",
+            "field=isNpa → IsNpa"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -7820,6 +10106,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LocalDate",
+            "field=accruedTill → AccruedTill"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -7872,6 +10169,17 @@ window.SIGNAL_STORE = {
           "term_period_frequency_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Boolean",
+            "field=createStandingInstructionAtDisbursement → CreateStandingInstructionAtDisbursement"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 2,
@@ -7912,6 +10220,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=guaranteeAmountDerived → GuaranteeAmountDerived"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -7945,6 +10264,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LocalDate",
+            "field=interestRecalculatedOn → InterestRecalculatedOn"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -7994,6 +10324,17 @@ window.SIGNAL_STORE = {
           "status_enum",
           "term_period_frequency_enum"
         ]
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Boolean",
+            "field=isFloatingInterestRate → IsFloatingInterestRate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -8048,6 +10389,17 @@ window.SIGNAL_STORE = {
           "term_period_frequency_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=interestRateDifferential → InterestRateDifferential"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -8089,6 +10441,17 @@ window.SIGNAL_STORE = {
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=CodeValue",
+            "field=writeOffReason → WriteOffReason"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 2,
@@ -8128,6 +10491,33 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": true,
+          "type": "LoanSubStatus",
+          "source": "corpus/fineract-loan\\src\\main\\java\\org\\apache\\fineract\\portfolio\\loanaccount\\domain\\LoanSubStatus.java",
+          "matched_by": "java_type=LoanSubStatus 정확 일치",
+          "values": [
+            {
+              "code": "0",
+              "constant": "INVALID",
+              "key": "loanSubStatusType.invalid"
+            },
+            {
+              "code": "100",
+              "constant": "FORECLOSED",
+              "key": "loanSubStatusType.foreclosed"
+            },
+            {
+              "code": "900",
+              "constant": "CONTRACT_TERMINATION",
+              "key": "loanSubStatusType.contractTermination"
+            }
+          ],
+          "label_note": "values[].key는 i18n 메시지 키다. 사람이 읽는 라벨은 리소스 번들에 있고 코퍼스에 없다."
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -8186,6 +10576,17 @@ window.SIGNAL_STORE = {
           "term_period_frequency_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=boolean",
+            "field=isTopup → IsTopup"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -8239,6 +10640,17 @@ window.SIGNAL_STORE = {
           "term_period_frequency_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=boolean",
+            "field=fraud → Fraud"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -8277,6 +10689,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=fixedPrincipalPercentagePerInstallment → FixedPrincipalPercentagePerInstallment"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -8310,6 +10733,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LocalDate",
+            "field=lastClosedBusinessDate → LastClosedBusinessDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -8368,6 +10802,17 @@ window.SIGNAL_STORE = {
           "term_period_frequency_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=boolean",
+            "field=chargedOff → ChargedOff"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -8409,6 +10854,17 @@ window.SIGNAL_STORE = {
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=CodeValue",
+            "field=chargeOffReason → ChargeOffReason"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 2,
@@ -8448,6 +10904,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LocalDate",
+            "field=chargedOffOnDate → ChargedOffOnDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -8493,6 +10960,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=AppUser",
+            "field=chargedOffBy → ChargedOffBy"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -8549,6 +11027,17 @@ window.SIGNAL_STORE = {
           "term_period_frequency_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=boolean",
+            "field=enableInstallmentLevelDelinquency → EnableInstallmentLevelDelinquency"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -8601,6 +11090,17 @@ window.SIGNAL_STORE = {
           "status_enum",
           "term_period_frequency_enum"
         ]
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=boolean",
+            "field=allowFullTermForTranche → AllowFullTermForTranche"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -8663,6 +11163,33 @@ window.SIGNAL_STORE = {
           "transaction_type_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": true,
+          "type": "RepaymentStartDateType",
+          "source": "corpus/fineract-loan\\src\\main\\java\\org\\apache\\fineract\\portfolio\\loanproduct\\domain\\RepaymentStartDateType.java",
+          "matched_by": "java_type=RepaymentStartDateType 정확 일치",
+          "values": [
+            {
+              "code": "0",
+              "constant": "INVALID",
+              "key": "repaymentStartDateType.invalid"
+            },
+            {
+              "code": "1",
+              "constant": "DISBURSEMENT_DATE",
+              "key": "repaymentStartDateType.disbursementDate"
+            },
+            {
+              "code": "2",
+              "constant": "SUBMITTED_ON_DATE",
+              "key": "repaymentStartDateType.submittedOnDate"
+            }
+          ],
+          "label_note": "values[].key는 i18n 메시지 키다. 사람이 읽는 라벨은 리소스 번들에 있고 코퍼스에 없다."
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 2,
@@ -8704,6 +11231,17 @@ window.SIGNAL_STORE = {
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Long",
+            "field=createdBy → CreatedBy"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -8742,6 +11280,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=OffsetDateTime",
+            "field=createdDate → CreatedDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -8782,6 +11331,17 @@ window.SIGNAL_STORE = {
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Long",
+            "field=lastModifiedBy → LastModifiedBy"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -8821,6 +11381,17 @@ window.SIGNAL_STORE = {
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=OffsetDateTime",
+            "field=lastModifiedDate → LastModifiedDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -8858,6 +11429,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Long",
+            "field=loanId → LoanId"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -8902,6 +11484,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Long",
+            "field=baseLoanTransactionId → BaseLoanTransactionId"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 73,
@@ -8945,6 +11538,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LocalDate",
+            "field=date → Date"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 65,
@@ -8986,6 +11590,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Long",
+            "field=amortizationLoanTransactionId → AmortizationLoanTransactionId"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -9032,6 +11647,23 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=AmortizationType",
+            "field=amortizationType → AmortizationType"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": [
+          {
+            "type": "AmortizationMethod",
+            "strength": "low",
+            "matched_by": "field=amortizationType 가 AmortizationMethod 선언 파일에 등장 (이름 유사도 0.62)"
+          }
+        ]
+      },
       "profile": {
         "present": true,
         "cardinality": 2,
@@ -9071,6 +11703,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=amount → Amount"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -9116,6 +11759,17 @@ window.SIGNAL_STORE = {
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Long",
+            "field=createdBy → CreatedBy"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -9154,6 +11808,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=OffsetDateTime",
+            "field=createdDate → CreatedDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -9194,6 +11859,17 @@ window.SIGNAL_STORE = {
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Long",
+            "field=lastModifiedBy → LastModifiedBy"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -9232,6 +11908,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=OffsetDateTime",
+            "field=lastModifiedDate → LastModifiedDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -9273,6 +11960,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Loan",
+            "field=loan → Loan"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -9320,6 +12018,17 @@ window.SIGNAL_STORE = {
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Charge",
+            "field=charge → Charge"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -9362,6 +12071,23 @@ window.SIGNAL_STORE = {
           "accrual_accounts_for_loan_type_enum",
           "loan_transaction_type_enum",
           "transaction_type_enum"
+        ]
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=chargeTime → ChargeTime"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": [
+          {
+            "type": "ChargeTimeType",
+            "strength": "low",
+            "matched_by": "field=chargeTime 가 ChargeTimeType 선언 파일에 등장 (이름 유사도 0.75)"
+          }
         ]
       },
       "profile": {
@@ -9412,6 +12138,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LocalDate",
+            "field=submittedOnDate → SubmittedOnDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 88,
@@ -9453,6 +12190,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LocalDate",
+            "field=dueDate → DueDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -9513,6 +12261,17 @@ window.SIGNAL_STORE = {
           "transaction_type_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=chargeCalculation → ChargeCalculation"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 4,
@@ -9570,6 +12329,17 @@ window.SIGNAL_STORE = {
           "term_period_frequency_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=chargePaymentMode → ChargePaymentMode"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 2,
@@ -9609,6 +12379,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=percentage → Percentage"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -9653,6 +12434,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=amountPercentageAppliedTo → AmountPercentageAppliedTo"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 55,
@@ -9695,6 +12487,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=amountOrPercentage → AmountOrPercentage"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -9739,6 +12542,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=amount → Amount"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 115,
@@ -9782,6 +12596,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=amountPaid → AmountPaid"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -9815,6 +12640,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=amountWaived → AmountWaived"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -9850,6 +12686,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=amountWrittenOff → AmountWrittenOff"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -9883,6 +12730,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=amountOutstanding → AmountOutstanding"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -9940,6 +12798,17 @@ window.SIGNAL_STORE = {
           "term_period_frequency_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=boolean",
+            "field=penaltyCharge → PenaltyCharge"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 2,
@@ -9995,6 +12864,17 @@ window.SIGNAL_STORE = {
           "term_period_frequency_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=boolean",
+            "field=paid → Paid"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -10048,6 +12928,17 @@ window.SIGNAL_STORE = {
           "term_period_frequency_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=boolean",
+            "field=waived → Waived"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -10086,6 +12977,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=minCap → MinCap"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -10123,6 +13025,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=maxCap → MaxCap"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -10207,6 +13120,17 @@ window.SIGNAL_STORE = {
           "transaction_type_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=boolean",
+            "field=active → Active"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -10244,6 +13168,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=ExternalId",
+            "field=externalId → ExternalId"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -10289,6 +13224,28 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LoanTransaction",
+            "field=loanTransaction → LoanTransaction"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": [
+          {
+            "type": "LoanTransactionType",
+            "strength": "low",
+            "matched_by": "field=loanTransaction 가 LoanTransactionType 선언 파일에 등장 (이름 유사도 0.81)"
+          },
+          {
+            "type": "LoanTransactionRelationTypeEnum",
+            "strength": "low",
+            "matched_by": "field=loanTransaction 가 LoanTransactionRelationTypeEnum 선언 파일에 등장 (이름 유사도 0.52)"
+          }
+        ]
       },
       "profile": {
         "present": true,
@@ -10336,6 +13293,17 @@ window.SIGNAL_STORE = {
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LoanCharge",
+            "field=loanCharge → LoanCharge"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 46,
@@ -10378,6 +13346,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=amount → Amount"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -10426,6 +13405,17 @@ window.SIGNAL_STORE = {
           "accrual_accounts_for_loan_type_enum",
           "transaction_type_enum"
         ]
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=installmentNumber → InstallmentNumber"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -10504,6 +13494,17 @@ window.SIGNAL_STORE = {
           "transaction_type_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=quantity → Quantity"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 3,
@@ -10548,6 +13549,28 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LoanTransaction",
+            "field=loanTransaction → LoanTransaction"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": [
+          {
+            "type": "LoanTransactionType",
+            "strength": "low",
+            "matched_by": "field=loanTransaction 가 LoanTransactionType 선언 파일에 등장 (이름 유사도 0.81)"
+          },
+          {
+            "type": "LoanTransactionRelationTypeEnum",
+            "strength": "low",
+            "matched_by": "field=loanTransaction 가 LoanTransactionRelationTypeEnum 선언 파일에 등장 (이름 유사도 0.52)"
+          }
+        ]
       },
       "profile": {
         "present": true,
@@ -10599,6 +13622,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Loan",
+            "field=loan → Loan"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -10673,6 +13707,17 @@ window.SIGNAL_STORE = {
           "term_period_frequency_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=boolean",
+            "field=isReleased → IsReleased"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -10713,6 +13758,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=ClientCollateralManagement",
+            "field=clientCollateralManagement → ClientCollateralManagement"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -10775,6 +13831,17 @@ window.SIGNAL_STORE = {
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Loan",
+            "field=loan → Loan"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 250,
@@ -10818,6 +13885,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LocalDate",
+            "field=expectedDisbursementDate → ExpectedDisbursementDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 158,
@@ -10859,6 +13937,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LocalDate",
+            "field=actualDisbursementDate → ActualDisbursementDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -10902,6 +13991,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=principal → Principal"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 250,
@@ -10944,6 +14044,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=netDisbursalAmount → NetDisbursalAmount"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -11003,6 +14114,17 @@ window.SIGNAL_STORE = {
           "term_period_frequency_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=boolean",
+            "field=reversed → Reversed"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -11043,6 +14165,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LoanCharge",
+            "field=loancharge → Loancharge"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -11090,6 +14223,17 @@ window.SIGNAL_STORE = {
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LoanRepaymentScheduleInstallment",
+            "field=installment → Installment"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 225,
@@ -11132,6 +14276,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=amount → Amount"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -11176,6 +14331,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=amountPaid → AmountPaid"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -11210,6 +14376,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=amountWaived → AmountWaived"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -11243,6 +14420,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=amountWrittenOff → AmountWrittenOff"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -11293,6 +14481,17 @@ window.SIGNAL_STORE = {
           "term_period_frequency_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=amountOutstanding → AmountOutstanding"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -11330,6 +14529,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=amountThroughChargePayment → AmountThroughChargePayment"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -11389,6 +14599,17 @@ window.SIGNAL_STORE = {
           "term_period_frequency_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=boolean",
+            "field=paid → Paid"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -11442,6 +14663,17 @@ window.SIGNAL_STORE = {
           "term_period_frequency_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=boolean",
+            "field=waived → Waived"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -11482,6 +14714,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Loan",
+            "field=loan → Loan"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -11534,6 +14777,38 @@ window.SIGNAL_STORE = {
           "savings_transaction_type_enum",
           "term_period_frequency_enum"
         ]
+      },
+      "enum": {
+        "definition": {
+          "found": true,
+          "type": "InterestRecalculationCompoundingMethod",
+          "source": "corpus/fineract-loan\\src\\main\\java\\org\\apache\\fineract\\portfolio\\loanproduct\\domain\\InterestRecalculationCompoundingMethod.java",
+          "matched_by": "field=interestRecalculationCompoundingMethod 정확 일치",
+          "values": [
+            {
+              "code": "0",
+              "constant": "NONE",
+              "key": "interestRecalculationCompoundingMethod.none"
+            },
+            {
+              "code": "1",
+              "constant": "INTEREST",
+              "key": "interestRecalculationCompoundingMethod.interest"
+            },
+            {
+              "code": "2",
+              "constant": "FEE",
+              "key": "interestRecalculationCompoundingMethod.fee"
+            },
+            {
+              "code": "3",
+              "constant": "INTEREST_AND_FEE",
+              "key": "interestRecalculationCompoundingMethod.interest.and.fee"
+            }
+          ],
+          "label_note": "values[].key는 i18n 메시지 키다. 사람이 읽는 라벨은 리소스 번들에 있고 코퍼스에 없다."
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -11596,6 +14871,17 @@ window.SIGNAL_STORE = {
           "transaction_type_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=rescheduleStrategyMethod → RescheduleStrategyMethod"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 4,
@@ -11657,6 +14943,17 @@ window.SIGNAL_STORE = {
           "transaction_type_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=restFrequencyType → RestFrequencyType"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 3,
@@ -11698,6 +14995,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=restInterval → RestInterval"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -11758,6 +15066,17 @@ window.SIGNAL_STORE = {
           "transaction_type_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=restFrequencyNthDay → RestFrequencyNthDay"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 4,
@@ -11810,6 +15129,17 @@ window.SIGNAL_STORE = {
           "transaction_type_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=restFrequencyWeekday → RestFrequencyWeekday"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 7,
@@ -11859,6 +15189,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=restFrequencyOnDay → RestFrequencyOnDay"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -11911,6 +15252,17 @@ window.SIGNAL_STORE = {
           "transaction_type_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=compoundingFrequencyType → CompoundingFrequencyType"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 4,
@@ -11954,6 +15306,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=compoundingInterval → CompoundingInterval"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -12014,6 +15377,17 @@ window.SIGNAL_STORE = {
           "transaction_type_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=compoundingFrequencyNthDay → CompoundingFrequencyNthDay"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 4,
@@ -12066,6 +15440,17 @@ window.SIGNAL_STORE = {
           "transaction_type_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=compoundingFrequencyWeekday → CompoundingFrequencyWeekday"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 7,
@@ -12116,6 +15501,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=compoundingFrequencyOnDay → CompoundingFrequencyOnDay"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -12164,6 +15560,17 @@ window.SIGNAL_STORE = {
           "status_enum",
           "term_period_frequency_enum"
         ]
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Boolean",
+            "field=isCompoundingToBePostedAsTransaction → IsCompoundingToBePostedAsTransaction"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -12218,6 +15625,17 @@ window.SIGNAL_STORE = {
           "term_period_frequency_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Boolean",
+            "field=allowCompoundingOnEod → AllowCompoundingOnEod"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -12269,6 +15687,17 @@ window.SIGNAL_STORE = {
           "term_period_frequency_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Boolean",
+            "field=disallowInterestCalculationOnPastDue → DisallowInterestCalculationOnPastDue"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 2,
@@ -12311,6 +15740,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Loan",
+            "field=loan → Loan"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -12373,6 +15813,17 @@ window.SIGNAL_STORE = {
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Staff",
+            "field=loanOfficer → LoanOfficer"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 7,
@@ -12423,6 +15874,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LocalDate",
+            "field=startDate → StartDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 23,
@@ -12464,6 +15926,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LocalDate",
+            "field=endDate → EndDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -12541,6 +16014,17 @@ window.SIGNAL_STORE = {
           "transaction_type_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Long",
+            "field=createdBy → CreatedBy"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 3,
@@ -12582,6 +16066,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LocalDateTime",
+            "field=createdDate → CreatedDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -12644,6 +16139,17 @@ window.SIGNAL_STORE = {
           "transaction_type_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Long",
+            "field=lastModifiedBy → LastModifiedBy"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 3,
@@ -12685,6 +16191,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LocalDateTime",
+            "field=lastModifiedDate → LastModifiedDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -12730,6 +16247,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LoanCharge",
+            "field=loancharge → Loancharge"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -12786,6 +16314,17 @@ window.SIGNAL_STORE = {
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LoanRepaymentScheduleInstallment",
+            "field=installment → Installment"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -12837,6 +16376,17 @@ window.SIGNAL_STORE = {
           "transaction_type_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=frequencyNumber → FrequencyNumber"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 5,
@@ -12886,6 +16436,17 @@ window.SIGNAL_STORE = {
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Loan",
+            "field=loan → Loan"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 250,
@@ -12928,6 +16489,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=installmentNumber → InstallmentNumber"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -12972,6 +16544,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LocalDate",
+            "field=fromDate → FromDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 2747,
@@ -13014,6 +16597,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LocalDate",
+            "field=dueDate → DueDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 2747,
@@ -13055,6 +16649,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=principal → Principal"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -13099,6 +16704,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=principalCompleted → PrincipalCompleted"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 161,
@@ -13142,6 +16758,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=principalWrittenOff → PrincipalWrittenOff"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -13175,6 +16802,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=interestCharged → InterestCharged"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -13219,6 +16857,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=interestPaid → InterestPaid"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 161,
@@ -13262,6 +16911,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=interestWaived → InterestWaived"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -13295,6 +16955,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=interestWrittenOff → InterestWrittenOff"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -13330,6 +17001,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=interestAccrued → InterestAccrued"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -13364,6 +17046,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=rescheduleInterestPortion → RescheduleInterestPortion"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -13397,6 +17090,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=feeChargesCharged → FeeChargesCharged"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -13441,6 +17145,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=feeChargesPaid → FeeChargesPaid"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -13474,6 +17189,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=feeChargesWrittenOff → FeeChargesWrittenOff"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -13509,6 +17235,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=feeChargesWaived → FeeChargesWaived"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -13543,6 +17280,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=feeAccrued → FeeAccrued"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -13576,6 +17324,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=penaltyCharges → PenaltyCharges"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -13620,6 +17379,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=penaltyChargesPaid → PenaltyChargesPaid"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -13653,6 +17423,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=penaltyChargesWrittenOff → PenaltyChargesWrittenOff"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -13688,6 +17469,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=penaltyChargesWaived → PenaltyChargesWaived"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -13721,6 +17513,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=penaltyAccrued → PenaltyAccrued"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -13756,6 +17559,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=totalPaidInAdvance → TotalPaidInAdvance"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -13789,6 +17603,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=totalPaidLate → TotalPaidLate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -13837,6 +17662,17 @@ window.SIGNAL_STORE = {
           "term_period_frequency_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=boolean",
+            "field=obligationsMet → ObligationsMet"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 2,
@@ -13876,6 +17712,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LocalDate",
+            "field=obligationsMetOnDate → ObligationsMetOnDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -13934,6 +17781,17 @@ window.SIGNAL_STORE = {
           "term_period_frequency_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=boolean",
+            "field=recalculatedInterestComponent → RecalculatedInterestComponent"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -13987,6 +17845,17 @@ window.SIGNAL_STORE = {
           "term_period_frequency_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=boolean",
+            "field=additional → Additional"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -14025,6 +17894,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=creditedPrincipal → CreditedPrincipal"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -14058,6 +17938,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=creditedInterest → CreditedInterest"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -14108,6 +17999,17 @@ window.SIGNAL_STORE = {
           "term_period_frequency_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=boolean",
+            "field=isDownPayment → IsDownPayment"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -14146,6 +18048,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=OffsetDateTime",
+            "field=createdDate → CreatedDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -14189,6 +18102,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=OffsetDateTime",
+            "field=lastModifiedDate → LastModifiedDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -14234,6 +18158,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Loan",
+            "field=loan → Loan"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -14286,6 +18221,17 @@ window.SIGNAL_STORE = {
           "transaction_type_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=termType → TermType"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 5,
@@ -14332,6 +18278,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LocalDate",
+            "field=termApplicableFrom → TermApplicableFrom"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 24,
@@ -14373,6 +18330,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=decimalValue → DecimalValue"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -14416,6 +18384,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LocalDate",
+            "field=dateValue → DateValue"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -14466,6 +18445,17 @@ window.SIGNAL_STORE = {
           "term_period_frequency_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=boolean",
+            "field=isSpecificToInstallment → IsSpecificToInstallment"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -14508,6 +18498,17 @@ window.SIGNAL_STORE = {
           "financial_activity_type_enum",
           "loan_status_id"
         ]
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=onLoanStatus → OnLoanStatus"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -14577,6 +18578,17 @@ window.SIGNAL_STORE = {
           "transaction_type_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Boolean",
+            "field=isActive → IsActive"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -14618,6 +18630,17 @@ window.SIGNAL_STORE = {
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LoanTermVariations",
+            "field=parent → Parent"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -14652,6 +18675,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Long",
+            "field=createdBy → CreatedBy"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -14696,6 +18730,17 @@ window.SIGNAL_STORE = {
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=OffsetDateTime",
+            "field=createdDate → CreatedDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 25,
@@ -14739,6 +18784,17 @@ window.SIGNAL_STORE = {
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Long",
+            "field=lastModifiedBy → LastModifiedBy"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 3,
@@ -14781,6 +18837,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=OffsetDateTime",
+            "field=lastModifiedDate → LastModifiedDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -14826,6 +18893,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Loan",
+            "field=loan → Loan"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -14873,6 +18951,17 @@ window.SIGNAL_STORE = {
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Office",
+            "field=office → Office"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -14914,6 +19003,17 @@ window.SIGNAL_STORE = {
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=PaymentDetail",
+            "field=paymentDetail → PaymentDetail"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -14951,6 +19051,253 @@ window.SIGNAL_STORE = {
         "candidates": [
           "transaction_type_enum"
         ]
+      },
+      "enum": {
+        "definition": {
+          "found": true,
+          "type": "LoanTransactionType",
+          "source": "corpus/fineract-loan\\src\\main\\java\\org\\apache\\fineract\\portfolio\\loanaccount\\domain\\LoanTransactionType.java",
+          "matched_by": "java_type=LoanTransactionType 정확 일치",
+          "values": [
+            {
+              "code": "0",
+              "constant": "INVALID",
+              "key": "loanTransactionType.invalid"
+            },
+            {
+              "code": "1",
+              "constant": "DISBURSEMENT",
+              "key": "loanTransactionType.disbursement"
+            },
+            {
+              "code": "2",
+              "constant": "REPAYMENT",
+              "key": "loanTransactionType.repayment"
+            },
+            {
+              "code": "3",
+              "constant": "CONTRA",
+              "key": "loanTransactionType.contra"
+            },
+            {
+              "code": "4",
+              "constant": "WAIVE_INTEREST",
+              "key": "loanTransactionType.waiver"
+            },
+            {
+              "code": "5",
+              "constant": "REPAYMENT_AT_DISBURSEMENT",
+              "key": "loanTransactionType.repaymentAtDisbursement"
+            },
+            {
+              "code": "6",
+              "constant": "WRITEOFF",
+              "key": "loanTransactionType.writeOff"
+            },
+            {
+              "code": "7",
+              "constant": "MARKED_FOR_RESCHEDULING",
+              "key": "loanTransactionType.marked.for.rescheduling"
+            },
+            {
+              "code": "8",
+              "constant": "RECOVERY_REPAYMENT",
+              "key": "loanTransactionType.recoveryRepayment"
+            },
+            {
+              "code": "9",
+              "constant": "WAIVE_CHARGES",
+              "key": "loanTransactionType.waiveCharges"
+            },
+            {
+              "code": "10",
+              "constant": "ACCRUAL",
+              "key": "loanTransactionType.accrual"
+            },
+            {
+              "code": "12",
+              "constant": "INITIATE_TRANSFER",
+              "key": "loanTransactionType.initiateTransfer"
+            },
+            {
+              "code": "13",
+              "constant": "APPROVE_TRANSFER",
+              "key": "loanTransactionType.approveTransfer"
+            },
+            {
+              "code": "14",
+              "constant": "WITHDRAW_TRANSFER",
+              "key": "loanTransactionType.withdrawTransfer"
+            },
+            {
+              "code": "15",
+              "constant": "REJECT_TRANSFER",
+              "key": "loanTransactionType.rejectTransfer"
+            },
+            {
+              "code": "16",
+              "constant": "REFUND",
+              "key": "loanTransactionType.refund"
+            },
+            {
+              "code": "17",
+              "constant": "CHARGE_PAYMENT",
+              "key": "loanTransactionType.chargePayment"
+            },
+            {
+              "code": "18",
+              "constant": "REFUND_FOR_ACTIVE_LOAN",
+              "key": "loanTransactionType.refund"
+            },
+            {
+              "code": "19",
+              "constant": "INCOME_POSTING",
+              "key": "loanTransactionType.incomePosting"
+            },
+            {
+              "code": "20",
+              "constant": "CREDIT_BALANCE_REFUND",
+              "key": "loanTransactionType.creditBalanceRefund"
+            },
+            {
+              "code": "21",
+              "constant": "MERCHANT_ISSUED_REFUND",
+              "key": "loanTransactionType.merchantIssuedRefund"
+            },
+            {
+              "code": "22",
+              "constant": "PAYOUT_REFUND",
+              "key": "loanTransactionType.payoutRefund"
+            },
+            {
+              "code": "23",
+              "constant": "GOODWILL_CREDIT",
+              "key": "loanTransactionType.goodwillCredit"
+            },
+            {
+              "code": "24",
+              "constant": "CHARGE_REFUND",
+              "key": "loanTransactionType.chargeRefund"
+            },
+            {
+              "code": "25",
+              "constant": "CHARGEBACK",
+              "key": "loanTransactionType.chargeback"
+            },
+            {
+              "code": "26",
+              "constant": "CHARGE_ADJUSTMENT",
+              "key": "loanTransactionType.chargeAdjustment"
+            },
+            {
+              "code": "27",
+              "constant": "CHARGE_OFF",
+              "key": "loanTransactionType.chargeOff"
+            },
+            {
+              "code": "28",
+              "constant": "DOWN_PAYMENT",
+              "key": "loanTransactionType.downPayment"
+            },
+            {
+              "code": "29",
+              "constant": "REAGE",
+              "key": "loanTransactionType.reAge"
+            },
+            {
+              "code": "30",
+              "constant": "REAMORTIZE",
+              "key": "loanTransactionType.reAmortize"
+            },
+            {
+              "code": "31",
+              "constant": "INTEREST_PAYMENT_WAIVER",
+              "key": "loanTransactionType.interestPaymentWaiver"
+            },
+            {
+              "code": "32",
+              "constant": "ACCRUAL_ACTIVITY",
+              "key": "loanTransactionType.accrualActivity"
+            },
+            {
+              "code": "33",
+              "constant": "INTEREST_REFUND",
+              "key": "loanTransactionType.interestRefund"
+            },
+            {
+              "code": "34",
+              "constant": "ACCRUAL_ADJUSTMENT",
+              "key": "loanTransactionType.accrualAdjustment"
+            },
+            {
+              "code": "35",
+              "constant": "CAPITALIZED_INCOME",
+              "key": "loanTransactionType.capitalizedIncome"
+            },
+            {
+              "code": "36",
+              "constant": "CAPITALIZED_INCOME_AMORTIZATION",
+              "key": "loanTransactionType.capitalizedIncomeAmortization"
+            },
+            {
+              "code": "37",
+              "constant": "CAPITALIZED_INCOME_ADJUSTMENT",
+              "key": "loanTransactionType.capitalizedIncomeAdjustment"
+            },
+            {
+              "code": "38",
+              "constant": "CONTRACT_TERMINATION",
+              "key": "loanTransactionType.contractTermination"
+            },
+            {
+              "code": "39",
+              "constant": "CAPITALIZED_INCOME_AMORTIZATION_ADJUSTMENT",
+              "key": "loanTransactionType.capitalizedIncomeAmortizationAdjustment"
+            },
+            {
+              "code": "40",
+              "constant": "BUY_DOWN_FEE",
+              "key": "loanTransactionType.buyDownFee"
+            },
+            {
+              "code": "41",
+              "constant": "BUY_DOWN_FEE_ADJUSTMENT",
+              "key": "loanTransactionType.buyDownFeeAdjustment"
+            },
+            {
+              "code": "42",
+              "constant": "BUY_DOWN_FEE_AMORTIZATION",
+              "key": "loanTransactionType.buyDownFeeAmortization"
+            },
+            {
+              "code": "43",
+              "constant": "BUY_DOWN_FEE_AMORTIZATION_ADJUSTMENT",
+              "key": "loanTransactionType.buyDownFeeAmortizationAdjustment"
+            },
+            {
+              "code": "44",
+              "constant": "DISCOUNT_FEE",
+              "key": "loanTransactionType.discountFee"
+            },
+            {
+              "code": "45",
+              "constant": "DISCOUNT_FEE_AMORTIZATION",
+              "key": "loanTransactionType.discountFeeAmortization"
+            },
+            {
+              "code": "46",
+              "constant": "DISCOUNT_FEE_ADJUSTMENT",
+              "key": "loanTransactionType.discountFeeAdjustment"
+            },
+            {
+              "code": "47",
+              "constant": "DISCOUNT_FEE_AMORTIZATION_ADJUSTMENT",
+              "key": "loanTransactionType.discountFeeAmortizationAdjustment"
+            }
+          ],
+          "label_note": "values[].key는 i18n 메시지 키다. 사람이 읽는 라벨은 리소스 번들에 있고 코퍼스에 없다."
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -15000,6 +19347,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LocalDate",
+            "field=dateOf → DateOf"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 301,
@@ -15042,6 +19400,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LocalDate",
+            "field=submittedOnDate → SubmittedOnDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 301,
@@ -15083,6 +19452,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=amount → Amount"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -15127,6 +19507,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=principalPortion → PrincipalPortion"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1500,
@@ -15169,6 +19560,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=interestPortion → InterestPortion"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -15228,6 +19630,17 @@ window.SIGNAL_STORE = {
           "term_period_frequency_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=feeChargesPortion → FeeChargesPortion"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -15281,6 +19694,17 @@ window.SIGNAL_STORE = {
           "term_period_frequency_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=penaltyChargesPortion → PenaltyChargesPortion"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -15319,6 +19743,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=overPaymentPortion → OverPaymentPortion"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -15352,6 +19787,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=unrecognizedIncomePortion → UnrecognizedIncomePortion"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -15402,6 +19848,17 @@ window.SIGNAL_STORE = {
           "term_period_frequency_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=boolean",
+            "field=reversed → Reversed"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -15439,6 +19896,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=ExternalId",
+            "field=externalId → ExternalId"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -15482,6 +19950,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=ExternalId",
+            "field=reversalExternalId → ReversalExternalId"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -15515,6 +19994,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LocalDate",
+            "field=reversedOnDate → ReversedOnDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -15572,6 +20062,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=outstandingLoanBalance → OutstandingLoanBalance"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -15621,6 +20122,17 @@ window.SIGNAL_STORE = {
           "term_period_frequency_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=boolean",
+            "field=manuallyAdjustedOrReversed → ManuallyAdjustedOrReversed"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -15659,6 +20171,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=String",
+            "field=chargeRefundChargeType → ChargeRefundChargeType"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -15693,6 +20216,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=OffsetDateTime",
+            "field=createdDate → CreatedDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -15732,6 +20266,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=OffsetDateTime",
+            "field=lastModifiedDate → LastModifiedDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -15773,6 +20318,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LoanTransaction",
+            "field=fromTransaction → FromTransaction"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -15820,6 +20376,17 @@ window.SIGNAL_STORE = {
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LoanTransaction",
+            "field=toTransaction → ToTransaction"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 145,
@@ -15865,6 +20432,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LoanCharge",
+            "field=toCharge → ToCharge"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -15919,6 +20497,48 @@ window.SIGNAL_STORE = {
           "transaction_type_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": true,
+          "type": "LoanTransactionRelationTypeEnum",
+          "source": "corpus/fineract-loan\\src\\main\\java\\org\\apache\\fineract\\portfolio\\loanaccount\\domain\\LoanTransactionRelationTypeEnum.java",
+          "matched_by": "java_type=LoanTransactionRelationTypeEnum 정확 일치",
+          "values": [
+            {
+              "code": "0",
+              "constant": "INVALID",
+              "key": "loanTransactionType.invalid"
+            },
+            {
+              "code": "1",
+              "constant": "CHARGEBACK",
+              "key": "loanTransactionRelationType.chargeback"
+            },
+            {
+              "code": "2",
+              "constant": "CHARGE_ADJUSTMENT",
+              "key": "loanTransactionRelationType.chargeAdjustment"
+            },
+            {
+              "code": "3",
+              "constant": "REPLAYED",
+              "key": "loanTransactionRelationType.replayed"
+            },
+            {
+              "code": "4",
+              "constant": "RELATED",
+              "key": "loanTransactionRelationType.related"
+            },
+            {
+              "code": "5",
+              "constant": "ADJUSTMENT",
+              "key": "loanTransactionRelationType.adjustment"
+            }
+          ],
+          "label_note": "values[].key는 i18n 메시지 키다. 사람이 읽는 라벨은 리소스 번들에 있고 코퍼스에 없다."
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 4,
@@ -15964,6 +20584,17 @@ window.SIGNAL_STORE = {
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Long",
+            "field=createdBy → CreatedBy"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -16002,6 +20633,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=OffsetDateTime",
+            "field=createdDate → CreatedDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -16042,6 +20684,17 @@ window.SIGNAL_STORE = {
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Long",
+            "field=lastModifiedBy → LastModifiedBy"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -16080,6 +20733,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=OffsetDateTime",
+            "field=lastModifiedDate → LastModifiedDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -16121,6 +20785,28 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LoanTransaction",
+            "field=loanTransaction → LoanTransaction"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": [
+          {
+            "type": "LoanTransactionType",
+            "strength": "low",
+            "matched_by": "field=loanTransaction 가 LoanTransactionType 선언 파일에 등장 (이름 유사도 0.81)"
+          },
+          {
+            "type": "LoanTransactionRelationTypeEnum",
+            "strength": "low",
+            "matched_by": "field=loanTransaction 가 LoanTransactionRelationTypeEnum 선언 파일에 등장 (이름 유사도 0.52)"
+          }
+        ]
       },
       "profile": {
         "present": true,
@@ -16184,6 +20870,17 @@ window.SIGNAL_STORE = {
           "transaction_type_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=frequencyNumber → FrequencyNumber"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 3,
@@ -16225,6 +20922,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LocalDate",
+            "field=startDate → StartDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -16272,6 +20980,17 @@ window.SIGNAL_STORE = {
           "accrual_accounts_for_loan_type_enum",
           "transaction_type_enum"
         ]
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=numberOfInstallments → NumberOfInstallments"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -16330,6 +21049,17 @@ window.SIGNAL_STORE = {
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Long",
+            "field=createdBy → CreatedBy"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -16368,6 +21098,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=OffsetDateTime",
+            "field=createdDate → CreatedDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -16412,6 +21153,17 @@ window.SIGNAL_STORE = {
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Long",
+            "field=lastModifiedBy → LastModifiedBy"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -16450,6 +21202,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=OffsetDateTime",
+            "field=lastModifiedDate → LastModifiedDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -16495,6 +21258,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Loan",
+            "field=loan → Loan"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -16559,6 +21333,17 @@ window.SIGNAL_STORE = {
           "loan_status_id"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=statusEnum → StatusEnum"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 3,
@@ -16606,6 +21391,17 @@ window.SIGNAL_STORE = {
           "loan_transaction_type_enum",
           "transaction_type_enum"
         ]
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=rescheduleFromInstallment → RescheduleFromInstallment"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -16658,6 +21454,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LocalDate",
+            "field=rescheduleFromDate → RescheduleFromDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -16716,6 +21523,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Boolean",
+            "field=recalculateInterest → RecalculateInterest"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -16752,6 +21570,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=CodeValue",
+            "field=rescheduleReasonCodeValue → RescheduleReasonCodeValue"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -16793,6 +21622,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=String",
+            "field=rescheduleReasonComment → RescheduleReasonComment"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -16826,6 +21666,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LocalDate",
+            "field=submittedOnDate → SubmittedOnDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -16888,6 +21739,17 @@ window.SIGNAL_STORE = {
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=AppUser",
+            "field=submittedByUser → SubmittedByUser"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -16926,6 +21788,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LocalDate",
+            "field=approvedOnDate → ApprovedOnDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -16963,6 +21836,17 @@ window.SIGNAL_STORE = {
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=AppUser",
+            "field=approvedByUser → ApprovedByUser"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -16996,6 +21880,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LocalDate",
+            "field=rejectedOnDate → RejectedOnDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -17034,6 +21929,17 @@ window.SIGNAL_STORE = {
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=AppUser",
+            "field=rejectedByUser → RejectedByUser"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -17070,6 +21976,23 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=SavingsAccount",
+            "field=savingsAccount → SavingsAccount"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": [
+          {
+            "type": "SavingsAccountStatusType",
+            "strength": "low",
+            "matched_by": "field=savingsAccount 가 SavingsAccountStatusType 선언 파일에 등장 (이름 유사도 0.57)"
+          }
+        ]
       },
       "profile": {
         "present": true,
@@ -17118,6 +22041,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=amount → Amount"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -17171,6 +22105,33 @@ window.SIGNAL_STORE = {
           "transaction_type_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=transactionType → TransactionType"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": [
+          {
+            "type": "LoanTransactionType",
+            "strength": "low",
+            "matched_by": "field=transactionType 가 LoanTransactionType 선언 파일에 등장 (이름 유사도 0.88)"
+          },
+          {
+            "type": "SavingsAccountTransactionType",
+            "strength": "low",
+            "matched_by": "field=transactionType 가 SavingsAccountTransactionType 선언 파일에 등장 (이름 유사도 0.58)"
+          },
+          {
+            "type": "LoanTransactionRelationTypeEnum",
+            "strength": "low",
+            "matched_by": "field=transactionType 가 LoanTransactionRelationTypeEnum 선언 파일에 등장 (이름 유사도 0.56)"
+          }
+        ]
+      },
       "profile": {
         "present": true,
         "cardinality": 2,
@@ -17210,6 +22171,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LocalDate",
+            "field=transactionDate → TransactionDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -17272,6 +22244,17 @@ window.SIGNAL_STORE = {
           "term_period_frequency_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=boolean",
+            "field=reversed → Reversed"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -17309,6 +22292,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LocalDateTime",
+            "field=createdDateToRemove → CreatedDateToRemove"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -17349,6 +22343,17 @@ window.SIGNAL_STORE = {
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Long",
+            "field=createdBy → CreatedBy"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -17387,6 +22392,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=OffsetDateTime",
+            "field=createdDate → CreatedDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -17427,6 +22443,17 @@ window.SIGNAL_STORE = {
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Long",
+            "field=lastModifiedBy → LastModifiedBy"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -17466,6 +22493,17 @@ window.SIGNAL_STORE = {
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=OffsetDateTime",
+            "field=lastModifiedDate → LastModifiedDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -17503,6 +22541,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=depositAmount → DepositAmount"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -17547,6 +22596,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=maturityAmount → MaturityAmount"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 56,
@@ -17590,6 +22650,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LocalDate",
+            "field=maturityDate → MaturityDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -17623,6 +22694,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LocalDate",
+            "field=expectedFirstDepositOnDate → ExpectedFirstDepositOnDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -17669,6 +22751,17 @@ window.SIGNAL_STORE = {
         "candidates": [
           "transaction_type_enum"
         ]
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=depositPeriod → DepositPeriod"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -17733,6 +22826,17 @@ window.SIGNAL_STORE = {
           "transaction_type_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=depositPeriodFrequency → DepositPeriodFrequency"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 3,
@@ -17779,6 +22883,17 @@ window.SIGNAL_STORE = {
           "financial_activity_type_enum",
           "loan_status_id"
         ]
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=onAccountClosureType → OnAccountClosureType"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -17848,6 +22963,17 @@ window.SIGNAL_STORE = {
           "transaction_type_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=boolean",
+            "field=preClosurePenalApplicable → PreClosurePenalApplicable"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -17885,6 +23011,23 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=preClosurePenalInterest → PreClosurePenalInterest"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": [
+          {
+            "type": "PreClosurePenalInterestOnType",
+            "strength": "low",
+            "matched_by": "field=preClosurePenalInterest 가 PreClosurePenalInterestOnType 선언 파일에 등장 (이름 유사도 0.83)"
+          }
+        ]
       },
       "profile": {
         "present": true,
@@ -17955,6 +23098,33 @@ window.SIGNAL_STORE = {
           "transaction_type_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": true,
+          "type": "PreClosurePenalInterestOnType",
+          "source": "corpus/fineract-core\\src\\main\\java\\org\\apache\\fineract\\portfolio\\savings\\PreClosurePenalInterestOnType.java",
+          "matched_by": "field=preClosurePenalInterestOnType 정확 일치",
+          "values": [
+            {
+              "code": "0",
+              "constant": "INVALID",
+              "key": "preClosurePenalInterestOnType.invalid"
+            },
+            {
+              "code": "1",
+              "constant": "WHOLE_TERM",
+              "key": "preClosurePenalInterestOnType.wholeTerm"
+            },
+            {
+              "code": "2",
+              "constant": "TILL_PREMATURE_WITHDRAWAL",
+              "key": "preClosurePenalInterestOnType.tillPrematureWithdrawal"
+            }
+          ],
+          "label_note": "values[].key는 i18n 메시지 키다. 사람이 읽는 라벨은 리소스 번들에 있고 코퍼스에 없다."
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -18004,6 +23174,17 @@ window.SIGNAL_STORE = {
           "transaction_type_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=minDepositTerm → MinDepositTerm"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -18041,6 +23222,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=maxDepositTerm → MaxDepositTerm"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -18080,6 +23272,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=minDepositTermType → MinDepositTermType"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -18113,6 +23316,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=maxDepositTermType → MaxDepositTermType"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -18148,6 +23362,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=inMultiplesOfDepositTerm → InMultiplesOfDepositTerm"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -18181,6 +23406,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=inMultiplesOfDepositTermType → InMultiplesOfDepositTermType"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -18218,6 +23454,23 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=SavingsAccount",
+            "field=account → Account"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": [
+          {
+            "type": "AccountType",
+            "strength": "low",
+            "matched_by": "field=account 가 AccountType 선언 파일에 등장 (이름 유사도 0.60)"
+          }
+        ]
       },
       "profile": {
         "present": true,
@@ -18277,6 +23530,17 @@ window.SIGNAL_STORE = {
           "term_period_frequency_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=boolean",
+            "field=transferInterestToLinkedAccount → TransferInterestToLinkedAccount"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -18314,6 +23578,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Long",
+            "field=transferToSavingsAccountId → TransferToSavingsAccountId"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -18375,6 +23650,17 @@ window.SIGNAL_STORE = {
           "transaction_type_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=boolean",
+            "field=isMandatoryDeposit → IsMandatoryDeposit"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -18427,6 +23713,17 @@ window.SIGNAL_STORE = {
           "status_enum",
           "term_period_frequency_enum"
         ]
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=boolean",
+            "field=allowWithdrawal → AllowWithdrawal"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -18492,6 +23789,17 @@ window.SIGNAL_STORE = {
           "transaction_type_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=boolean",
+            "field=adjustAdvanceTowardsFuturePayments → AdjustAdvanceTowardsFuturePayments"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -18532,6 +23840,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=RecurringDepositProduct",
+            "field=product → Product"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -18597,6 +23916,17 @@ window.SIGNAL_STORE = {
           "transaction_type_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=boolean",
+            "field=preClosurePenalApplicable → PreClosurePenalApplicable"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -18659,6 +23989,23 @@ window.SIGNAL_STORE = {
           "savings_transaction_type_enum",
           "term_period_frequency_enum",
           "transaction_type_enum"
+        ]
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=preClosurePenalInterest → PreClosurePenalInterest"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": [
+          {
+            "type": "PreClosurePenalInterestOnType",
+            "strength": "low",
+            "matched_by": "field=preClosurePenalInterest 가 PreClosurePenalInterestOnType 선언 파일에 등장 (이름 유사도 0.83)"
+          }
         ]
       },
       "profile": {
@@ -18725,6 +24072,33 @@ window.SIGNAL_STORE = {
           "transaction_type_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": true,
+          "type": "PreClosurePenalInterestOnType",
+          "source": "corpus/fineract-core\\src\\main\\java\\org\\apache\\fineract\\portfolio\\savings\\PreClosurePenalInterestOnType.java",
+          "matched_by": "field=preClosurePenalInterestOnType 정확 일치",
+          "values": [
+            {
+              "code": "0",
+              "constant": "INVALID",
+              "key": "preClosurePenalInterestOnType.invalid"
+            },
+            {
+              "code": "1",
+              "constant": "WHOLE_TERM",
+              "key": "preClosurePenalInterestOnType.wholeTerm"
+            },
+            {
+              "code": "2",
+              "constant": "TILL_PREMATURE_WITHDRAWAL",
+              "key": "preClosurePenalInterestOnType.tillPrematureWithdrawal"
+            }
+          ],
+          "label_note": "values[].key는 i18n 메시지 키다. 사람이 읽는 라벨은 리소스 번들에 있고 코퍼스에 없다."
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -18767,6 +24141,17 @@ window.SIGNAL_STORE = {
           "ClientTypeCategory"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=minDepositTerm → MinDepositTerm"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -18804,6 +24189,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=maxDepositTerm → MaxDepositTerm"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -18869,6 +24265,17 @@ window.SIGNAL_STORE = {
           "transaction_type_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=minDepositTermType → MinDepositTermType"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -18933,6 +24340,17 @@ window.SIGNAL_STORE = {
           "transaction_type_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=maxDepositTermType → MaxDepositTermType"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -18971,6 +24389,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=inMultiplesOfDepositTerm → InMultiplesOfDepositTerm"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -19004,6 +24433,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=inMultiplesOfDepositTermType → InMultiplesOfDepositTermType"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -19041,6 +24481,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=FixedDepositProduct",
+            "field=product → Product"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -19082,6 +24533,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=minDepositAmount → MinDepositAmount"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -19115,6 +24577,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=maxDepositAmount → MaxDepositAmount"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -19150,6 +24623,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=depositAmount → DepositAmount"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -19183,6 +24667,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=String",
+            "field=name → Name"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -19226,6 +24721,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=String",
+            "field=shortName → ShortName"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 3,
@@ -19268,6 +24774,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=String",
+            "field=description → Description"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -19301,6 +24818,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=String",
+            "field=code → Code"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -19364,6 +24892,17 @@ window.SIGNAL_STORE = {
           "transaction_type_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=int",
+            "field=digitsAfterDecimal → DigitsAfterDecimal"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -19402,6 +24941,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=inMultiplesOf → InMultiplesOf"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -19435,6 +24985,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=nominalAnnualInterestRate → NominalAnnualInterestRate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -19495,6 +25056,17 @@ window.SIGNAL_STORE = {
           "transaction_type_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=interestCompoundingPeriodType → InterestCompoundingPeriodType"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -19549,6 +25121,17 @@ window.SIGNAL_STORE = {
           "savings_transaction_type_enum",
           "transaction_type_enum"
         ]
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=interestPostingPeriodType → InterestPostingPeriodType"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -19614,6 +25197,17 @@ window.SIGNAL_STORE = {
           "transaction_type_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=interestCalculationType → InterestCalculationType"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -19651,6 +25245,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=interestCalculationDaysInYearType → InterestCalculationDaysInYearType"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -19690,6 +25295,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=minRequiredOpeningBalance → MinRequiredOpeningBalance"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -19723,6 +25339,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=lockinPeriodFrequency → LockinPeriodFrequency"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -19781,6 +25408,17 @@ window.SIGNAL_STORE = {
           "term_period_frequency_enum",
           "transaction_type_enum"
         ]
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=lockinPeriodFrequencyType → LockinPeriodFrequencyType"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -19844,6 +25482,23 @@ window.SIGNAL_STORE = {
           "savings_transaction_type_enum",
           "term_period_frequency_enum",
           "transaction_type_enum"
+        ]
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=accountingRule → AccountingRule"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": [
+          {
+            "type": "AccountingRuleType",
+            "strength": "low",
+            "matched_by": "field=accountingRule 가 AccountingRuleType 선언 파일에 등장 (이름 유사도 0.76)"
+          }
         ]
       },
       "profile": {
@@ -19910,6 +25565,17 @@ window.SIGNAL_STORE = {
           "transaction_type_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=boolean",
+            "field=withdrawalFeeApplicableForTransfer → WithdrawalFeeApplicableForTransfer"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -19963,6 +25629,17 @@ window.SIGNAL_STORE = {
           "term_period_frequency_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=boolean",
+            "field=allowOverdraft → AllowOverdraft"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -20000,6 +25677,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=overdraftLimit → OverdraftLimit"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -20049,6 +25737,17 @@ window.SIGNAL_STORE = {
           "status_enum",
           "term_period_frequency_enum"
         ]
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=nominalAnnualInterestRateOverdraft → NominalAnnualInterestRateOverdraft"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -20103,6 +25802,17 @@ window.SIGNAL_STORE = {
           "term_period_frequency_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=minOverdraftForInterestCalculation → MinOverdraftForInterestCalculation"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -20156,6 +25866,17 @@ window.SIGNAL_STORE = {
           "term_period_frequency_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=boolean",
+            "field=enforceMinRequiredBalance → EnforceMinRequiredBalance"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -20193,6 +25914,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=minRequiredBalance → MinRequiredBalance"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -20243,6 +25975,17 @@ window.SIGNAL_STORE = {
           "term_period_frequency_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=boolean",
+            "field=lienAllowed → LienAllowed"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -20281,6 +26024,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=maxAllowedLienLimit → MaxAllowedLienLimit"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -20314,6 +26068,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=minBalanceForInterestCalculation → MinBalanceForInterestCalculation"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -20364,6 +26129,17 @@ window.SIGNAL_STORE = {
           "term_period_frequency_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=boolean",
+            "field=withHoldTax → WithHoldTax"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -20405,6 +26181,17 @@ window.SIGNAL_STORE = {
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=TaxGroup",
+            "field=taxGroup → TaxGroup"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -20438,6 +26225,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Boolean",
+            "field=isDormancyTrackingActive → IsDormancyTrackingActive"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -20473,6 +26271,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Long",
+            "field=daysToInactive → DaysToInactive"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -20507,6 +26316,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Long",
+            "field=daysToDormancy → DaysToDormancy"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -20540,6 +26360,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Long",
+            "field=daysToEscheat → DaysToEscheat"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -20578,6 +26409,17 @@ window.SIGNAL_STORE = {
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Group",
+            "field=group → Group"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -20615,6 +26457,23 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=String",
+            "field=accountNumber → AccountNumber"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": [
+          {
+            "type": "AccountNumberPrefixType",
+            "strength": "low",
+            "matched_by": "field=accountNumber 가 AccountNumberPrefixType 선언 파일에 등장 (이름 유사도 0.55)"
+          }
+        ]
       },
       "profile": {
         "present": true,
@@ -20661,6 +26520,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=parentDeposit → ParentDeposit"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -20714,6 +26584,17 @@ window.SIGNAL_STORE = {
           "savings_transaction_type_enum",
           "transaction_type_enum"
         ]
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Long",
+            "field=childAccountsCount → ChildAccountsCount"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -20772,6 +26653,17 @@ window.SIGNAL_STORE = {
           "term_period_frequency_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Boolean",
+            "field=isAcceptingChild → IsAcceptingChild"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 2,
@@ -20811,6 +26703,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=savingsStatus → SavingsStatus"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -20867,6 +26770,17 @@ window.SIGNAL_STORE = {
           "term_period_frequency_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=applicationId → ApplicationId"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -20904,6 +26818,23 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=String",
+            "field=accountNumber → AccountNumber"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": [
+          {
+            "type": "AccountNumberPrefixType",
+            "strength": "low",
+            "matched_by": "field=accountNumber 가 AccountNumberPrefixType 선언 파일에 등장 (이름 유사도 0.55)"
+          }
+        ]
       },
       "profile": {
         "present": true,
@@ -20946,6 +26877,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=ExternalId",
+            "field=externalId → ExternalId"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -20991,6 +26933,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Client",
+            "field=client → Client"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -21038,6 +26991,17 @@ window.SIGNAL_STORE = {
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Group",
+            "field=group → Group"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -21075,6 +27039,17 @@ window.SIGNAL_STORE = {
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=GroupSavingsIndividualMonitoring",
+            "field=gsim → Gsim"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -21111,6 +27086,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=SavingsProduct",
+            "field=product → Product"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -21156,6 +27142,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Staff",
+            "field=savingsOfficer → SavingsOfficer"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -21208,6 +27205,23 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=status → Status"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": [
+          {
+            "type": "LoanStatus",
+            "strength": "low",
+            "matched_by": "field=status 가 LoanStatus 선언 파일에 등장 (이름 유사도 0.56)"
+          }
+        ]
       },
       "profile": {
         "present": true,
@@ -21274,6 +27288,17 @@ window.SIGNAL_STORE = {
           "term_period_frequency_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=sub_status → Sub_status"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -21338,6 +27363,48 @@ window.SIGNAL_STORE = {
           "transaction_type_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": true,
+          "type": "AccountType",
+          "source": "corpus/fineract-core\\src\\main\\java\\org\\apache\\fineract\\portfolio\\accountdetails\\domain\\AccountType.java",
+          "matched_by": "field=accountType 정확 일치",
+          "values": [
+            {
+              "code": "0",
+              "constant": "INVALID",
+              "key": "accountType.invalid"
+            },
+            {
+              "code": "1",
+              "constant": "INDIVIDUAL",
+              "key": "accountType.individual"
+            },
+            {
+              "code": "2",
+              "constant": "GROUP",
+              "key": "accountType.group"
+            },
+            {
+              "code": "3",
+              "constant": "JLG",
+              "key": "accountType.jlg"
+            },
+            {
+              "code": "4",
+              "constant": "GLIM",
+              "key": "accountType.glim"
+            },
+            {
+              "code": "5",
+              "constant": "GSIM",
+              "key": "accountType.gsim"
+            }
+          ],
+          "label_note": "values[].key는 i18n 메시지 키다. 사람이 읽는 라벨은 리소스 번들에 있고 코퍼스에 없다."
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -21375,6 +27442,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LocalDate",
+            "field=submittedOnDate → SubmittedOnDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -21421,6 +27499,17 @@ window.SIGNAL_STORE = {
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=AppUser",
+            "field=submittedBy → SubmittedBy"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 3,
@@ -21463,6 +27552,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LocalDate",
+            "field=rejectedOnDate → RejectedOnDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -21500,6 +27600,17 @@ window.SIGNAL_STORE = {
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=AppUser",
+            "field=rejectedBy → RejectedBy"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -21533,6 +27644,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LocalDate",
+            "field=withdrawnOnDate → WithdrawnOnDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -21571,6 +27693,17 @@ window.SIGNAL_STORE = {
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=AppUser",
+            "field=withdrawnBy → WithdrawnBy"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -21604,6 +27737,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LocalDate",
+            "field=approvedOnDate → ApprovedOnDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -21650,6 +27794,17 @@ window.SIGNAL_STORE = {
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=AppUser",
+            "field=approvedBy → ApprovedBy"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 3,
@@ -21691,6 +27846,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LocalDate",
+            "field=activatedOnDate → ActivatedOnDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -21737,6 +27903,17 @@ window.SIGNAL_STORE = {
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=AppUser",
+            "field=activatedBy → ActivatedBy"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 3,
@@ -21778,6 +27955,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LocalDate",
+            "field=closedOnDate → ClosedOnDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -21842,6 +28030,17 @@ window.SIGNAL_STORE = {
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=AppUser",
+            "field=closedBy → ClosedBy"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 3,
@@ -21884,6 +28083,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=String",
+            "field=reasonForBlock → ReasonForBlock"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -21917,6 +28127,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=String",
+            "field=code → Code"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -21980,6 +28201,17 @@ window.SIGNAL_STORE = {
           "transaction_type_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=int",
+            "field=digitsAfterDecimal → DigitsAfterDecimal"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -22018,6 +28250,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=inMultiplesOf → InMultiplesOf"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -22051,6 +28294,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=nominalAnnualInterestRate → NominalAnnualInterestRate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -22111,6 +28365,17 @@ window.SIGNAL_STORE = {
           "transaction_type_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=interestCompoundingPeriodType → InterestCompoundingPeriodType"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -22165,6 +28430,17 @@ window.SIGNAL_STORE = {
           "savings_transaction_type_enum",
           "transaction_type_enum"
         ]
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=interestPostingPeriodType → InterestPostingPeriodType"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -22230,6 +28506,17 @@ window.SIGNAL_STORE = {
           "transaction_type_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=interestCalculationType → InterestCalculationType"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -22267,6 +28554,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=interestCalculationDaysInYearType → InterestCalculationDaysInYearType"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -22321,6 +28619,17 @@ window.SIGNAL_STORE = {
           "term_period_frequency_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=minRequiredOpeningBalance → MinRequiredOpeningBalance"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -22358,6 +28667,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=lockinPeriodFrequency → LockinPeriodFrequency"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -22412,6 +28732,17 @@ window.SIGNAL_STORE = {
           "transaction_type_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=lockinPeriodFrequencyType → LockinPeriodFrequencyType"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 3,
@@ -22453,6 +28784,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LocalDate",
+            "field=lockedInUntilDate → LockedInUntilDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -22522,6 +28864,17 @@ window.SIGNAL_STORE = {
           "transaction_type_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=boolean",
+            "field=withdrawalFeeApplicableForTransfer → WithdrawalFeeApplicableForTransfer"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -22575,6 +28928,17 @@ window.SIGNAL_STORE = {
           "term_period_frequency_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=boolean",
+            "field=allowOverdraft → AllowOverdraft"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -22612,6 +28976,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=overdraftLimit → OverdraftLimit"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -22661,6 +29036,17 @@ window.SIGNAL_STORE = {
           "status_enum",
           "term_period_frequency_enum"
         ]
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=nominalAnnualInterestRateOverdraft → NominalAnnualInterestRateOverdraft"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -22715,6 +29101,17 @@ window.SIGNAL_STORE = {
           "term_period_frequency_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=minOverdraftForInterestCalculation → MinOverdraftForInterestCalculation"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -22768,6 +29165,17 @@ window.SIGNAL_STORE = {
           "term_period_frequency_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=boolean",
+            "field=enforceMinRequiredBalance → EnforceMinRequiredBalance"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -22805,6 +29213,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=minRequiredBalance → MinRequiredBalance"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -22855,6 +29274,17 @@ window.SIGNAL_STORE = {
           "term_period_frequency_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=boolean",
+            "field=lienAllowed → LienAllowed"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -22893,6 +29323,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=maxAllowedLienLimit → MaxAllowedLienLimit"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -22926,6 +29367,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=onHoldFunds → OnHoldFunds"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -22991,6 +29443,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LocalDate",
+            "field=startInterestCalculationDate → StartInterestCalculationDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -23024,6 +29487,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=totalDeposits → TotalDeposits"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -23059,6 +29533,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=totalWithdrawals → TotalWithdrawals"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -23092,6 +29577,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=totalInterestEarned → TotalInterestEarned"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -23127,6 +29623,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=totalInterestPosted → TotalInterestPosted"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -23160,6 +29667,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=totalWithdrawalFees → TotalWithdrawalFees"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -23195,6 +29713,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=totalFeeCharge → TotalFeeCharge"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -23229,6 +29758,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=totalPenaltyCharge → TotalPenaltyCharge"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -23262,6 +29802,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=totalAnnualFees → TotalAnnualFees"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -23311,6 +29862,17 @@ window.SIGNAL_STORE = {
           "status_enum",
           "term_period_frequency_enum"
         ]
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=accountBalance → AccountBalance"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -23365,6 +29927,17 @@ window.SIGNAL_STORE = {
           "term_period_frequency_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=totalOverdraftInterestDerived → TotalOverdraftInterestDerived"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -23403,6 +29976,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=totalWithholdTax → TotalWithholdTax"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -23437,6 +30021,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LocalDate",
+            "field=lastInterestCalculationDate → LastInterestCalculationDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -23470,6 +30065,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LocalDate",
+            "field=interestPostedTillDate → InterestPostedTillDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -23509,6 +30115,17 @@ window.SIGNAL_STORE = {
           "financial_activity_type_enum",
           "loan_status_id"
         ]
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=depositType → DepositType"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -23551,6 +30168,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=minBalanceForInterestCalculation → MinBalanceForInterestCalculation"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -23601,6 +30229,17 @@ window.SIGNAL_STORE = {
           "term_period_frequency_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=boolean",
+            "field=withHoldTax → WithHoldTax"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -23642,6 +30281,17 @@ window.SIGNAL_STORE = {
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=TaxGroup",
+            "field=taxGroup → TaxGroup"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -23675,6 +30325,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=savingsOnHoldAmount → SavingsOnHoldAmount"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -23710,6 +30371,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Long",
+            "field=createdBy → CreatedBy"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -23750,6 +30422,17 @@ window.SIGNAL_STORE = {
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=OffsetDateTime",
+            "field=createdDate → CreatedDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -23789,6 +30472,17 @@ window.SIGNAL_STORE = {
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Long",
+            "field=lastModifiedBy → LastModifiedBy"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -23827,6 +30521,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=OffsetDateTime",
+            "field=lastModifiedDate → LastModifiedDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -23868,6 +30573,23 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=SavingsAccount",
+            "field=savingsAccount → SavingsAccount"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": [
+          {
+            "type": "SavingsAccountStatusType",
+            "strength": "low",
+            "matched_by": "field=savingsAccount 가 SavingsAccountStatusType 선언 파일에 등장 (이름 유사도 0.57)"
+          }
+        ]
       },
       "profile": {
         "present": true,
@@ -23915,6 +30637,17 @@ window.SIGNAL_STORE = {
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Charge",
+            "field=charge → Charge"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -23957,6 +30690,23 @@ window.SIGNAL_STORE = {
           "loan_transaction_type_enum",
           "savings_transaction_type_enum",
           "transaction_type_enum"
+        ]
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=chargeTime → ChargeTime"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": [
+          {
+            "type": "ChargeTimeType",
+            "strength": "low",
+            "matched_by": "field=chargeTime 가 ChargeTimeType 선언 파일에 등장 (이름 유사도 0.75)"
+          }
         ]
       },
       "profile": {
@@ -24005,6 +30755,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LocalDate",
+            "field=dueDate → DueDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -24038,6 +30799,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=feeOnMonth → FeeOnMonth"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -24073,6 +30845,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=feeOnDay → FeeOnDay"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -24106,6 +30889,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=feeInterval → FeeInterval"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -24153,6 +30947,17 @@ window.SIGNAL_STORE = {
           "savings_transaction_type_enum",
           "transaction_type_enum"
         ]
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=chargeCalculation → ChargeCalculation"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -24211,6 +31016,17 @@ window.SIGNAL_STORE = {
           "term_period_frequency_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=freeWithdrawalCount → FreeWithdrawalCount"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -24249,6 +31065,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LocalDate",
+            "field=chargeResetDate → ChargeResetDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -24282,6 +31109,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=percentage → Percentage"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -24317,6 +31155,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=amountPercentageAppliedTo → AmountPercentageAppliedTo"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -24350,6 +31199,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=amount → Amount"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -24394,6 +31254,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=amountPaid → AmountPaid"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -24427,6 +31298,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=amountWaived → AmountWaived"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -24462,6 +31344,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=amountWrittenOff → AmountWrittenOff"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -24495,6 +31388,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=amountOutstanding → AmountOutstanding"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -24554,6 +31458,17 @@ window.SIGNAL_STORE = {
           "term_period_frequency_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=boolean",
+            "field=penaltyCharge → PenaltyCharge"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -24607,6 +31522,17 @@ window.SIGNAL_STORE = {
           "term_period_frequency_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=boolean",
+            "field=paid → Paid"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -24659,6 +31585,17 @@ window.SIGNAL_STORE = {
           "status_enum",
           "term_period_frequency_enum"
         ]
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=boolean",
+            "field=waived → Waived"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -24724,6 +31661,23 @@ window.SIGNAL_STORE = {
           "transaction_type_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=boolean",
+            "field=status → Status"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": [
+          {
+            "type": "LoanStatus",
+            "strength": "low",
+            "matched_by": "field=status 가 LoanStatus 선언 파일에 등장 (이름 유사도 0.56)"
+          }
+        ]
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -24762,6 +31716,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LocalDate",
+            "field=inactivationDate → InactivationDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -24796,6 +31761,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Long",
+            "field=createdBy → CreatedBy"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -24836,6 +31812,17 @@ window.SIGNAL_STORE = {
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=OffsetDateTime",
+            "field=createdDate → CreatedDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -24875,6 +31862,17 @@ window.SIGNAL_STORE = {
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Long",
+            "field=lastModifiedBy → LastModifiedBy"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -24913,6 +31911,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=OffsetDateTime",
+            "field=lastModifiedDate → LastModifiedDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -24954,6 +31963,23 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=SavingsAccountTransaction",
+            "field=savingsAccountTransaction → SavingsAccountTransaction"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": [
+          {
+            "type": "SavingsAccountTransactionType",
+            "strength": "low",
+            "matched_by": "field=savingsAccountTransaction 가 SavingsAccountTransactionType 선언 파일에 등장 (이름 유사도 0.88)"
+          }
+        ]
       },
       "profile": {
         "present": true,
@@ -25010,6 +32036,17 @@ window.SIGNAL_STORE = {
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=SavingsAccountCharge",
+            "field=savingsAccountCharge → SavingsAccountCharge"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 8,
@@ -25061,6 +32098,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=amount → Amount"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -25117,6 +32165,23 @@ window.SIGNAL_STORE = {
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=SavingsAccount",
+            "field=savingsAccount → SavingsAccount"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": [
+          {
+            "type": "SavingsAccountStatusType",
+            "strength": "low",
+            "matched_by": "field=savingsAccount 가 SavingsAccountStatusType 선언 파일에 등장 (이름 유사도 0.57)"
+          }
+        ]
+      },
       "profile": {
         "present": true,
         "cardinality": 138,
@@ -25163,6 +32228,17 @@ window.SIGNAL_STORE = {
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Office",
+            "field=office → Office"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -25204,6 +32280,17 @@ window.SIGNAL_STORE = {
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=PaymentDetail",
+            "field=paymentDetail → PaymentDetail"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -25241,6 +32328,17 @@ window.SIGNAL_STORE = {
         "candidates": [
           "transaction_type_enum"
         ]
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=typeOf → TypeOf"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -25286,6 +32384,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LocalDate",
+            "field=dateOf → DateOf"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 226,
@@ -25327,6 +32436,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=amount → Amount"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -25386,6 +32506,17 @@ window.SIGNAL_STORE = {
           "term_period_frequency_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=boolean",
+            "field=reversed → Reversed"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -25438,6 +32569,17 @@ window.SIGNAL_STORE = {
           "status_enum",
           "term_period_frequency_enum"
         ]
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=runningBalance → RunningBalance"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -25492,6 +32634,17 @@ window.SIGNAL_STORE = {
           "term_period_frequency_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=cumulativeBalance → CumulativeBalance"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -25529,6 +32682,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LocalDate",
+            "field=balanceEndDate → BalanceEndDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -25587,6 +32751,17 @@ window.SIGNAL_STORE = {
           "term_period_frequency_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=balanceNumberOfDays → BalanceNumberOfDays"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -25640,6 +32815,17 @@ window.SIGNAL_STORE = {
           "term_period_frequency_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=overdraftAmount → OverdraftAmount"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -25678,6 +32864,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LocalDateTime",
+            "field=createdDateToRemove → CreatedDateToRemove"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -25715,6 +32912,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LocalDate",
+            "field=submittedOnDate → SubmittedOnDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -25784,6 +32992,17 @@ window.SIGNAL_STORE = {
           "transaction_type_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=boolean",
+            "field=isManualTransaction → IsManualTransaction"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -25822,6 +33041,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=boolean",
+            "field=isLoanDisbursement → IsLoanDisbursement"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -25856,6 +33086,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Long",
+            "field=releaseIdOfHoldAmountTransaction → ReleaseIdOfHoldAmountTransaction"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -25889,6 +33130,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=String",
+            "field=reasonForBlock → ReasonForBlock"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -25939,6 +33191,17 @@ window.SIGNAL_STORE = {
           "term_period_frequency_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=boolean",
+            "field=reversalTransaction → ReversalTransaction"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -25976,6 +33239,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Long",
+            "field=originalTxnId → OriginalTxnId"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -26026,6 +33300,17 @@ window.SIGNAL_STORE = {
           "term_period_frequency_enum"
         ]
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Boolean",
+            "field=lienTransaction → LienTransaction"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 1,
@@ -26063,6 +33348,17 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=String",
+            "field=refNo → RefNo"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,
@@ -26107,6 +33403,17 @@ window.SIGNAL_STORE = {
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=OffsetDateTime",
+            "field=createdDate → CreatedDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -26142,6 +33449,17 @@ window.SIGNAL_STORE = {
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Long",
+            "field=lastModifiedBy → LastModifiedBy"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
       "profile": {
         "present": true,
         "cardinality": 0,
@@ -26176,6 +33494,17 @@ window.SIGNAL_STORE = {
         "present": false,
         "link": null,
         "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=OffsetDateTime",
+            "field=lastModifiedDate → LastModifiedDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
       },
       "profile": {
         "present": true,

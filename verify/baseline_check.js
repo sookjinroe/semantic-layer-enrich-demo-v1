@@ -96,13 +96,19 @@ function check(snap, store) {
       }
       if (g) linked[cid] = g;
       const rows = g ? dump[g] : null;
-      const ghost = [], byRef = [];
+      // ⑤-a: 코퍼스 enum 정의도 근거로 인정한다. reftable과 마찬가지로
+      // "실데이터에 없다"만으로 유령값이라 부를 수 없다 — 정의에 있으면 정당한 저작이다.
+      const edef = ((col.enum || {}).definition) || {};
+      const enumCodes = edef.found ? new Set((edef.values || []).map((v) => String(v.code))) : null;
+      const ghost = [], byRef = [], byEnum = [];
       for (const e of cd) {
         const v = String(e.value);
         if (distinct.has(v)) continue;
         if (rows && rows[v] !== undefined) { byRef.push(v); continue; }
+        if (enumCodes && enumCodes.has(v)) { byEnum.push(v); continue; }
         ghost.push(v);
       }
+      if (byEnum.length) add("I_enum정의_보강", cid, `[${byEnum.join(", ")}] 은 ${edef.type} 정의로 뒷받침 (정당)`);
       if (unverifiable)
         add("W1_codedict_미확인값", cid, `[${cd.map((e) => String(e.value)).join(", ")}] (프로파일 비어 대조 불가)`);
       else if (ghost.length)

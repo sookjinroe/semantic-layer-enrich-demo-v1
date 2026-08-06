@@ -89,7 +89,7 @@
   "valued": 438
  },
  "totals": {
-  "major": 67,
+  "major": 58,
   "minor": 183
  },
  "findings": {
@@ -1451,24 +1451,8 @@
     "codedict [0, 100, 200, 303, 304, 400, 500, 600, 700] 은 실데이터에도 reftable에도 없음"
    ],
    [
-    "m_loan.loan_status_id",
-    "codedict [303, 304] 은 실데이터에도 reftable에도 없음"
-   ],
-   [
-    "m_loan.loan_type_enum",
-    "codedict [3, 4, 5] 은 실데이터에도 reftable에도 없음"
-   ],
-   [
-    "m_loan.term_period_frequency_enum",
-    "codedict [4, 5] 은 실데이터에도 reftable에도 없음"
-   ],
-   [
     "m_loan_recalculation_details.rest_frequency_nth_day_enum",
     "codedict [5, -1, -2, 0] 은 실데이터에도 reftable에도 없음"
-   ],
-   [
-    "m_loan_transaction.transaction_type_enum",
-    "codedict [0] 은 실데이터에도 reftable에도 없음"
    ],
    [
     "m_client.status_enum",
@@ -1485,26 +1469,44 @@
    [
     "m_savings_product.interest_calculation_days_in_year_type_enum",
     "codedict [360] 은 실데이터에도 reftable에도 없음"
+   ]
+  ],
+  "I_enum정의_보강": [
+   [
+    "m_loan.loan_status_id",
+    "[303, 304] 은 LoanStatus 정의로 뒷받침 (정당)"
+   ],
+   [
+    "m_loan.loan_type_enum",
+    "[3, 4, 5] 은 AccountType 정의로 뒷받침 (정당)"
+   ],
+   [
+    "m_loan.term_period_frequency_enum",
+    "[4, 5] 은 PeriodFrequencyType 정의로 뒷받침 (정당)"
+   ],
+   [
+    "m_loan_transaction.transaction_type_enum",
+    "[0] 은 LoanTransactionType 정의로 뒷받침 (정당)"
    ],
    [
     "m_loan.amortization_method_enum",
-    "codedict [2] 은 실데이터에도 reftable에도 없음"
+    "[2] 은 AmortizationMethod 정의로 뒷받침 (정당)"
    ],
    [
     "m_loan.days_in_year_enum",
-    "codedict [1, 360, 364] 은 실데이터에도 reftable에도 없음"
+    "[1, 360, 364] 은 DaysInYearType 정의로 뒷받침 (정당)"
    ],
    [
     "m_loan.interest_calculated_in_period_enum",
-    "codedict [2] 은 실데이터에도 reftable에도 없음"
+    "[2] 은 InterestCalculationPeriodMethod 정의로 뒷받침 (정당)"
    ],
    [
     "m_loan.interest_period_frequency_enum",
-    "codedict [0, 1, 4, 5] 은 실데이터에도 reftable에도 없음"
+    "[0, 1, 4, 5] 은 PeriodFrequencyType 정의로 뒷받침 (정당)"
    ],
    [
     "m_loan.repayment_period_frequency_enum",
-    "codedict [3, 4] 은 실데이터에도 reftable에도 없음"
+    "[3, 4] 은 PeriodFrequencyType 정의로 뒷받침 (정당)"
    ]
   ],
   "V6_그룹정의_이탈": [
