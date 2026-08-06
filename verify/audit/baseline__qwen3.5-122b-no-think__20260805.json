@@ -89,8 +89,8 @@
   "valued": 438
  },
  "totals": {
-  "major": 58,
-  "minor": 194
+  "major": 42,
+  "minor": 155
  },
  "findings": {
   "I_후보채택": [
@@ -353,34 +353,6 @@
     "primary=None"
    ],
    [
-    "m_loan.closedon_userid",
-    "primary=None"
-   ],
-   [
-    "m_loan.last_modified_on_utc",
-    "primary=None"
-   ],
-   [
-    "m_client.display_name",
-    "primary=None"
-   ],
-   [
-    "m_client.email_address",
-    "primary=None"
-   ],
-   [
-    "m_client.fullname",
-    "primary=None"
-   ],
-   [
-    "m_client.lastname",
-    "primary=None"
-   ],
-   [
-    "m_client.middlename",
-    "primary=None"
-   ],
-   [
     "m_loan.arrearstolerance_amount",
     "primary=None"
    ],
@@ -397,10 +369,6 @@
     "primary=None"
    ],
    [
-    "m_loan_amortization_allocation_mapping.last_modified_on_utc",
-    "primary=None"
-   ],
-   [
     "m_loan_officer_assignment_history.lastmodifiedby_id",
     "primary=None"
    ],
@@ -409,35 +377,7 @@
     "primary=None"
    ],
    [
-    "m_loan_reschedule_request.reschedule_reason_comment",
-    "primary=None"
-   ],
-   [
-    "m_loan_transaction_relation.created_by",
-    "primary=None"
-   ],
-   [
-    "m_client.external_id",
-    "primary=None"
-   ],
-   [
-    "m_client_identifier.description",
-    "primary=None"
-   ],
-   [
-    "m_deposit_account_on_hold_transaction.last_modified_by",
-    "primary=None"
-   ],
-   [
     "m_savings_account.currency_digits",
-    "primary=None"
-   ],
-   [
-    "m_savings_account.last_modified_by",
-    "primary=None"
-   ],
-   [
-    "m_savings_account_charge.last_modified_by",
     "primary=None"
    ],
    [
@@ -446,10 +386,6 @@
    ],
    [
     "m_savings_product.days_to_inactive",
-    "primary=None"
-   ],
-   [
-    "m_savings_product.description",
     "primary=None"
    ]
   ],
@@ -787,346 +723,162 @@
     "실데이터에서 FXD, SAV, RCR 세 값만 존재하나, 이 약어의 공식적인 비즈니스 라벨(예: FXD=정적예금 등)을 정의한"
    ]
   ],
-  "W8_범주인데_codedict없음": [
+  "I_정당한_codedict_비움": [
    [
     "glim_accounts.group_id",
-    "distinct 1종인데 codedict 비어 있음"
+    "FK·감사 컬럼 — ④가 코드사전 대상에서 제외"
    ],
    [
     "gsim_accounts.group_id",
-    "distinct 1종인데 codedict 비어 있음"
+    "FK·감사 컬럼 — ④가 코드사전 대상에서 제외"
    ],
    [
     "m_loan.charge_off_reason_cv_id",
-    "distinct 2종인데 codedict 비어 있음"
+    "FK·감사 컬럼 — ④가 코드사전 대상에서 제외"
    ],
    [
     "m_loan.disbursedon_userid",
-    "distinct 3종인데 codedict 비어 있음"
+    "FK·감사 컬럼 — ④가 코드사전 대상에서 제외"
    ],
    [
     "m_loan.last_modified_by",
-    "distinct 1종인데 codedict 비어 있음"
+    "FK·감사 컬럼 — ④가 코드사전 대상에서 제외"
    ],
    [
     "m_loan_charge.charge_calculation_enum",
-    "distinct 4종인데 codedict 비어 있음"
+    "근거 부재를 needs_review로 보고"
    ],
    [
     "m_loan_recalculation_details.compounding_frequency_nth_day_enum",
-    "distinct 4종인데 codedict 비어 있음"
-   ],
-   [
-    "m_loan_recalculation_details.compounding_frequency_weekday_enum",
-    "distinct 7종인데 codedict 비어 있음"
+    "근거 부재를 needs_review로 보고"
    ],
    [
     "m_loan_reschedule_request.reschedule_reason_cv_id",
-    "distinct 2종인데 codedict 비어 있음"
+    "FK·감사 컬럼 — ④가 코드사전 대상에서 제외"
    ],
    [
     "m_client.activatedon_userid",
-    "distinct 3종인데 codedict 비어 있음"
+    "FK·감사 컬럼 — ④가 코드사전 대상에서 제외"
    ],
    [
     "m_client.client_classification_cv_id",
-    "distinct 4종인데 codedict 비어 있음"
+    "FK·감사 컬럼 — ④가 코드사전 대상에서 제외"
    ],
    [
     "m_client.created_by",
-    "distinct 1종인데 codedict 비어 있음"
+    "FK·감사 컬럼 — ④가 코드사전 대상에서 제외"
    ],
    [
     "m_client.reject_reason_cv_id",
-    "distinct 3종인데 codedict 비어 있음"
+    "FK·감사 컬럼 — ④가 코드사전 대상에서 제외"
    ],
    [
     "m_client_identifier.document_type_id",
-    "distinct 3종인데 codedict 비어 있음"
-   ],
-   [
-    "m_deposit_account_term_and_preclosure.deposit_period",
-    "distinct 4종인데 codedict 비어 있음"
-   ],
-   [
-    "m_deposit_account_term_and_preclosure.transfer_interest_to_linked_account",
-    "distinct 1종인데 codedict 비어 있음"
+    "FK·감사 컬럼 — ④가 코드사전 대상에서 제외"
    ],
    [
     "m_savings_account.account_type_enum",
-    "distinct 1종인데 codedict 비어 있음"
+    "근거 부재를 needs_review로 보고"
    ],
    [
     "m_savings_account.interest_compounding_period_enum",
-    "distinct 1종인데 codedict 비어 있음"
+    "근거 부재를 needs_review로 보고"
    ],
    [
     "m_savings_account_charge.charge_calculation_enum",
-    "distinct 3종인데 codedict 비어 있음"
+    "근거 부재를 needs_review로 보고"
    ],
    [
     "m_savings_account_transaction.transaction_type_enum",
-    "distinct 4종인데 codedict 비어 있음"
-   ],
-   [
-    "m_savings_product.interest_calculation_type_enum",
-    "distinct 1종인데 codedict 비어 있음"
+    "근거 부재를 needs_review로 보고"
    ],
    [
     "m_loan.currency_code",
-    "distinct 1종인데 codedict 비어 있음"
-   ],
-   [
-    "m_loan.days_in_month_enum",
-    "distinct 1종인데 codedict 비어 있음"
-   ],
-   [
-    "m_loan.enable_accrual_activity_posting",
-    "distinct 1종인데 codedict 비어 있음"
-   ],
-   [
-    "m_loan.enable_buy_down_fee",
-    "distinct 1종인데 codedict 비어 있음"
-   ],
-   [
-    "m_loan.enable_income_capitalization",
-    "distinct 1종인데 codedict 비어 있음"
-   ],
-   [
-    "m_loan.enable_installment_level_delinquency",
-    "distinct 1종인데 codedict 비어 있음"
-   ],
-   [
-    "m_loan.is_floating_interest_rate",
-    "distinct 1종인데 codedict 비어 있음"
+    "근거 부재를 needs_review로 보고"
    ],
    [
     "m_loan.is_npa",
-    "distinct 1종인데 codedict 비어 있음"
-   ],
-   [
-    "m_loan.is_topup",
-    "distinct 1종인데 codedict 비어 있음"
-   ],
-   [
-    "m_loan.loan_counter",
-    "distinct 9종인데 codedict 비어 있음"
-   ],
-   [
-    "m_loan.loan_transaction_strategy_code",
-    "distinct 1종인데 codedict 비어 있음"
-   ],
-   [
-    "m_loan.loan_transaction_strategy_name",
-    "distinct 1종인데 codedict 비어 있음"
-   ],
-   [
-    "m_loan.number_of_repayments",
-    "distinct 8종인데 codedict 비어 있음"
+    "근거 부재를 needs_review로 보고"
    ],
    [
     "m_loan.product_id",
-    "distinct 4종인데 codedict 비어 있음"
+    "FK·감사 컬럼 — ④가 코드사전 대상에서 제외"
    ],
    [
     "m_loan.rejectedon_userid",
-    "distinct 3종인데 codedict 비어 있음"
-   ],
-   [
-    "m_loan.repay_every",
-    "distinct 1종인데 codedict 비어 있음"
-   ],
-   [
-    "m_loan.term_frequency",
-    "distinct 8종인데 codedict 비어 있음"
-   ],
-   [
-    "m_loan_charge.waived",
-    "distinct 1종인데 codedict 비어 있음"
-   ],
-   [
-    "m_loan_charge_paid_by.installment_number",
-    "distinct 12종인데 codedict 비어 있음"
+    "FK·감사 컬럼 — ④가 코드사전 대상에서 제외"
    ],
    [
     "m_loan_collateral_management.client_collateral_id",
-    "distinct 12종인데 codedict 비어 있음"
-   ],
-   [
-    "m_loan_installment_charge.is_paid_derived",
-    "distinct 1종인데 codedict 비어 있음"
+    "FK·감사 컬럼 — ④가 코드사전 대상에서 제외"
    ],
    [
     "m_loan_officer_assignment_history.loan_officer_id",
-    "distinct 7종인데 codedict 비어 있음"
-   ],
-   [
-    "m_loan_overdue_installment_charge.frequency_number",
-    "distinct 5종인데 codedict 비어 있음"
-   ],
-   [
-    "m_loan_reage_parameter.number_of_installments",
-    "distinct 10종인데 codedict 비어 있음"
-   ],
-   [
-    "m_loan_recalculation_details.allow_compounding_on_eod",
-    "distinct 1종인데 codedict 비어 있음"
+    "FK·감사 컬럼 — ④가 코드사전 대상에서 제외"
    ],
    [
     "m_loan_recalculation_details.compounding_frequency_interval",
-    "distinct 3종인데 codedict 비어 있음"
-   ],
-   [
-    "m_loan_recalculation_details.rest_frequency_interval",
-    "distinct 3종인데 codedict 비어 있음"
+    "근거 부재를 needs_review로 보고"
    ],
    [
     "m_loan_repayment_schedule.is_additional",
-    "distinct 1종인데 codedict 비어 있음"
-   ],
-   [
-    "m_loan_repayment_schedule.is_down_payment",
-    "distinct 1종인데 codedict 비어 있음"
-   ],
-   [
-    "m_loan_reschedule_request.reschedule_from_installment",
-    "distinct 8종인데 codedict 비어 있음"
+    "근거 부재를 needs_review로 보고"
    ],
    [
     "m_loan_term_variations.created_by",
-    "distinct 3종인데 codedict 비어 있음"
-   ],
-   [
-    "m_loan_term_variations.is_active",
-    "distinct 1종인데 codedict 비어 있음"
-   ],
-   [
-    "m_loan_term_variations.is_specific_to_installment",
-    "distinct 1종인데 codedict 비어 있음"
-   ],
-   [
-    "m_loan_transaction.is_reversed",
-    "distinct 1종인데 codedict 비어 있음"
+    "FK·감사 컬럼 — ④가 코드사전 대상에서 제외"
    ],
    [
     "m_client.staff_id",
-    "distinct 8종인데 codedict 비어 있음"
+    "FK·감사 컬럼 — ④가 코드사전 대상에서 제외"
    ],
    [
     "m_client.withdraw_on_userid",
-    "distinct 2종인데 codedict 비어 있음"
-   ],
-   [
-    "m_client_identifier.active",
-    "distinct 1종인데 codedict 비어 있음"
-   ],
-   [
-    "m_deposit_account_term_and_preclosure.max_deposit_term",
-    "distinct 1종인데 codedict 비어 있음"
-   ],
-   [
-    "m_deposit_account_term_and_preclosure.min_deposit_term",
-    "distinct 1종인데 codedict 비어 있음"
-   ],
-   [
-    "m_deposit_account_term_and_preclosure.pre_closure_penal_applicable",
-    "distinct 1종인데 codedict 비어 있음"
+    "FK·감사 컬럼 — ④가 코드사전 대상에서 제외"
    ],
    [
     "m_deposit_product_recurring_detail.adjust_advance_towards_future_payments",
-    "distinct 1종인데 codedict 비어 있음"
-   ],
-   [
-    "m_deposit_product_recurring_detail.is_mandatory",
-    "distinct 1종인데 codedict 비어 있음"
+    "근거 부재를 needs_review로 보고"
    ],
    [
     "m_deposit_product_term_and_preclosure.max_deposit_term_type_enum",
-    "distinct 1종인데 codedict 비어 있음"
+    "근거 부재를 needs_review로 보고"
    ],
    [
     "m_deposit_product_term_and_preclosure.min_deposit_term",
-    "distinct 1종인데 codedict 비어 있음"
-   ],
-   [
-    "m_deposit_product_term_and_preclosure.pre_closure_penal_applicable",
-    "distinct 1종인데 codedict 비어 있음"
-   ],
-   [
-    "m_deposit_product_term_and_preclosure.pre_closure_penal_interest",
-    "distinct 1종인데 codedict 비어 있음"
+    "근거 부재를 needs_review로 보고"
    ],
    [
     "m_savings_account.approvedon_userid",
-    "distinct 3종인데 codedict 비어 있음"
-   ],
-   [
-    "m_savings_account.currency_code",
-    "distinct 1종인데 codedict 비어 있음"
+    "FK·감사 컬럼 — ④가 코드사전 대상에서 제외"
    ],
    [
     "m_savings_account.field_officer_id",
-    "distinct 8종인데 codedict 비어 있음"
+    "FK·감사 컬럼 — ④가 코드사전 대상에서 제외"
    ],
    [
     "m_savings_account.submittedon_userid",
-    "distinct 3종인데 codedict 비어 있음"
+    "FK·감사 컬럼 — ④가 코드사전 대상에서 제외"
    ],
    [
     "m_savings_account_charge.charge_id",
-    "distinct 1종인데 codedict 비어 있음"
+    "FK·감사 컬럼 — ④가 코드사전 대상에서 제외"
    ],
    [
     "m_savings_account_charge.created_by",
-    "distinct 1종인데 codedict 비어 있음"
-   ],
-   [
-    "m_savings_account_charge.is_active",
-    "distinct 1종인데 codedict 비어 있음"
-   ],
-   [
-    "m_savings_account_charge.is_penalty",
-    "distinct 1종인데 codedict 비어 있음"
-   ],
-   [
-    "m_savings_account_transaction.is_manual",
-    "distinct 1종인데 codedict 비어 있음"
-   ],
-   [
-    "m_savings_account_transaction.is_reversed",
-    "distinct 1종인데 codedict 비어 있음"
+    "FK·감사 컬럼 — ④가 코드사전 대상에서 제외"
    ],
    [
     "m_savings_account_transaction.office_id",
-    "distinct 1종인데 codedict 비어 있음"
+    "FK·감사 컬럼 — ④가 코드사전 대상에서 제외"
    ],
    [
     "m_savings_product.allow_overdraft",
-    "distinct 1종인데 codedict 비어 있음"
-   ],
-   [
-    "m_savings_product.currency_code",
-    "distinct 1종인데 codedict 비어 있음"
-   ],
-   [
-    "m_savings_product.enforce_min_required_balance",
-    "distinct 1종인데 codedict 비어 있음"
-   ],
-   [
-    "m_savings_product.min_overdraft_for_interest_calculation",
-    "distinct 1종인데 codedict 비어 있음"
-   ],
-   [
-    "m_savings_product.name",
-    "distinct 3종인데 codedict 비어 있음"
-   ],
-   [
-    "m_savings_product.short_name",
-    "distinct 3종인데 codedict 비어 있음"
+    "근거 부재를 needs_review로 보고"
    ],
    [
     "m_savings_product.withhold_tax",
-    "distinct 1종인데 codedict 비어 있음"
+    "근거 부재를 needs_review로 보고"
    ]
   ],
   "I_codedict_정의보강": [
@@ -1471,6 +1223,72 @@
     "codedict [360] 은 실데이터에도 reftable에도 없음"
    ]
   ],
+  "I_정당한_capability_null": [
+   [
+    "m_loan.closedon_userid",
+    "FK·감사 컬럼"
+   ],
+   [
+    "m_loan.last_modified_on_utc",
+    "FK·감사 컬럼"
+   ],
+   [
+    "m_client.display_name",
+    "조회용 속성(이름·이메일·번호·메모)"
+   ],
+   [
+    "m_client.email_address",
+    "조회용 속성(이름·이메일·번호·메모)"
+   ],
+   [
+    "m_client.fullname",
+    "조회용 속성(이름·이메일·번호·메모)"
+   ],
+   [
+    "m_client.lastname",
+    "조회용 속성(이름·이메일·번호·메모)"
+   ],
+   [
+    "m_client.middlename",
+    "조회용 속성(이름·이메일·번호·메모)"
+   ],
+   [
+    "m_loan_amortization_allocation_mapping.last_modified_on_utc",
+    "FK·감사 컬럼"
+   ],
+   [
+    "m_loan_reschedule_request.reschedule_reason_comment",
+    "조회용 속성(이름·이메일·번호·메모)"
+   ],
+   [
+    "m_loan_transaction_relation.created_by",
+    "FK·감사 컬럼"
+   ],
+   [
+    "m_client.external_id",
+    "조회용 속성(이름·이메일·번호·메모)"
+   ],
+   [
+    "m_client_identifier.description",
+    "조회용 속성(이름·이메일·번호·메모)"
+   ],
+   [
+    "m_deposit_account_on_hold_transaction.last_modified_by",
+    "FK·감사 컬럼"
+   ],
+   [
+    "m_savings_account.last_modified_by",
+    "FK·감사 컬럼"
+   ],
+   [
+    "m_savings_account_charge.last_modified_by",
+    "FK·감사 컬럼"
+   ],
+   [
+    "m_savings_product.description",
+    "조회용 속성(이름·이메일·번호·메모)"
+   ]
+  ],
   "I_enum정의_보강": [
    [
     "m_loan.loan_status_id",
@@ -1541,6 +1359,192 @@
    [
     "m_loan.repayment_period_frequency_enum",
     "그룹 'repayment_period_frequency_enum' 정의 밖 값 [3, 4]"
+   ]
+  ],
+  "W8_범주인데_codedict없음": [
+   [
+    "m_loan_recalculation_details.compounding_frequency_weekday_enum",
+    "distinct 7종인데 codedict 비어 있고 needs_review도 없음"
+   ],
+   [
+    "m_deposit_account_term_and_preclosure.deposit_period",
+    "distinct 4종인데 codedict 비어 있고 needs_review도 없음"
+   ],
+   [
+    "m_deposit_account_term_and_preclosure.transfer_interest_to_linked_account",
+    "distinct 1종인데 codedict 비어 있고 needs_review도 없음"
+   ],
+   [
+    "m_savings_product.interest_calculation_type_enum",
+    "distinct 1종인데 codedict 비어 있고 needs_review도 없음"
+   ],
+   [
+    "m_loan.days_in_month_enum",
+    "distinct 1종인데 codedict 비어 있고 needs_review도 없음"
+   ],
+   [
+    "m_loan.enable_accrual_activity_posting",
+    "distinct 1종인데 codedict 비어 있고 needs_review도 없음"
+   ],
+   [
+    "m_loan.enable_buy_down_fee",
+    "distinct 1종인데 codedict 비어 있고 needs_review도 없음"
+   ],
+   [
+    "m_loan.enable_income_capitalization",
+    "distinct 1종인데 codedict 비어 있고 needs_review도 없음"
+   ],
+   [
+    "m_loan.enable_installment_level_delinquency",
+    "distinct 1종인데 codedict 비어 있고 needs_review도 없음"
+   ],
+   [
+    "m_loan.is_floating_interest_rate",
+    "distinct 1종인데 codedict 비어 있고 needs_review도 없음"
+   ],
+   [
+    "m_loan.is_topup",
+    "distinct 1종인데 codedict 비어 있고 needs_review도 없음"
+   ],
+   [
+    "m_loan.loan_counter",
+    "distinct 9종인데 codedict 비어 있고 needs_review도 없음"
+   ],
+   [
+    "m_loan.loan_transaction_strategy_code",
+    "distinct 1종인데 codedict 비어 있고 needs_review도 없음"
+   ],
+   [
+    "m_loan.loan_transaction_strategy_name",
+    "distinct 1종인데 codedict 비어 있고 needs_review도 없음"
+   ],
+   [
+    "m_loan.number_of_repayments",
+    "distinct 8종인데 codedict 비어 있고 needs_review도 없음"
+   ],
+   [
+    "m_loan.repay_every",
+    "distinct 1종인데 codedict 비어 있고 needs_review도 없음"
+   ],
+   [
+    "m_loan.term_frequency",
+    "distinct 8종인데 codedict 비어 있고 needs_review도 없음"
+   ],
+   [
+    "m_loan_charge.waived",
+    "distinct 1종인데 codedict 비어 있고 needs_review도 없음"
+   ],
+   [
+    "m_loan_charge_paid_by.installment_number",
+    "distinct 12종인데 codedict 비어 있고 needs_review도 없음"
+   ],
+   [
+    "m_loan_installment_charge.is_paid_derived",
+    "distinct 1종인데 codedict 비어 있고 needs_review도 없음"
+   ],
+   [
+    "m_loan_overdue_installment_charge.frequency_number",
+    "distinct 5종인데 codedict 비어 있고 needs_review도 없음"
+   ],
+   [
+    "m_loan_reage_parameter.number_of_installments",
+    "distinct 10종인데 codedict 비어 있고 needs_review도 없음"
+   ],
+   [
+    "m_loan_recalculation_details.allow_compounding_on_eod",
+    "distinct 1종인데 codedict 비어 있고 needs_review도 없음"
+   ],
+   [
+    "m_loan_recalculation_details.rest_frequency_interval",
+    "distinct 3종인데 codedict 비어 있고 needs_review도 없음"
+   ],
+   [
+    "m_loan_repayment_schedule.is_down_payment",
+    "distinct 1종인데 codedict 비어 있고 needs_review도 없음"
+   ],
+   [
+    "m_loan_reschedule_request.reschedule_from_installment",
+    "distinct 8종인데 codedict 비어 있고 needs_review도 없음"
+   ],
+   [
+    "m_loan_term_variations.is_active",
+    "distinct 1종인데 codedict 비어 있고 needs_review도 없음"
+   ],
+   [
+    "m_loan_term_variations.is_specific_to_installment",
+    "distinct 1종인데 codedict 비어 있고 needs_review도 없음"
+   ],
+   [
+    "m_loan_transaction.is_reversed",
+    "distinct 1종인데 codedict 비어 있고 needs_review도 없음"
+   ],
+   [
+    "m_client_identifier.active",
+    "distinct 1종인데 codedict 비어 있고 needs_review도 없음"
+   ],
+   [
+    "m_deposit_account_term_and_preclosure.max_deposit_term",
+    "distinct 1종인데 codedict 비어 있고 needs_review도 없음"
+   ],
+   [
+    "m_deposit_account_term_and_preclosure.min_deposit_term",
+    "distinct 1종인데 codedict 비어 있고 needs_review도 없음"
+   ],
+   [
+    "m_deposit_account_term_and_preclosure.pre_closure_penal_applicable",
+    "distinct 1종인데 codedict 비어 있고 needs_review도 없음"
+   ],
+   [
+    "m_deposit_product_recurring_detail.is_mandatory",
+    "distinct 1종인데 codedict 비어 있고 needs_review도 없음"
+   ],
+   [
+    "m_deposit_product_term_and_preclosure.pre_closure_penal_applicable",
+    "distinct 1종인데 codedict 비어 있고 needs_review도 없음"
+   ],
+   [
+    "m_deposit_product_term_and_preclosure.pre_closure_penal_interest",
+    "distinct 1종인데 codedict 비어 있고 needs_review도 없음"
+   ],
+   [
+    "m_savings_account.currency_code",
+    "distinct 1종인데 codedict 비어 있고 needs_review도 없음"
+   ],
+   [
+    "m_savings_account_charge.is_active",
+    "distinct 1종인데 codedict 비어 있고 needs_review도 없음"
+   ],
+   [
+    "m_savings_account_charge.is_penalty",
+    "distinct 1종인데 codedict 비어 있고 needs_review도 없음"
+   ],
+   [
+    "m_savings_account_transaction.is_manual",
+    "distinct 1종인데 codedict 비어 있고 needs_review도 없음"
+   ],
+   [
+    "m_savings_account_transaction.is_reversed",
+    "distinct 1종인데 codedict 비어 있고 needs_review도 없음"
+   ],
+   [
+    "m_savings_product.currency_code",
+    "distinct 1종인데 codedict 비어 있고 needs_review도 없음"
+   ],
+   [
+    "m_savings_product.enforce_min_required_balance",
+    "distinct 1종인데 codedict 비어 있고 needs_review도 없음"
+   ],
+   [
+    "m_savings_product.min_overdraft_for_interest_calculation",
+    "distinct 1종인데 codedict 비어 있고 needs_review도 없음"
+   ],
+   [
+    "m_savings_product.name",
+    "distinct 3종인데 codedict 비어 있고 needs_review도 없음"
+   ],
+   [
+    "m_savings_product.short_name",
+    "distinct 3종인데 codedict 비어 있고 needs_review도 없음"
    ]
   ],
   "W10_후보_미채택": [

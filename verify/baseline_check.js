@@ -52,6 +52,19 @@ function linkOf(col) {
   return r.link ? r : null;
 }
 
+// 슬롯을 비우는 것이 정당한 컬럼 부류 — 프롬프트가 명시적으로 비우라고 한 것들이다.
+// 이 구분이 없으면 "안 채움"만 세게 되어, 규율을 지킬수록 점수가 나빠진다.
+const AUDIT_NAME = /^(created_by|last_modified_by|created_on_utc|last_modified_on_utc|.*_userid)$/;
+const LOOKUP_NAME = /(^|_)(name|firstname|lastname|middlename|fullname|display_name|email|email_address|description|remark|note|comment|image_id|external_id|account_no|account_number|mobile_no|phone)$/;
+function isFkOrAudit(col) {
+  const o = (col && col.orm) || {}, n = ((col && col.schema) || {}).name || "";
+  if (AUDIT_NAME.test(n)) return true;
+  return !!(o.join_column || (o.annotations || []).some((a) => /ManyToOne|OneToOne/.test(a)));
+}
+function isLookupAttr(col) {
+  return LOOKUP_NAME.test(((col && col.schema) || {}).name || "");
+}
+
 function check(snap, store) {
   const dump = store.reftable_dump, cols = store.columns;
   const F = {};                                  // 규칙 → [[cid, 설명]]
@@ -123,7 +136,14 @@ function check(snap, store) {
       const miss = [...distinct].filter((v) => !labeled.has(v));
       if (miss.length) add("W2_codedict_누락값", cid, `distinct [${miss.join(", ")}] 라벨 없음`);
     } else if (cap === "dimension_categorical" && distinct.size && distinct.size <= 12) {
-      add("W8_범주인데_codedict없음", cid, `distinct ${distinct.size}종인데 codedict 비어 있음`);
+      // 비어 있다고 다 잘못이 아니다. 프롬프트 §codedict는 "권위에 닿지 못했으면 빈 배열이
+      // 정답"이라 하고, ④는 FK를 코드사전 대상에서 뺀다. 근거 없이 비운 것과 근거가 없어
+      // 비운 것을 가르지 않으면, 규율을 지킬수록 지표가 나빠진다(2026-08-06 C 실측에서 관측).
+      if (isFkOrAudit(col) || a.needs_review === true)
+        add("I_정당한_codedict_비움", cid,
+            isFkOrAudit(col) ? "FK·감사 컬럼 — ④가 코드사전 대상에서 제외" : "근거 부재를 needs_review로 보고");
+      else
+        add("W8_범주인데_codedict없음", cid, `distinct ${distinct.size}종인데 codedict 비어 있고 needs_review도 없음`);
     }
     // codedict를 비우면서 description에 그 라벨을 적으면 비운 것이 무의미해진다.
     // NL은 슬롯을 읽지만 사람 검수자와 다른 소비자는 description을 읽는다.
@@ -135,7 +155,15 @@ function check(snap, store) {
     }
 
     // ── capability / aggregation ──
-    if (!cap) add("V5_capability_미채움", cid, "primary=None");
+    // null 은 실패가 아니라 정확한 보고일 수 있다 — 프롬프트 §capability가 조회용 속성
+    // (이메일·이름·메모)에 null 을 지시하고, FK·감사 컬럼도 SQL 의 어느 자리에도
+    // 자연스럽지 않다. 실측(C): 비운 48건 중 17건이 이 부류였다.
+    if (!cap) {
+      if (isFkOrAudit(col) || isLookupAttr(col))
+        add("I_정당한_capability_null", cid,
+            isFkOrAudit(col) ? "FK·감사 컬럼" : "조회용 속성(이름·이메일·번호·메모)");
+      else add("V5_capability_미채움", cid, "primary=None");
+    }
     // additive="no"(합산 무의미)는 비-measure에 붙어도 해롭지 않다 — 합산을 부추기는
     // semi/yes만 위반으로 센다. 원 감사와 W4 10/10 · V4 2/2 일치.
     const sums = agg === "semi" || agg === "yes";
