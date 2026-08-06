@@ -66,6 +66,9 @@ function check(snap, store) {
   const add = (r, cid, msg) => (F[r] = F[r] || []).push([cid, msg]);
   const linked = {};
   let n = 0, withCd = 0;
+  // 전량 NULL 컬럼(146)은 ②값프로파일·④reftable이 원리적으로 무력하다.
+  // 팩 전환 효과를 재려면 분리해야 개선폭이 희석되지 않는다.
+  const bucket = { null_only: 0, valued: 0 };
 
   for (const [cid, res] of Object.entries(snap.results || {})) {
     const a = res.answer; if (!a) continue;
@@ -77,6 +80,9 @@ function check(snap, store) {
     // 프로파일이 비어 있으면 실데이터 대조 자체가 불가 — 오류가 아니라 '미확인'이다.
     // (원 감사의 W1_codedict_미확인값이 이 경우다. 재현 15/15 일치)
     const unverifiable = distinct.size === 0;
+    const nullOnly = prof.null_rate === 1;
+    bucket[nullOnly ? "null_only" : "valued"]++;
+    if (nullOnly) add("Z_전량NULL", cid, `null_rate=1 — 값 신호 없음(②④ 무력)`);
     const cd = a.codedict || [];
     const cap = (a.capability || {}).primary || null;
     const alts = (a.capability || {}).alternatives || [];
@@ -129,7 +135,7 @@ function check(snap, store) {
     if (a.needs_review === false && /미확인|확인 필요|찾지 못|없음|불가/.test(String(a.review_note || "")))
       add("W9_미확인언급_review아님", cid, String(a.review_note).replace(/\s+/g, " ").slice(0, 70));
   }
-  return { F, n, withCd, linked };
+  return { F, n, withCd, linked, bucket };
 }
 
 // ── 실행 ──
@@ -137,20 +143,25 @@ const args = process.argv.slice(2);
 const src = args[0];
 if (!src) { console.error("사용법: node verify/baseline_check.js <스냅샷경로> [--json 출력경로]"); process.exit(1); }
 const snap = loadSnapshot(src), store = loadStore();
-const { F, n, withCd, linked } = check(snap, store);
+const { F, n, withCd, linked, bucket } = check(snap, store);
 
 const MAJOR = Object.keys(F).filter((k) => k.startsWith("V"));
 const MINOR = Object.keys(F).filter((k) => k.startsWith("W"));
+const ZZ = Object.keys(F).filter((k) => k.startsWith("Z"));
 const INFO = Object.keys(F).filter((k) => k.startsWith("I"));
 const sum = (ks) => ks.reduce((s, k) => s + F[k].length, 0);
 
 console.log(`\n스냅샷 : ${src}`);
 console.log(`모델   : ${snap.model || "?"} · prompt ${snap.prompt_id || "?"} · ${snap.created || ""}`);
 console.log(`컬럼   : ${n} · codedict 보유 ${withCd} · reftable 그룹 확정 ${Object.keys(linked).length}`);
+console.log(`         값 신호 보유 ${bucket.valued} · 전량 NULL ${bucket.null_only} (②④ 무력 — 효과 측정 시 분리)`);
 console.log(`\n── major (소비 시 오답 유발) ── 합계 ${sum(MAJOR)}`);
 for (const k of MAJOR.sort()) console.log(`  ${k.padEnd(28)} ${String(F[k].length).padStart(4)}`);
 console.log(`\n── minor ── 합계 ${sum(MINOR)}`);
 for (const k of MINOR.sort()) console.log(`  ${k.padEnd(28)} ${String(F[k].length).padStart(4)}`);
+for (const k of ZZ.sort()) console.log(`
+── 분리 집계 ──
+  ${k.padEnd(28)} ${String(F[k].length).padStart(4)}`);
 if (INFO.length) {
   console.log(`\n── 참고 ──`);
   for (const k of INFO.sort()) console.log(`  ${k.padEnd(28)} ${String(F[k].length).padStart(4)}`);
@@ -159,7 +170,7 @@ const ji = args.indexOf("--json");
 if (ji >= 0 && args[ji + 1]) {
   const out = { kind: "render-baseline", version: 1, snapshot: src,
     model: snap.model, prompt_id: snap.prompt_id, created: snap.created,
-    columns: n, with_codedict: withCd, linked_groups: linked,
+    columns: n, with_codedict: withCd, linked_groups: linked, bucket,
     totals: { major: sum(MAJOR), minor: sum(MINOR) }, findings: F };
   fs.writeFileSync(args[ji + 1], JSON.stringify(out, null, 1));
   console.log(`\n저장: ${args[ji + 1]}`);

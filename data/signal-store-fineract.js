@@ -37,7 +37,9 @@ window.SIGNAL_STORE = {
           "C1000002": 0.01,
           "C1000003": 0.01,
           "C1000004": 0.01
-        }
+        },
+        "min": "C1000000",
+        "max": "C1000099"
       }
     },
     "m_client.office_id": {
@@ -160,7 +162,10 @@ window.SIGNAL_STORE = {
           "844": 0.01,
           "770": 0.01,
           "763": 0.01
-        }
+        },
+        "min": 19,
+        "max": 988,
+        "avg": 440.4286
       }
     },
     "m_client.status_enum": {
@@ -271,7 +276,7 @@ window.SIGNAL_STORE = {
         "present": true,
         "cardinality": 84,
         "distinct_sample": [],
-        "inferred_format": null,
+        "inferred_format": "YYYY-MM-DD",
         "null_rate": 0.1,
         "top_values": {
           "2026-07-08": 0.02,
@@ -279,7 +284,9 @@ window.SIGNAL_STORE = {
           "2026-04-12": 0.02,
           "2026-02-24": 0.02,
           "2025-12-19": 0.02
-        }
+        },
+        "min": "2023-11-18",
+        "max": "2026-07-12"
       }
     },
     "m_client.office_joining_date": {
@@ -310,7 +317,7 @@ window.SIGNAL_STORE = {
         "present": true,
         "cardinality": 68,
         "distinct_sample": [],
-        "inferred_format": null,
+        "inferred_format": "YYYY-MM-DD",
         "null_rate": 0.25,
         "top_values": {
           "2026-05-16": 0.03,
@@ -318,7 +325,9 @@ window.SIGNAL_STORE = {
           "2026-04-21": 0.02,
           "2026-02-19": 0.02,
           "2025-09-12": 0.02
-        }
+        },
+        "min": "2023-11-26",
+        "max": "2026-08-05"
       }
     },
     "m_client.firstname": {
@@ -357,7 +366,9 @@ window.SIGNAL_STORE = {
           "은주": 0.04,
           "영환": 0.04,
           "영식": 0.04
-        }
+        },
+        "min": "건우",
+        "max": "혜진"
       }
     },
     "m_client.middlename": {
@@ -443,7 +454,9 @@ window.SIGNAL_STORE = {
           "박": 0.11,
           "최": 0.06,
           "윤": 0.04
-        }
+        },
+        "min": "강",
+        "max": "황"
       }
     },
     "m_client.fullname": {
@@ -523,7 +536,9 @@ window.SIGNAL_STORE = {
           "김지아": 0.02,
           "김은주": 0.02,
           "김영식": 0.02
-        }
+        },
+        "min": "강민재",
+        "max": "황정자"
       }
     },
     "m_client.mobile_no": {
@@ -562,7 +577,9 @@ window.SIGNAL_STORE = {
           "010-1084-4985": 0.01,
           "010-1088-5811": 0.01,
           "010-1364-4704": 0.01
-        }
+        },
+        "min": "010-1022-6894",
+        "max": "010-9879-2911"
       }
     },
     "m_client.email_address": {
@@ -593,7 +610,7 @@ window.SIGNAL_STORE = {
         "present": true,
         "cardinality": 87,
         "distinct_sample": [],
-        "inferred_format": null,
+        "inferred_format": "email",
         "null_rate": 0.13,
         "top_values": {
           "황8837@daum.net": 0.01,
@@ -601,7 +618,9 @@ window.SIGNAL_STORE = {
           "최8471@daum.net": 0.01,
           "최7865@kakao.com": 0.01,
           "최7208@naver.com": 0.01
-        }
+        },
+        "min": "강2518@naver.com",
+        "max": "황8837@daum.net"
       }
     },
     "m_client.is_staff": {
@@ -677,7 +696,9 @@ window.SIGNAL_STORE = {
           "CIF13591510": 0.01,
           "CIF15533950": 0.01,
           "CIF15892050": 0.01
-        }
+        },
+        "min": "CIF10508807",
+        "max": "CIF99496223"
       }
     },
     "m_client.date_of_birth": {
@@ -708,7 +729,7 @@ window.SIGNAL_STORE = {
         "present": true,
         "cardinality": 98,
         "distinct_sample": [],
-        "inferred_format": null,
+        "inferred_format": "YYYY-MM-DD",
         "null_rate": 0,
         "top_values": {
           "1988-04-18": 0.02,
@@ -716,7 +737,9 @@ window.SIGNAL_STORE = {
           "2007-03-25": 0.01,
           "2005-11-25": 0.01,
           "2004-03-21": 0.01
-        }
+        },
+        "min": "1947-11-12",
+        "max": "2007-03-25"
       }
     },
     "m_client.gender_cv_id": {
@@ -894,7 +917,7 @@ window.SIGNAL_STORE = {
           "2025-08-12",
           "2025-08-03"
         ],
-        "inferred_format": null,
+        "inferred_format": "YYYY-MM-DD",
         "null_rate": 0.91,
         "top_values": {
           "2026-06-11": 0.01,
@@ -1093,7 +1116,7 @@ window.SIGNAL_STORE = {
           "2025-03-21",
           "2024-12-24"
         ],
-        "inferred_format": null,
+        "inferred_format": "YYYY-MM-DD",
         "null_rate": 0.97,
         "top_values": {
           "2025-05-12": 0.01,
@@ -1173,7 +1196,7 @@ window.SIGNAL_STORE = {
         "distinct_sample": [
           "2025-07-29"
         ],
-        "inferred_format": null,
+        "inferred_format": "YYYY-MM-DD",
         "null_rate": 0.99,
         "top_values": {
           "2025-07-29": 0.01
@@ -1290,7 +1313,7 @@ window.SIGNAL_STORE = {
         "present": true,
         "cardinality": 96,
         "distinct_sample": [],
-        "inferred_format": null,
+        "inferred_format": "YYYY-MM-DD",
         "null_rate": 0,
         "top_values": {
           "2026-04-01": 0.02,
@@ -1298,7 +1321,9 @@ window.SIGNAL_STORE = {
           "2024-08-07": 0.02,
           "2023-09-18": 0.02,
           "2026-07-12": 0.01
-        }
+        },
+        "min": "2023-07-15",
+        "max": "2026-07-12"
       }
     },
     "m_client.activatedon_userid": {
@@ -1421,7 +1446,10 @@ window.SIGNAL_STORE = {
           "147": 0.01,
           "146": 0.01,
           "143": 0.01
-        }
+        },
+        "min": 14,
+        "max": 147,
+        "avg": 74.9375
       }
     },
     "m_client.client_type_cv_id": {
@@ -1649,7 +1677,7 @@ window.SIGNAL_STORE = {
         "distinct_sample": [
           "2026-05-01"
         ],
-        "inferred_format": null,
+        "inferred_format": "YYYY-MM-DD",
         "null_rate": 0.99,
         "top_values": {
           "2026-05-01": 0.01
@@ -1723,7 +1751,7 @@ window.SIGNAL_STORE = {
         "distinct_sample": [
           "2026-07-14 04:50:23.312668"
         ],
-        "inferred_format": null,
+        "inferred_format": "YYYY-MM-DD HH:MM:SS",
         "null_rate": 0,
         "top_values": {
           "2026-07-14 04:50:23.312668": 1.0
@@ -1797,7 +1825,7 @@ window.SIGNAL_STORE = {
         "distinct_sample": [
           "2026-07-14 04:50:23.312668"
         ],
-        "inferred_format": null,
+        "inferred_format": "YYYY-MM-DD HH:MM:SS",
         "null_rate": 0,
         "top_values": {
           "2026-07-14 04:50:23.312668": 1.0
@@ -1842,7 +1870,10 @@ window.SIGNAL_STORE = {
           "98": 0.01,
           "97": 0.01,
           "96": 0.01
-        }
+        },
+        "min": 1,
+        "max": 100,
+        "avg": 50.5
       }
     },
     "m_client_identifier.document_type_id": {
@@ -1924,7 +1955,9 @@ window.SIGNAL_STORE = {
           "ID9873325": 0.01,
           "ID9597154": 0.01,
           "ID9570420": 0.01
-        }
+        },
+        "min": "ID1042269",
+        "max": "ID9978977"
       }
     },
     "m_client_identifier.status": {
@@ -2074,7 +2107,7 @@ window.SIGNAL_STORE = {
         "present": true,
         "cardinality": 95,
         "distinct_sample": [],
-        "inferred_format": null,
+        "inferred_format": "YYYY-MM-DD HH:MM:SS",
         "null_rate": 0,
         "top_values": {
           "2026-05-11 09:00:00": 0.02,
@@ -2082,7 +2115,9 @@ window.SIGNAL_STORE = {
           "2025-01-27 09:00:00": 0.02,
           "2024-11-11 09:00:00": 0.02,
           "2023-12-22 09:00:00": 0.02
-        }
+        },
+        "min": "2023-10-22 09:00:00",
+        "max": "2026-06-12 09:00:00"
       }
     },
     "m_client_identifier.last_modified_on_utc": {
@@ -2113,7 +2148,7 @@ window.SIGNAL_STORE = {
         "present": true,
         "cardinality": 95,
         "distinct_sample": [],
-        "inferred_format": null,
+        "inferred_format": "YYYY-MM-DD HH:MM:SS",
         "null_rate": 0,
         "top_values": {
           "2026-05-11 09:00:00": 0.02,
@@ -2121,7 +2156,9 @@ window.SIGNAL_STORE = {
           "2025-01-27 09:00:00": 0.02,
           "2024-11-11 09:00:00": 0.02,
           "2023-12-22 09:00:00": 0.02
-        }
+        },
+        "min": "2023-10-22 09:00:00",
+        "max": "2026-06-12 09:00:00"
       }
     },
     "glim_accounts.group_id": {
@@ -2443,7 +2480,9 @@ window.SIGNAL_STORE = {
           "L3000002": 0.0033,
           "L3000003": 0.0033,
           "L3000004": 0.0033
-        }
+        },
+        "min": "L3000000",
+        "max": "L3000299"
       }
     },
     "m_loan.external_id": {
@@ -2482,7 +2521,9 @@ window.SIGNAL_STORE = {
           "LN1059331": 0.0033,
           "LN1071312": 0.0033,
           "LN1091708": 0.0033
-        }
+        },
+        "min": "LN1033213",
+        "max": "LN9987684"
       }
     },
     "m_loan.client_id": {
@@ -2523,7 +2564,10 @@ window.SIGNAL_STORE = {
           "23": 0.0267,
           "99": 0.0267,
           "38": 0.0233
-        }
+        },
+        "min": 1,
+        "max": 100,
+        "avg": 55.7133
       }
     },
     "m_loan.group_id": {
@@ -3030,7 +3074,10 @@ window.SIGNAL_STORE = {
           "194539030.65": 0.0033,
           "191633344.34": 0.0033,
           "185297713.36": 0.0033
-        }
+        },
+        "min": 320146.65,
+        "max": 198032379.93,
+        "avg": 23487299.9318
       }
     },
     "m_loan.nominal_interest_rate_per_period": {
@@ -3069,7 +3116,10 @@ window.SIGNAL_STORE = {
           "0.7066666666666667": 0.01,
           "0.4691666666666667": 0.01,
           "1.6541666666666668": 0.0067
-        }
+        },
+        "min": 0.33416666666666667,
+        "max": 1.8116666666666665,
+        "avg": 0.9947
       }
     },
     "m_loan.interest_period_frequency_enum": {
@@ -3147,7 +3197,10 @@ window.SIGNAL_STORE = {
           "8.48": 0.01,
           "5.63": 0.01,
           "19.85": 0.0067
-        }
+        },
+        "min": 4.01,
+        "max": 21.74,
+        "avg": 11.9359
       }
     },
     "m_loan.interest_method_enum": {
@@ -4403,7 +4456,7 @@ window.SIGNAL_STORE = {
         "present": true,
         "cardinality": 263,
         "distinct_sample": [],
-        "inferred_format": null,
+        "inferred_format": "YYYY-MM-DD",
         "null_rate": 0,
         "top_values": {
           "2025-11-27": 0.01,
@@ -4411,7 +4464,9 @@ window.SIGNAL_STORE = {
           "2026-06-07": 0.0067,
           "2026-05-12": 0.0067,
           "2026-04-15": 0.0067
-        }
+        },
+        "min": "2023-07-17",
+        "max": "2026-06-14"
       }
     },
     "m_loan.rejectedon_date": {
@@ -4442,7 +4497,7 @@ window.SIGNAL_STORE = {
         "present": true,
         "cardinality": 21,
         "distinct_sample": [],
-        "inferred_format": null,
+        "inferred_format": "YYYY-MM-DD",
         "null_rate": 0.93,
         "top_values": {
           "2026-04-25": 0.0033,
@@ -4450,7 +4505,9 @@ window.SIGNAL_STORE = {
           "2026-01-19": 0.0033,
           "2025-12-18": 0.0033,
           "2025-08-05": 0.0033
-        }
+        },
+        "min": "2023-10-17",
+        "max": "2026-04-25"
       }
     },
     "m_loan.rejectedon_userid": {
@@ -4592,7 +4649,7 @@ window.SIGNAL_STORE = {
         "present": true,
         "cardinality": 220,
         "distinct_sample": [],
-        "inferred_format": null,
+        "inferred_format": "YYYY-MM-DD",
         "null_rate": 0.1067,
         "top_values": {
           "2026-07-04": 0.0133,
@@ -4600,7 +4657,9 @@ window.SIGNAL_STORE = {
           "2026-06-17": 0.01,
           "2026-03-29": 0.01,
           "2025-10-27": 0.01
-        }
+        },
+        "min": "2023-10-23",
+        "max": "2026-07-14"
       }
     },
     "m_loan.approvedon_userid": {
@@ -4674,7 +4733,7 @@ window.SIGNAL_STORE = {
         "present": true,
         "cardinality": 115,
         "distinct_sample": [],
-        "inferred_format": null,
+        "inferred_format": "YYYY-MM-DD",
         "null_rate": 0.46,
         "top_values": {
           "2026-07-13": 0.02,
@@ -4682,7 +4741,9 @@ window.SIGNAL_STORE = {
           "2026-07-04": 0.0167,
           "2026-07-10": 0.0133,
           "2026-07-14": 0.01
-        }
+        },
+        "min": "2024-11-05",
+        "max": "2026-07-14"
       }
     },
     "m_loan.disbursedon_date": {
@@ -4713,7 +4774,7 @@ window.SIGNAL_STORE = {
         "present": true,
         "cardinality": 158,
         "distinct_sample": [],
-        "inferred_format": null,
+        "inferred_format": "YYYY-MM-DD",
         "null_rate": 0.1667,
         "top_values": {
           "2026-07-13": 0.03,
@@ -4721,7 +4782,9 @@ window.SIGNAL_STORE = {
           "2026-07-08": 0.0233,
           "2026-07-06": 0.0167,
           "2026-07-14": 0.0167
-        }
+        },
+        "min": "2024-03-12",
+        "max": "2026-07-14"
       }
     },
     "m_loan.disbursedon_userid": {
@@ -4795,7 +4858,7 @@ window.SIGNAL_STORE = {
         "present": true,
         "cardinality": 51,
         "distinct_sample": [],
-        "inferred_format": null,
+        "inferred_format": "YYYY-MM-DD",
         "null_rate": 0.7733,
         "top_values": {
           "2026-07-14": 0.0167,
@@ -4803,7 +4866,9 @@ window.SIGNAL_STORE = {
           "2026-07-12": 0.01,
           "2026-07-11": 0.01,
           "2026-06-28": 0.01
-        }
+        },
+        "min": "2024-08-04",
+        "max": "2026-07-14"
       }
     },
     "m_loan.closedon_userid": {
@@ -4887,7 +4952,7 @@ window.SIGNAL_STORE = {
           "2026-03-27",
           "2025-12-11"
         ],
-        "inferred_format": null,
+        "inferred_format": "YYYY-MM-DD",
         "null_rate": 0.97,
         "top_values": {
           "2027-01-02": 0.0033,
@@ -4998,7 +5063,7 @@ window.SIGNAL_STORE = {
         "present": true,
         "cardinality": 197,
         "distinct_sample": [],
-        "inferred_format": null,
+        "inferred_format": "YYYY-MM-DD",
         "null_rate": 0.1667,
         "top_values": {
           "2026-08-13": 0.0167,
@@ -5006,7 +5071,9 @@ window.SIGNAL_STORE = {
           "2026-08-07": 0.0167,
           "2026-12-31": 0.01,
           "2026-12-29": 0.01
-        }
+        },
+        "min": "2024-04-11",
+        "max": "2028-12-29"
       }
     },
     "m_loan.maturedon_date": {
@@ -5037,7 +5104,7 @@ window.SIGNAL_STORE = {
         "present": true,
         "cardinality": 27,
         "distinct_sample": [],
-        "inferred_format": null,
+        "inferred_format": "YYYY-MM-DD",
         "null_rate": 0.9033,
         "top_values": {
           "2026-05-25": 0.01,
@@ -5045,7 +5112,9 @@ window.SIGNAL_STORE = {
           "2026-06-30": 0.0033,
           "2026-06-16": 0.0033,
           "2026-05-21": 0.0033
-        }
+        },
+        "min": "2024-08-20",
+        "max": "2026-07-13"
       }
     },
     "m_loan.expected_firstrepaymenton_date": {
@@ -5076,7 +5145,7 @@ window.SIGNAL_STORE = {
         "present": true,
         "cardinality": 115,
         "distinct_sample": [],
-        "inferred_format": null,
+        "inferred_format": "YYYY-MM-DD",
         "null_rate": 0.46,
         "top_values": {
           "2026-08-12": 0.02,
@@ -5084,7 +5153,9 @@ window.SIGNAL_STORE = {
           "2026-08-03": 0.0167,
           "2026-08-09": 0.0133,
           "2026-08-13": 0.01
-        }
+        },
+        "min": "2024-12-05",
+        "max": "2026-08-13"
       }
     },
     "m_loan.interest_calculated_from_date": {
@@ -5115,7 +5186,7 @@ window.SIGNAL_STORE = {
         "present": true,
         "cardinality": 158,
         "distinct_sample": [],
-        "inferred_format": null,
+        "inferred_format": "YYYY-MM-DD",
         "null_rate": 0.1667,
         "top_values": {
           "2026-07-13": 0.03,
@@ -5123,7 +5194,9 @@ window.SIGNAL_STORE = {
           "2026-07-04": 0.0233,
           "2026-07-14": 0.0167,
           "2026-07-06": 0.0167
-        }
+        },
+        "min": "2024-03-12",
+        "max": "2026-07-14"
       }
     },
     "m_loan.total_overpaid_derived": {
@@ -5194,7 +5267,7 @@ window.SIGNAL_STORE = {
           "2026-05-15",
           "2026-04-26"
         ],
-        "inferred_format": null,
+        "inferred_format": "YYYY-MM-DD",
         "null_rate": 0.98,
         "top_values": {
           "2026-07-04": 0.0033,
@@ -6487,7 +6560,10 @@ window.SIGNAL_STORE = {
           "194539030.65": 0.0033,
           "191633344.34": 0.0033,
           "185297713.36": 0.0033
-        }
+        },
+        "min": 320146.65,
+        "max": 198032379.93,
+        "avg": 23487299.9318
       }
     },
     "m_loan.approved_principal": {
@@ -6526,7 +6602,10 @@ window.SIGNAL_STORE = {
           "194539030.65": 0.0033,
           "191633344.34": 0.0033,
           "185297713.36": 0.0033
-        }
+        },
+        "min": 320146.65,
+        "max": 198032379.93,
+        "avg": 23487299.9318
       }
     },
     "m_loan.net_disbursal_amount": {
@@ -6565,7 +6644,10 @@ window.SIGNAL_STORE = {
           "194539030.65": 0.0033,
           "191633344.34": 0.0033,
           "185297713.36": 0.0033
-        }
+        },
+        "min": 320146.65,
+        "max": 198032379.93,
+        "avg": 23487299.9318
       }
     },
     "m_loan.fixed_emi_amount": {
@@ -6734,7 +6816,7 @@ window.SIGNAL_STORE = {
         "distinct_sample": [
           "2026-07-14"
         ],
-        "inferred_format": null,
+        "inferred_format": "YYYY-MM-DD",
         "null_rate": 0.74,
         "top_values": {
           "2026-07-14": 0.26
@@ -7137,7 +7219,7 @@ window.SIGNAL_STORE = {
         "present": true,
         "cardinality": 43,
         "distinct_sample": [],
-        "inferred_format": null,
+        "inferred_format": "YYYY-MM-DD",
         "null_rate": 0.3933,
         "top_values": {
           "2026-05-31": 0.0333,
@@ -7145,7 +7227,9 @@ window.SIGNAL_STORE = {
           "2026-06-14": 0.03,
           "2026-07-04": 0.0267,
           "2026-07-11": 0.0233
-        }
+        },
+        "min": "2026-05-30",
+        "max": "2026-07-13"
       }
     },
     "m_loan.is_charged_off": {
@@ -7258,7 +7342,7 @@ window.SIGNAL_STORE = {
           "2026-05-08",
           "2026-01-29"
         ],
-        "inferred_format": null,
+        "inferred_format": "YYYY-MM-DD",
         "null_rate": 0.99,
         "top_values": {
           "2026-06-30": 0.0033,
@@ -7488,7 +7572,7 @@ window.SIGNAL_STORE = {
         "distinct_sample": [
           "2026-07-14 04:50:23.312668"
         ],
-        "inferred_format": null,
+        "inferred_format": "YYYY-MM-DD HH:MM:SS",
         "null_rate": 0,
         "top_values": {
           "2026-07-14 04:50:23.312668": 1.0
@@ -7562,7 +7646,7 @@ window.SIGNAL_STORE = {
         "distinct_sample": [
           "2026-07-14 04:50:23.312668"
         ],
-        "inferred_format": null,
+        "inferred_format": "YYYY-MM-DD HH:MM:SS",
         "null_rate": 0,
         "top_values": {
           "2026-07-14 04:50:23.312668": 1.0
@@ -7605,7 +7689,10 @@ window.SIGNAL_STORE = {
           "263": 0.0267,
           "236": 0.0267,
           "210": 0.0267
-        }
+        },
+        "min": 3,
+        "max": 290,
+        "avg": 158.84
       }
     },
     "m_loan_amortization_allocation_mapping.base_loan_transaction_id": {
@@ -7644,7 +7731,10 @@ window.SIGNAL_STORE = {
           "1498": 0.0133,
           "1497": 0.0133,
           "1485": 0.0133
-        }
+        },
+        "min": 17,
+        "max": 1498,
+        "avg": 847.8933
       }
     },
     "m_loan_amortization_allocation_mapping.date": {
@@ -7675,7 +7765,7 @@ window.SIGNAL_STORE = {
         "present": true,
         "cardinality": 65,
         "distinct_sample": [],
-        "inferred_format": null,
+        "inferred_format": "YYYY-MM-DD",
         "null_rate": 0,
         "top_values": {
           "2026-03-14": 0.04,
@@ -7683,7 +7773,9 @@ window.SIGNAL_STORE = {
           "2026-06-09": 0.0267,
           "2026-05-16": 0.0267,
           "2026-04-28": 0.0267
-        }
+        },
+        "min": "2026-01-15",
+        "max": "2026-07-14"
       }
     },
     "m_loan_amortization_allocation_mapping.amortization_loan_transaction_id": {
@@ -7722,7 +7814,10 @@ window.SIGNAL_STORE = {
           "1481": 0.0133,
           "1480": 0.0133,
           "1475": 0.0133
-        }
+        },
+        "min": 27,
+        "max": 1481,
+        "avg": 861.6133
       }
     },
     "m_loan_amortization_allocation_mapping.amortization_type": {
@@ -7802,7 +7897,10 @@ window.SIGNAL_STORE = {
           "47987.76": 0.0133,
           "47714.86": 0.0133,
           "47369.99": 0.0133
-        }
+        },
+        "min": 1064.34,
+        "max": 48904.55,
+        "avg": 24606.1356
       }
     },
     "m_loan_amortization_allocation_mapping.created_by": {
@@ -7872,7 +7970,7 @@ window.SIGNAL_STORE = {
         "distinct_sample": [
           "2026-07-14 04:50:23.312668"
         ],
-        "inferred_format": null,
+        "inferred_format": "YYYY-MM-DD HH:MM:SS",
         "null_rate": 0,
         "top_values": {
           "2026-07-14 04:50:23.312668": 1.0
@@ -7946,7 +8044,7 @@ window.SIGNAL_STORE = {
         "distinct_sample": [
           "2026-07-14 04:50:23.312668"
         ],
-        "inferred_format": null,
+        "inferred_format": "YYYY-MM-DD HH:MM:SS",
         "null_rate": 0,
         "top_values": {
           "2026-07-14 04:50:23.312668": 1.0
@@ -7991,7 +8089,10 @@ window.SIGNAL_STORE = {
           "287": 0.0174,
           "281": 0.0174,
           "277": 0.0174
-        }
+        },
+        "min": 13,
+        "max": 298,
+        "avg": 158.7217
       }
     },
     "m_loan_charge.charge_id": {
@@ -8108,7 +8209,7 @@ window.SIGNAL_STORE = {
         "present": true,
         "cardinality": 88,
         "distinct_sample": [],
-        "inferred_format": null,
+        "inferred_format": "YYYY-MM-DD",
         "null_rate": 0,
         "top_values": {
           "2026-06-27": 0.0348,
@@ -8116,7 +8217,9 @@ window.SIGNAL_STORE = {
           "2026-07-19": 0.0261,
           "2026-07-16": 0.0261,
           "2026-07-12": 0.0261
-        }
+        },
+        "min": "2024-03-29",
+        "max": "2026-08-09"
       }
     },
     "m_loan_charge.due_for_collection_as_of_date": {
@@ -8147,7 +8250,7 @@ window.SIGNAL_STORE = {
         "present": true,
         "cardinality": 96,
         "distinct_sample": [],
-        "inferred_format": null,
+        "inferred_format": "YYYY-MM-DD",
         "null_rate": 0,
         "top_values": {
           "2026-08-18": 0.0261,
@@ -8155,7 +8258,9 @@ window.SIGNAL_STORE = {
           "2026-09-20": 0.0174,
           "2026-09-11": 0.0174,
           "2026-09-09": 0.0174
-        }
+        },
+        "min": "2024-05-11",
+        "max": "2026-10-28"
       }
     },
     "m_loan_charge.charge_calculation_enum": {
@@ -8276,7 +8381,10 @@ window.SIGNAL_STORE = {
           "1.5": 0.0174,
           "4.67": 0.0087,
           "4.59": 0.0087
-        }
+        },
+        "min": 0.53,
+        "max": 4.67,
+        "avg": 2.4238
       }
     },
     "m_loan_charge.calculation_on_amount": {
@@ -8315,7 +8423,10 @@ window.SIGNAL_STORE = {
           "967088.6": 0.0087,
           "959493.6": 0.0087,
           "941113.4": 0.0087
-        }
+        },
+        "min": 29935.8,
+        "max": 994944.4,
+        "avg": 593730.6618
       }
     },
     "m_loan_charge.charge_amount_or_percentage": {
@@ -8354,7 +8465,10 @@ window.SIGNAL_STORE = {
           "1.5": 0.0174,
           "48926.57": 0.0087,
           "48463.47": 0.0087
-        }
+        },
+        "min": 0.53,
+        "max": 48926.57,
+        "avg": 13463.0215
       }
     },
     "m_loan_charge.amount": {
@@ -8393,7 +8507,10 @@ window.SIGNAL_STORE = {
           "48926.57": 0.0087,
           "48463.47": 0.0087,
           "48354.43": 0.0087
-        }
+        },
+        "min": 1438.29,
+        "max": 49747.22,
+        "avg": 27659.7694
       }
     },
     "m_loan_charge.amount_paid_derived": {
@@ -8531,7 +8648,10 @@ window.SIGNAL_STORE = {
           "40677.82056054037": 0.0087,
           "37331.567054028885": 0.0087,
           "36588.18740351776": 0.0087
-        }
+        },
+        "min": 19.98309622543853,
+        "max": 45218.28644073806,
+        "avg": 12613.3329
       }
     },
     "m_loan_charge.is_penalty": {
@@ -8813,7 +8933,9 @@ window.SIGNAL_STORE = {
           "CHG0000003": 0.0087,
           "CHG0000004": 0.0087,
           "CHG0000005": 0.0087
-        }
+        },
+        "min": "CHG0000001",
+        "max": "CHG0000115"
       }
     },
     "m_loan_charge_paid_by.loan_transaction_id": {
@@ -8854,7 +8976,10 @@ window.SIGNAL_STORE = {
           "36": 0.0435,
           "28": 0.0435,
           "1054": 0.0217
-        }
+        },
+        "min": 5,
+        "max": 1054,
+        "avg": 223.5652
       }
     },
     "m_loan_charge_paid_by.loan_charge_id": {
@@ -8895,7 +9020,10 @@ window.SIGNAL_STORE = {
           "112": 0.0217,
           "110": 0.0217,
           "109": 0.0217
-        }
+        },
+        "min": 1,
+        "max": 115,
+        "avg": 56.8913
       }
     },
     "m_loan_charge_paid_by.amount": {
@@ -8934,7 +9062,10 @@ window.SIGNAL_STORE = {
           "28118.62": 0.0217,
           "27976.92": 0.0217,
           "27363.64": 0.0217
-        }
+        },
+        "min": 1370,
+        "max": 29972.86,
+        "avg": 16927.5213
       }
     },
     "m_loan_charge_paid_by.installment_number": {
@@ -9277,7 +9408,10 @@ window.SIGNAL_STORE = {
           "296": 0.004,
           "295": 0.004,
           "294": 0.004
-        }
+        },
+        "min": 1,
+        "max": 298,
+        "avg": 153.56
       }
     },
     "m_loan_disbursement_detail.expected_disburse_date": {
@@ -9308,7 +9442,7 @@ window.SIGNAL_STORE = {
         "present": true,
         "cardinality": 158,
         "distinct_sample": [],
-        "inferred_format": null,
+        "inferred_format": "YYYY-MM-DD",
         "null_rate": 0,
         "top_values": {
           "2026-07-13": 0.036,
@@ -9316,7 +9450,9 @@ window.SIGNAL_STORE = {
           "2026-07-04": 0.028,
           "2026-07-14": 0.02,
           "2026-07-06": 0.02
-        }
+        },
+        "min": "2024-03-12",
+        "max": "2026-07-14"
       }
     },
     "m_loan_disbursement_detail.disbursedon_date": {
@@ -9347,7 +9483,7 @@ window.SIGNAL_STORE = {
         "present": true,
         "cardinality": 158,
         "distinct_sample": [],
-        "inferred_format": null,
+        "inferred_format": "YYYY-MM-DD",
         "null_rate": 0,
         "top_values": {
           "2026-07-13": 0.036,
@@ -9355,7 +9491,9 @@ window.SIGNAL_STORE = {
           "2026-07-04": 0.028,
           "2026-07-14": 0.02,
           "2026-07-06": 0.02
-        }
+        },
+        "min": "2024-03-12",
+        "max": "2026-07-14"
       }
     },
     "m_loan_disbursement_detail.principal": {
@@ -9394,7 +9532,10 @@ window.SIGNAL_STORE = {
           "194539030.65": 0.004,
           "191633344.34": 0.004,
           "185297713.36": 0.004
-        }
+        },
+        "min": 343750.68,
+        "max": 198032379.93,
+        "avg": 26082266.7339
       }
     },
     "m_loan_disbursement_detail.net_disbursal_amount": {
@@ -9433,7 +9574,10 @@ window.SIGNAL_STORE = {
           "190455854.27": 0.004,
           "187615905.47": 0.004,
           "182965390.45": 0.004
-        }
+        },
+        "min": 336322.13,
+        "max": 192538155.73,
+        "avg": 25430444.0481
       }
     },
     "m_loan_disbursement_detail.is_reversed": {
@@ -9511,7 +9655,10 @@ window.SIGNAL_STORE = {
           "113": 0.0087,
           "112": 0.0087,
           "111": 0.0087
-        }
+        },
+        "min": 1,
+        "max": 115,
+        "avg": 58.0
       }
     },
     "m_loan_installment_charge.loan_schedule_id": {
@@ -9552,7 +9699,10 @@ window.SIGNAL_STORE = {
           "6511": 0.0058,
           "6510": 0.0058,
           "6509": 0.0058
-        }
+        },
+        "min": 325,
+        "max": 6699,
+        "avg": 3577.4522
       }
     },
     "m_loan_installment_charge.amount": {
@@ -9591,7 +9741,10 @@ window.SIGNAL_STORE = {
           "9944.17": 0.0029,
           "9914.88": 0.0029,
           "9859.49": 0.0029
-        }
+        },
+        "min": 1011.49,
+        "max": 9973.18,
+        "avg": 5474.3943
       }
     },
     "m_loan_installment_charge.amount_paid_derived": {
@@ -9766,7 +9919,10 @@ window.SIGNAL_STORE = {
           "8037.92": 0.0029,
           "7835.93": 0.0029,
           "7828.59": 0.0029
-        }
+        },
+        "min": 22.96,
+        "max": 8347.01,
+        "avg": 2873.7352
       }
     },
     "m_loan_installment_charge.is_paid_derived": {
@@ -9881,7 +10037,10 @@ window.SIGNAL_STORE = {
           "295": 0.01,
           "294": 0.01,
           "292": 0.01
-        }
+        },
+        "min": 6,
+        "max": 298,
+        "avg": 154.7
       }
     },
     "m_loan_recalculation_details.compound_type_enum": {
@@ -10637,7 +10796,7 @@ window.SIGNAL_STORE = {
         "present": true,
         "cardinality": 23,
         "distinct_sample": [],
-        "inferred_format": null,
+        "inferred_format": "YYYY-MM-DD",
         "null_rate": 0,
         "top_values": {
           "2025-10-27": 0.0833,
@@ -10645,7 +10804,9 @@ window.SIGNAL_STORE = {
           "2026-05-13": 0.0417,
           "2026-04-27": 0.0417,
           "2026-04-25": 0.0417
-        }
+        },
+        "min": "2024-07-15",
+        "max": "2026-06-12"
       }
     },
     "m_loan_officer_assignment_history.end_date": {
@@ -10688,7 +10849,7 @@ window.SIGNAL_STORE = {
           "2026-01-02",
           "2025-02-06"
         ],
-        "inferred_format": null,
+        "inferred_format": "YYYY-MM-DD",
         "null_rate": 0.5,
         "top_values": {
           "2025-10-26": 0.0833,
@@ -10773,7 +10934,7 @@ window.SIGNAL_STORE = {
         "present": true,
         "cardinality": 23,
         "distinct_sample": [],
-        "inferred_format": null,
+        "inferred_format": "YYYY-MM-DD",
         "null_rate": 0,
         "top_values": {
           "2024-11-07": 0.0833,
@@ -10781,7 +10942,9 @@ window.SIGNAL_STORE = {
           "2026-04-12": 0.0417,
           "2026-04-02": 0.0417,
           "2026-02-03": 0.0417
-        }
+        },
+        "min": "2024-07-19",
+        "max": "2026-05-24"
       }
     },
     "m_loan_officer_assignment_history.lastmodifiedby_id": {
@@ -10853,7 +11016,7 @@ window.SIGNAL_STORE = {
         "present": true,
         "cardinality": 23,
         "distinct_sample": [],
-        "inferred_format": null,
+        "inferred_format": "YYYY-MM-DD",
         "null_rate": 0,
         "top_values": {
           "2024-11-07": 0.0833,
@@ -10861,7 +11024,9 @@ window.SIGNAL_STORE = {
           "2026-04-12": 0.0417,
           "2026-04-02": 0.0417,
           "2026-02-03": 0.0417
-        }
+        },
+        "min": "2024-07-19",
+        "max": "2026-05-24"
       }
     },
     "m_loan_overdue_installment_charge.loan_charge_id": {
@@ -11039,7 +11204,10 @@ window.SIGNAL_STORE = {
           "256": 0.0179,
           "223": 0.0179,
           "220": 0.0179
-        }
+        },
+        "min": 1,
+        "max": 298,
+        "avg": 147.7768
       }
     },
     "m_loan_repayment_schedule.installment": {
@@ -11078,7 +11246,10 @@ window.SIGNAL_STORE = {
           "1": 0.0373,
           "6": 0.0337,
           "5": 0.0337
-        }
+        },
+        "min": 1,
+        "max": 120,
+        "avg": 33.28
       }
     },
     "m_loan_repayment_schedule.fromdate": {
@@ -11109,7 +11280,7 @@ window.SIGNAL_STORE = {
         "present": true,
         "cardinality": 2747,
         "distinct_sample": [],
-        "inferred_format": null,
+        "inferred_format": "YYYY-MM-DD",
         "null_rate": 0,
         "top_values": {
           "2026-09-11": 0.0025,
@@ -11117,7 +11288,9 @@ window.SIGNAL_STORE = {
           "2026-07-13": 0.0025,
           "2026-11-10": 0.0022,
           "2026-10-11": 0.0022
-        }
+        },
+        "min": "2024-03-12",
+        "max": "2036-04-21"
       }
     },
     "m_loan_repayment_schedule.duedate": {
@@ -11148,7 +11321,7 @@ window.SIGNAL_STORE = {
         "present": true,
         "cardinality": 2747,
         "distinct_sample": [],
-        "inferred_format": null,
+        "inferred_format": "YYYY-MM-DD",
         "null_rate": 0,
         "top_values": {
           "2026-10-11": 0.0025,
@@ -11156,7 +11329,9 @@ window.SIGNAL_STORE = {
           "2026-08-12": 0.0025,
           "2026-12-10": 0.0022,
           "2026-11-10": 0.0022
-        }
+        },
+        "min": "2024-04-11",
+        "max": "2036-05-21"
       }
     },
     "m_loan_repayment_schedule.principal_amount": {
@@ -11195,7 +11370,10 @@ window.SIGNAL_STORE = {
           "1398332.84": 0.0179,
           "1393460.55": 0.0179,
           "1383327.86": 0.0179
-        }
+        },
+        "min": 29290.5,
+        "max": 3300539.67,
+        "avg": 972058.2412
       }
     },
     "m_loan_repayment_schedule.principal_completed_derived": {
@@ -11234,7 +11412,10 @@ window.SIGNAL_STORE = {
           "176266.15": 0.0028,
           "253096.02": 0.0027,
           "1608100.55": 0.0022
-        }
+        },
+        "min": 0,
+        "max": 3300539.67,
+        "avg": 60967.9355
       }
     },
     "m_loan_repayment_schedule.principal_writtenoff_derived": {
@@ -11306,7 +11487,10 @@ window.SIGNAL_STORE = {
           "669052.32": 0.0179,
           "668118.91": 0.0179,
           "663192.01": 0.0179
-        }
+        },
+        "min": 3729.69,
+        "max": 968708.39,
+        "avg": 350157.1645
       }
     },
     "m_loan_repayment_schedule.interest_completed_derived": {
@@ -11345,7 +11529,10 @@ window.SIGNAL_STORE = {
           "32503.48": 0.0028,
           "150718.68": 0.0027,
           "403633.24": 0.0022
-        }
+        },
+        "min": 0,
+        "max": 968708.39,
+        "avg": 15127.4303
       }
     },
     "m_loan_repayment_schedule.interest_waived_derived": {
@@ -11516,7 +11703,10 @@ window.SIGNAL_STORE = {
           "4940.39": 0.0001,
           "4938.48": 0.0001,
           "4935.3": 0.0001
-        }
+        },
+        "min": 501.51,
+        "max": 4988.29,
+        "avg": 2676.4665
       }
     },
     "m_loan_repayment_schedule.fee_charges_completed_derived": {
@@ -11687,7 +11877,10 @@ window.SIGNAL_STORE = {
           "1888.95": 0.0001,
           "1879.19": 0.0001,
           "1837.15": 0.0001
-        }
+        },
+        "min": 0,
+        "max": 1910.99,
+        "avg": 207.8909
       }
     },
     "m_loan_repayment_schedule.penalty_charges_completed_derived": {
@@ -11955,7 +12148,7 @@ window.SIGNAL_STORE = {
         "present": true,
         "cardinality": 371,
         "distinct_sample": [],
-        "inferred_format": null,
+        "inferred_format": "YYYY-MM-DD",
         "null_rate": 0.876,
         "top_values": {
           "2026-06-25": 0.0013,
@@ -11963,7 +12156,9 @@ window.SIGNAL_STORE = {
           "2026-06-29": 0.001,
           "2026-06-05": 0.001,
           "2026-05-27": 0.001
-        }
+        },
+        "min": "2024-04-10",
+        "max": "2026-07-22"
       }
     },
     "m_loan_repayment_schedule.recalculated_interest_component": {
@@ -12171,7 +12366,7 @@ window.SIGNAL_STORE = {
         "present": true,
         "cardinality": 158,
         "distinct_sample": [],
-        "inferred_format": null,
+        "inferred_format": "YYYY-MM-DD HH:MM:SS",
         "null_rate": 0,
         "top_values": {
           "2026-07-13 09:00:00": 0.064,
@@ -12179,7 +12374,9 @@ window.SIGNAL_STORE = {
           "2026-06-29 09:00:00": 0.0224,
           "2026-07-11 09:00:00": 0.0215,
           "2026-07-04 09:00:00": 0.0206
-        }
+        },
+        "min": "2024-03-12 09:00:00",
+        "max": "2026-07-14 09:00:00"
       }
     },
     "m_loan_repayment_schedule.last_modified_on_utc": {
@@ -12210,7 +12407,7 @@ window.SIGNAL_STORE = {
         "present": true,
         "cardinality": 393,
         "distinct_sample": [],
-        "inferred_format": null,
+        "inferred_format": "YYYY-MM-DD HH:MM:SS",
         "null_rate": 0,
         "top_values": {
           "2026-07-13 09:00:00": 0.0648,
@@ -12218,7 +12415,9 @@ window.SIGNAL_STORE = {
           "2026-06-29 09:00:00": 0.0234,
           "2026-07-11 09:00:00": 0.0219,
           "2026-07-04 09:00:00": 0.0215
-        }
+        },
+        "min": "2024-04-10 09:00:00",
+        "max": "2026-07-22 09:00:00"
       }
     },
     "m_loan_term_variations.loan_id": {
@@ -12259,7 +12458,10 @@ window.SIGNAL_STORE = {
           "284": 0.04,
           "281": 0.04,
           "276": 0.04
-        }
+        },
+        "min": 5,
+        "max": 296,
+        "avg": 155.72
       }
     },
     "m_loan_term_variations.term_type": {
@@ -12335,7 +12537,7 @@ window.SIGNAL_STORE = {
         "present": true,
         "cardinality": 24,
         "distinct_sample": [],
-        "inferred_format": null,
+        "inferred_format": "YYYY-MM-DD",
         "null_rate": 0,
         "top_values": {
           "2026-01-27": 0.08,
@@ -12343,7 +12545,9 @@ window.SIGNAL_STORE = {
           "2026-06-10": 0.04,
           "2026-06-05": 0.04,
           "2026-05-22": 0.04
-        }
+        },
+        "min": "2025-10-07",
+        "max": "2026-07-07"
       }
     },
     "m_loan_term_variations.decimal_value": {
@@ -12382,7 +12586,10 @@ window.SIGNAL_STORE = {
           "84867.69": 0.04,
           "77413.01": 0.04,
           "76577.76": 0.04
-        }
+        },
+        "min": 1223.33,
+        "max": 86570.4,
+        "avg": 49243.3756
       }
     },
     "m_loan_term_variations.date_value": {
@@ -12637,7 +12844,7 @@ window.SIGNAL_STORE = {
         "present": true,
         "cardinality": 25,
         "distinct_sample": [],
-        "inferred_format": null,
+        "inferred_format": "YYYY-MM-DD HH:MM:SS",
         "null_rate": 0,
         "top_values": {
           "2026-06-13 09:00:00": 0.04,
@@ -12645,7 +12852,9 @@ window.SIGNAL_STORE = {
           "2026-01-09 09:00:00": 0.04,
           "2025-12-14 09:00:00": 0.04,
           "2025-12-08 09:00:00": 0.04
-        }
+        },
+        "min": "2024-07-22 09:00:00",
+        "max": "2026-06-13 09:00:00"
       }
     },
     "m_loan_term_variations.last_modified_by": {
@@ -12717,7 +12926,7 @@ window.SIGNAL_STORE = {
         "present": true,
         "cardinality": 25,
         "distinct_sample": [],
-        "inferred_format": null,
+        "inferred_format": "YYYY-MM-DD HH:MM:SS",
         "null_rate": 0,
         "top_values": {
           "2026-06-13 09:00:00": 0.04,
@@ -12725,7 +12934,9 @@ window.SIGNAL_STORE = {
           "2026-01-09 09:00:00": 0.04,
           "2025-12-14 09:00:00": 0.04,
           "2025-12-08 09:00:00": 0.04
-        }
+        },
+        "min": "2024-07-22 09:00:00",
+        "max": "2026-06-13 09:00:00"
       }
     },
     "m_loan_transaction.loan_id": {
@@ -12766,7 +12977,10 @@ window.SIGNAL_STORE = {
           "73": 0.008,
           "182": 0.008,
           "236": 0.008
-        }
+        },
+        "min": 1,
+        "max": 298,
+        "avg": 154.2393
       }
     },
     "m_loan_transaction.office_id": {
@@ -12918,7 +13132,7 @@ window.SIGNAL_STORE = {
         "present": true,
         "cardinality": 301,
         "distinct_sample": [],
-        "inferred_format": null,
+        "inferred_format": "YYYY-MM-DD",
         "null_rate": 0,
         "top_values": {
           "2026-07-14": 0.0727,
@@ -12926,7 +13140,9 @@ window.SIGNAL_STORE = {
           "2026-07-08": 0.0353,
           "2026-07-09": 0.0353,
           "2026-07-12": 0.0333
-        }
+        },
+        "min": "2024-04-18",
+        "max": "2026-07-14"
       }
     },
     "m_loan_transaction.submitted_on_date": {
@@ -12957,7 +13173,7 @@ window.SIGNAL_STORE = {
         "present": true,
         "cardinality": 301,
         "distinct_sample": [],
-        "inferred_format": null,
+        "inferred_format": "YYYY-MM-DD",
         "null_rate": 0,
         "top_values": {
           "2026-07-14": 0.0727,
@@ -12965,7 +13181,9 @@ window.SIGNAL_STORE = {
           "2026-07-09": 0.0353,
           "2026-07-08": 0.0353,
           "2026-07-12": 0.0333
-        }
+        },
+        "min": "2024-04-18",
+        "max": "2026-07-14"
       }
     },
     "m_loan_transaction.amount": {
@@ -13004,7 +13222,10 @@ window.SIGNAL_STORE = {
           "3299029.12": 0.0007,
           "3297072.9": 0.0007,
           "3294165.45": 0.0007
-        }
+        },
+        "min": 26432.97,
+        "max": 3459205.51,
+        "avg": 508594.7133
       }
     },
     "m_loan_transaction.principal_portion_derived": {
@@ -13043,7 +13264,10 @@ window.SIGNAL_STORE = {
           "2804174.752": 0.0007,
           "2802511.965": 0.0007,
           "2800040.6325000003": 0.0007
-        }
+        },
+        "min": 22468.0245,
+        "max": 2940324.6835,
+        "avg": 432305.5063
       }
     },
     "m_loan_transaction.interest_portion_derived": {
@@ -13082,7 +13306,10 @@ window.SIGNAL_STORE = {
           "494854.368": 0.0007,
           "494560.93499999994": 0.0007,
           "494124.8175": 0.0007
-        }
+        },
+        "min": 3964.9455,
+        "max": 518880.82649999997,
+        "avg": 76289.207
       }
     },
     "m_loan_transaction.fee_charges_portion_derived": {
@@ -13298,7 +13525,9 @@ window.SIGNAL_STORE = {
           "TXL00000003": 0.0007,
           "TXL00000004": 0.0007,
           "TXL00000005": 0.0007
-        }
+        },
+        "min": "TXL00000001",
+        "max": "TXL00001500"
       }
     },
     "m_loan_transaction.reversal_external_id": {
@@ -13373,7 +13602,7 @@ window.SIGNAL_STORE = {
           "2025-10-26",
           "2025-10-22"
         ],
-        "inferred_format": null,
+        "inferred_format": "YYYY-MM-DD",
         "null_rate": 0.9933,
         "top_values": {
           "2026-06-21": 0.0007,
@@ -13522,7 +13751,7 @@ window.SIGNAL_STORE = {
         "distinct_sample": [
           "2026-07-14 04:50:23.312668"
         ],
-        "inferred_format": null,
+        "inferred_format": "YYYY-MM-DD HH:MM:SS",
         "null_rate": 0,
         "top_values": {
           "2026-07-14 04:50:23.312668": 1.0
@@ -13559,7 +13788,7 @@ window.SIGNAL_STORE = {
         "distinct_sample": [
           "2026-07-14 04:50:23.312668"
         ],
-        "inferred_format": null,
+        "inferred_format": "YYYY-MM-DD HH:MM:SS",
         "null_rate": 0,
         "top_values": {
           "2026-07-14 04:50:23.312668": 1.0
@@ -13604,7 +13833,10 @@ window.SIGNAL_STORE = {
           "1481": 0.0067,
           "1479": 0.0067,
           "1477": 0.0067
-        }
+        },
+        "min": 9,
+        "max": 1481,
+        "avg": 796.2067
       }
     },
     "m_loan_transaction_relation.to_loan_transaction_id": {
@@ -13645,7 +13877,10 @@ window.SIGNAL_STORE = {
           "807": 0.0133,
           "391": 0.0133,
           "303": 0.0133
-        }
+        },
+        "min": 1,
+        "max": 1486,
+        "avg": 755.5
       }
     },
     "m_loan_transaction_relation.to_loan_charge_id": {
@@ -13914,7 +14149,10 @@ window.SIGNAL_STORE = {
           "1333": 0.0333,
           "1322": 0.0333,
           "1279": 0.0333
-        }
+        },
+        "min": 66,
+        "max": 1392,
+        "avg": 783.4
       }
     },
     "m_loan_reage_parameter.frequency_number": {
@@ -13986,7 +14224,7 @@ window.SIGNAL_STORE = {
         "present": true,
         "cardinality": 28,
         "distinct_sample": [],
-        "inferred_format": null,
+        "inferred_format": "YYYY-MM-DD",
         "null_rate": 0,
         "top_values": {
           "2026-05-05": 0.0667,
@@ -13994,7 +14232,9 @@ window.SIGNAL_STORE = {
           "2026-07-05": 0.0333,
           "2026-06-28": 0.0333,
           "2026-06-26": 0.0333
-        }
+        },
+        "min": "2026-01-22",
+        "max": "2026-07-05"
       }
     },
     "m_loan_reage_parameter.number_of_installments": {
@@ -14117,7 +14357,7 @@ window.SIGNAL_STORE = {
         "present": true,
         "cardinality": 30,
         "distinct_sample": [],
-        "inferred_format": null,
+        "inferred_format": "YYYY-MM-DD HH:MM:SS",
         "null_rate": 0,
         "top_values": {
           "2026-07-14 04:50:23.312624": 0.0333,
@@ -14125,7 +14365,9 @@ window.SIGNAL_STORE = {
           "2026-07-14 04:50:23.312552": 0.0333,
           "2026-07-14 04:50:23.312515": 0.0333,
           "2026-07-14 04:50:23.312471": 0.0333
-        }
+        },
+        "min": "2026-07-14 04:50:23.311201",
+        "max": "2026-07-14 04:50:23.312624"
       }
     },
     "m_loan_reage_parameter.last_modified_by": {
@@ -14193,7 +14435,7 @@ window.SIGNAL_STORE = {
         "present": true,
         "cardinality": 30,
         "distinct_sample": [],
-        "inferred_format": null,
+        "inferred_format": "YYYY-MM-DD HH:MM:SS",
         "null_rate": 0,
         "top_values": {
           "2026-07-14 04:50:23.312625": 0.0333,
@@ -14201,7 +14443,9 @@ window.SIGNAL_STORE = {
           "2026-07-14 04:50:23.312554": 0.0333,
           "2026-07-14 04:50:23.312517": 0.0333,
           "2026-07-14 04:50:23.312472": 0.0333
-        }
+        },
+        "min": "2026-07-14 04:50:23.311207",
+        "max": "2026-07-14 04:50:23.312625"
       }
     },
     "m_loan_reschedule_request.loan_id": {
@@ -14395,7 +14639,7 @@ window.SIGNAL_STORE = {
           "2026-02-16",
           "2026-01-21"
         ],
-        "inferred_format": null,
+        "inferred_format": "YYYY-MM-DD",
         "null_rate": 0,
         "top_values": {
           "2026-07-06": 0.1667,
@@ -14559,7 +14803,7 @@ window.SIGNAL_STORE = {
           "2026-04-17",
           "2026-04-16"
         ],
-        "inferred_format": null,
+        "inferred_format": "YYYY-MM-DD",
         "null_rate": 0,
         "top_values": {
           "2026-07-13": 0.0833,
@@ -14919,7 +15163,7 @@ window.SIGNAL_STORE = {
           "2026-06-25",
           "2026-05-04"
         ],
-        "inferred_format": null,
+        "inferred_format": "YYYY-MM-DD",
         "null_rate": 0,
         "top_values": {
           "2026-06-23": 0.3333,
@@ -14997,7 +15241,7 @@ window.SIGNAL_STORE = {
         "distinct_sample": [
           "2026-07-14"
         ],
-        "inferred_format": null,
+        "inferred_format": "YYYY-MM-DD",
         "null_rate": 0,
         "top_values": {
           "2026-07-14": 1.0
@@ -15071,7 +15315,7 @@ window.SIGNAL_STORE = {
         "distinct_sample": [
           "2026-07-14 04:50:23.312668"
         ],
-        "inferred_format": null,
+        "inferred_format": "YYYY-MM-DD HH:MM:SS",
         "null_rate": 0,
         "top_values": {
           "2026-07-14 04:50:23.312668": 1.0
@@ -15145,7 +15389,7 @@ window.SIGNAL_STORE = {
         "distinct_sample": [
           "2026-07-14 04:50:23.312668"
         ],
-        "inferred_format": null,
+        "inferred_format": "YYYY-MM-DD HH:MM:SS",
         "null_rate": 0,
         "top_values": {
           "2026-07-14 04:50:23.312668": 1.0
@@ -15188,7 +15432,10 @@ window.SIGNAL_STORE = {
           "6855034.25": 0.0179,
           "6708628.8": 0.0179,
           "6404352.39": 0.0179
-        }
+        },
+        "min": 989424.77,
+        "max": 10768814.4,
+        "avg": 3573743.1279
       }
     },
     "m_deposit_account_term_and_preclosure.maturity_amount": {
@@ -15227,7 +15474,10 @@ window.SIGNAL_STORE = {
           "7431275.745443639": 0.0179,
           "7166529.850185955": 0.0179,
           "7049429.996050767": 0.0179
-        }
+        },
+        "min": 1128272.17463646,
+        "max": 11868582.735837854,
+        "avg": 3891741.2105
       }
     },
     "m_deposit_account_term_and_preclosure.maturity_date": {
@@ -15291,7 +15541,7 @@ window.SIGNAL_STORE = {
         "present": true,
         "cardinality": 24,
         "distinct_sample": [],
-        "inferred_format": null,
+        "inferred_format": "YYYY-MM-DD",
         "null_rate": 0,
         "top_values": {
           "2026-07-29": 0.0714,
@@ -15299,7 +15549,9 @@ window.SIGNAL_STORE = {
           "2026-07-18": 0.0714,
           "2026-07-16": 0.0714,
           "2026-08-12": 0.0536
-        }
+        },
+        "min": "2026-07-14",
+        "max": "2026-08-12"
       }
     },
     "m_deposit_account_term_and_preclosure.deposit_period": {
@@ -15500,7 +15752,10 @@ window.SIGNAL_STORE = {
           "1.21": 0.0357,
           "0.61": 0.0357,
           "0.6": 0.0357
-        }
+        },
+        "min": 0.51,
+        "max": 1.96,
+        "avg": 1.1379
       }
     },
     "m_deposit_account_term_and_preclosure.pre_closure_penal_interest_on_enum": {
@@ -15784,7 +16039,10 @@ window.SIGNAL_STORE = {
           "145": 0.0179,
           "143": 0.0179,
           "141": 0.0179
-        }
+        },
+        "min": 2,
+        "max": 148,
+        "avg": 74.7857
       }
     },
     "m_deposit_account_term_and_preclosure.transfer_interest_to_linked_account": {
@@ -17904,7 +18162,9 @@ window.SIGNAL_STORE = {
           "S2000002": 0.0067,
           "S2000003": 0.0067,
           "S2000004": 0.0067
-        }
+        },
+        "min": "S2000000",
+        "max": "S2000149"
       }
     },
     "m_savings_account.external_id": {
@@ -17943,7 +18203,9 @@ window.SIGNAL_STORE = {
           "SAV0000004": 0.0067,
           "SAV0000005": 0.0067,
           "SAV0000006": 0.0067
-        }
+        },
+        "min": "SAV0000001",
+        "max": "SAV0000149"
       }
     },
     "m_savings_account.client_id": {
@@ -17984,7 +18246,10 @@ window.SIGNAL_STORE = {
           "65": 0.0267,
           "71": 0.0267,
           "81": 0.0267
-        }
+        },
+        "min": 3,
+        "max": 100,
+        "avg": 53.48
       }
     },
     "m_savings_account.group_id": {
@@ -18304,7 +18569,7 @@ window.SIGNAL_STORE = {
         "present": true,
         "cardinality": 141,
         "distinct_sample": [],
-        "inferred_format": null,
+        "inferred_format": "YYYY-MM-DD",
         "null_rate": 0,
         "top_values": {
           "2026-06-22": 0.0133,
@@ -18312,7 +18577,9 @@ window.SIGNAL_STORE = {
           "2026-01-31": 0.0133,
           "2025-12-12": 0.0133,
           "2025-09-14": 0.0133
-        }
+        },
+        "min": "2023-07-25",
+        "max": "2026-07-11"
       }
     },
     "m_savings_account.submittedon_userid": {
@@ -18522,7 +18789,7 @@ window.SIGNAL_STORE = {
         "present": true,
         "cardinality": 132,
         "distinct_sample": [],
-        "inferred_format": null,
+        "inferred_format": "YYYY-MM-DD",
         "null_rate": 0.0333,
         "top_values": {
           "2026-03-24": 0.0267,
@@ -18530,7 +18797,9 @@ window.SIGNAL_STORE = {
           "2026-07-08": 0.0133,
           "2026-06-09": 0.0133,
           "2026-05-07": 0.0133
-        }
+        },
+        "min": "2024-01-03",
+        "max": "2026-07-14"
       }
     },
     "m_savings_account.approvedon_userid": {
@@ -18604,7 +18873,7 @@ window.SIGNAL_STORE = {
         "present": true,
         "cardinality": 106,
         "distinct_sample": [],
-        "inferred_format": null,
+        "inferred_format": "YYYY-MM-DD",
         "null_rate": 0.0667,
         "top_values": {
           "2026-05-27": 0.0267,
@@ -18612,7 +18881,9 @@ window.SIGNAL_STORE = {
           "2026-07-14": 0.02,
           "2026-07-13": 0.02,
           "2026-07-10": 0.02
-        }
+        },
+        "min": "2024-01-22",
+        "max": "2026-07-14"
       }
     },
     "m_savings_account.activatedon_userid": {
@@ -18701,7 +18972,7 @@ window.SIGNAL_STORE = {
           "2025-08-03",
           "2025-07-30"
         ],
-        "inferred_format": null,
+        "inferred_format": "YYYY-MM-DD",
         "null_rate": 0.9067,
         "top_values": {
           "2026-06-24": 0.0067,
@@ -19228,7 +19499,7 @@ window.SIGNAL_STORE = {
         "present": true,
         "cardinality": 47,
         "distinct_sample": [],
-        "inferred_format": null,
+        "inferred_format": "YYYY-MM-DD",
         "null_rate": 0.6667,
         "top_values": {
           "2028-06-30": 0.0133,
@@ -19236,7 +19507,9 @@ window.SIGNAL_STORE = {
           "2027-02-03": 0.0133,
           "2028-06-03": 0.0067,
           "2028-05-31": 0.0067
-        }
+        },
+        "min": "2026-08-24",
+        "max": "2028-06-30"
       }
     },
     "m_savings_account.withdrawal_fee_for_transfer": {
@@ -20339,7 +20612,7 @@ window.SIGNAL_STORE = {
         "distinct_sample": [
           "2026-07-14 04:50:23.312668"
         ],
-        "inferred_format": null,
+        "inferred_format": "YYYY-MM-DD HH:MM:SS",
         "null_rate": 0,
         "top_values": {
           "2026-07-14 04:50:23.312668": 1.0
@@ -20413,7 +20686,7 @@ window.SIGNAL_STORE = {
         "distinct_sample": [
           "2026-07-14 04:50:23.312668"
         ],
-        "inferred_format": null,
+        "inferred_format": "YYYY-MM-DD HH:MM:SS",
         "null_rate": 0,
         "top_values": {
           "2026-07-14 04:50:23.312668": 1.0
@@ -20458,7 +20731,10 @@ window.SIGNAL_STORE = {
           "139": 0.037,
           "136": 0.037,
           "125": 0.037
-        }
+        },
+        "min": 6,
+        "max": 145,
+        "avg": 77.6667
       }
     },
     "m_savings_account_charge.charge_id": {
@@ -20890,7 +21166,10 @@ window.SIGNAL_STORE = {
           "4667.75": 0.037,
           "4650.64": 0.037,
           "4319.3": 0.037
-        }
+        },
+        "min": 716.65,
+        "max": 4910.84,
+        "avg": 3061.5648
       }
     },
     "m_savings_account_charge.amount_paid_derived": {
@@ -21028,7 +21307,10 @@ window.SIGNAL_STORE = {
           "4091.4838123696545": 0.037,
           "3502.4469386543133": 0.037,
           "3183.396066782374": 0.037
-        }
+        },
+        "min": 10.096649054933836,
+        "max": 4594.915733766061,
+        "avg": 1929.2674
       }
     },
     "m_savings_account_charge.is_penalty": {
@@ -21279,7 +21561,7 @@ window.SIGNAL_STORE = {
         "distinct_sample": [
           "2026-07-14 04:50:23.312668"
         ],
-        "inferred_format": null,
+        "inferred_format": "YYYY-MM-DD HH:MM:SS",
         "null_rate": 0,
         "top_values": {
           "2026-07-14 04:50:23.312668": 1.0
@@ -21353,7 +21635,7 @@ window.SIGNAL_STORE = {
         "distinct_sample": [
           "2026-07-14 04:50:23.312668"
         ],
-        "inferred_format": null,
+        "inferred_format": "YYYY-MM-DD HH:MM:SS",
         "null_rate": 0,
         "top_values": {
           "2026-07-14 04:50:23.312668": 1.0
@@ -21555,7 +21837,10 @@ window.SIGNAL_STORE = {
           "82": 0.0138,
           "113": 0.0138,
           "54": 0.0125
-        }
+        },
+        "min": 1,
+        "max": 150,
+        "avg": 76.89
       }
     },
     "m_savings_account_transaction.office_id": {
@@ -21703,7 +21988,7 @@ window.SIGNAL_STORE = {
         "present": true,
         "cardinality": 226,
         "distinct_sample": [],
-        "inferred_format": null,
+        "inferred_format": "YYYY-MM-DD",
         "null_rate": 0,
         "top_values": {
           "2026-07-14": 0.05,
@@ -21711,7 +21996,9 @@ window.SIGNAL_STORE = {
           "2026-07-10": 0.03,
           "2026-07-11": 0.0288,
           "2026-07-07": 0.0275
-        }
+        },
+        "min": "2024-03-23",
+        "max": "2026-07-14"
       }
     },
     "m_savings_account_transaction.amount": {
@@ -21750,7 +22037,10 @@ window.SIGNAL_STORE = {
           "2083164.67": 0.0013,
           "1702790.24": 0.0013,
           "1255758.6": 0.0013
-        }
+        },
+        "min": 4329.63,
+        "max": 2962122.92,
+        "avg": 161322.6078
       }
     },
     "m_savings_account_transaction.is_reversed": {
@@ -21892,7 +22182,7 @@ window.SIGNAL_STORE = {
         "present": true,
         "cardinality": 226,
         "distinct_sample": [],
-        "inferred_format": null,
+        "inferred_format": "YYYY-MM-DD",
         "null_rate": 0,
         "top_values": {
           "2026-07-14": 0.05,
@@ -21900,7 +22190,9 @@ window.SIGNAL_STORE = {
           "2026-07-10": 0.03,
           "2026-07-11": 0.0288,
           "2026-07-07": 0.0275
-        }
+        },
+        "min": "2024-03-23",
+        "max": "2026-07-14"
       }
     },
     "m_savings_account_transaction.balance_number_of_days_derived": {
@@ -22042,7 +22334,7 @@ window.SIGNAL_STORE = {
         "present": true,
         "cardinality": 226,
         "distinct_sample": [],
-        "inferred_format": null,
+        "inferred_format": "YYYY-MM-DD",
         "null_rate": 0,
         "top_values": {
           "2026-07-14": 0.05,
@@ -22050,7 +22342,9 @@ window.SIGNAL_STORE = {
           "2026-07-10": 0.03,
           "2026-07-11": 0.0288,
           "2026-07-07": 0.0275
-        }
+        },
+        "min": "2024-03-23",
+        "max": "2026-07-14"
       }
     },
     "m_savings_account_transaction.is_manual": {
@@ -22332,7 +22626,9 @@ window.SIGNAL_STORE = {
           "TXR1029801035": 0.0013,
           "TXR1052222187": 0.0013,
           "TXR1069155438": 0.0013
-        }
+        },
+        "min": "TXR1004956826",
+        "max": "TXR9938514933"
       }
     },
     "m_savings_account_transaction.created_on_utc": {

@@ -16,6 +16,10 @@
   "m_client.closure_reason_cv_id": "ClientClosureReason",
   "m_client.reject_reason_cv_id": "ClientRejectReason"
  },
+ "bucket": {
+  "null_only": 146,
+  "valued": 438
+ },
  "totals": {
   "major": 104,
   "minor": 216
@@ -1263,6 +1267,592 @@
    [
     "m_client_identifier.status",
     "distinct [300] 라벨 없음"
+   ]
+  ],
+  "Z_전량NULL": [
+   [
+    "m_client.sub_status",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_deposit_account_term_and_preclosure.maturity_date",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_deposit_account_term_and_preclosure.transfer_to_savings_account_id",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_savings_account.total_savings_amount_on_hold",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_loan.fixed_emi_amount",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_loan.fixed_principal_percentage_per_installment",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_loan.fund_id",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_loan.glim_id",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_loan.group_id",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_loan.guarantee_amount_derived",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_loan.interest_recalcualated_on",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_loan.max_outstanding_loan_balance",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_loan.rescheduledon_date",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_loan.rescheduledon_userid",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_loan.sync_disbursement_with_meeting",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_loan.total_overpaid_derived",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_loan.total_recovered_derived",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_loan.withdrawnon_date",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_loan.withdrawnon_userid",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_loan_charge.amount_paid_derived",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_loan_charge.amount_waived_derived",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_loan_charge.amount_writtenoff_derived",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_loan_installment_charge.amount_paid_derived",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_loan_installment_charge.amount_waived_derived",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_loan_installment_charge.amount_writtenoff_derived",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_loan_recalculation_details.compounding_frequency_on_day",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_loan_recalculation_details.rest_frequency_on_day",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_loan_repayment_schedule.accrual_fee_charges_derived",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_loan_repayment_schedule.accrual_interest_derived",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_loan_repayment_schedule.accrual_penalty_charges_derived",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_loan_repayment_schedule.credited_interest",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_loan_repayment_schedule.credits_amount",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_loan_repayment_schedule.fee_charges_completed_derived",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_loan_repayment_schedule.fee_charges_waived_derived",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_loan_repayment_schedule.fee_charges_writtenoff_derived",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_loan_repayment_schedule.interest_waived_derived",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_loan_repayment_schedule.interest_writtenoff_derived",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_loan_repayment_schedule.penalty_charges_completed_derived",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_loan_repayment_schedule.penalty_charges_waived_derived",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_loan_repayment_schedule.penalty_charges_writtenoff_derived",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_loan_repayment_schedule.principal_writtenoff_derived",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_loan_repayment_schedule.reschedule_interest_portion",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_loan_repayment_schedule.total_paid_in_advance_derived",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_loan_repayment_schedule.total_paid_late_derived",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_loan_reschedule_request.approved_by_user_id",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_loan_reschedule_request.approved_on_date",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_loan_reschedule_request.recalculate_interest",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_loan_reschedule_request.rejected_by_user_id",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_loan_reschedule_request.rejected_on_date",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_loan_reschedule_request.reschedule_reason_comment",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_loan_term_variations.date_value",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_loan_term_variations.parent_id",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_loan_transaction.charge_refund_charge_type",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_loan_transaction.outstanding_loan_balance_derived",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_loan_transaction.overpayment_portion_derived",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_loan_transaction.payment_detail_id",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_loan_transaction.reversal_external_id",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_loan_transaction.unrecognized_income_portion",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_loan_transaction_relation.to_loan_charge_id",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_client.rejectedon_date",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_client.rejectedon_userid",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_client.reopened_by_userid",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_client.reopened_on_date",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_savings_account.group_id",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_savings_account.gsim_id",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_savings_account.lockin_period_frequency",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_savings_account.max_allowed_lien_limit",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_savings_account.min_balance_for_interest_calculation",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_savings_account.min_required_balance",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_savings_account.overdraft_limit",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_savings_account.reason_for_block",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_savings_account.rejectedon_date",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_savings_account.rejectedon_userid",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_savings_account.start_interest_calculation_date",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_savings_account.tax_group_id",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_savings_account.withdrawnon_date",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_savings_account.withdrawnon_userid",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_savings_account_charge.amount_paid_derived",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_savings_account_charge.amount_waived_derived",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_savings_account_charge.amount_writtenoff_derived",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_savings_account_charge.calculation_on_amount",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_savings_account_charge.calculation_percentage",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_savings_account_charge.charge_due_date",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_savings_account_charge.charge_reset_date",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_savings_account_charge.fee_interval",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_savings_account_charge.fee_on_day",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_savings_account_charge.fee_on_month",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_savings_account_charge.inactivated_on_date",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_savings_account_transaction.created_on_utc",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_savings_account_transaction.is_loan_disbursement",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_savings_account_transaction.last_modified_by",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_savings_account_transaction.last_modified_on_utc",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_savings_account_transaction.original_transaction_id",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_savings_account_transaction.payment_detail_id",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_savings_account_transaction.reason_for_block",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_savings_account_transaction.release_id_of_hold_amount",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_savings_product.days_to_dormancy",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_savings_product.days_to_escheat",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_savings_product.days_to_inactive",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_savings_product.description",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_savings_product.is_dormancy_tracking_active",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_savings_product.lockin_period_frequency",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_savings_product.max_allowed_lien_limit",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_savings_product.min_balance_for_interest_calculation",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_savings_product.min_required_balance",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_savings_product.min_required_opening_balance",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_savings_product.overdraft_limit",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_savings_product.tax_group_id",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_loan.arrearstolerance_amount",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_loan.buy_down_fee_calculation_type",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_loan.buy_down_fee_income_type",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_loan.buy_down_fee_strategy",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_loan.capitalized_income_calculation_type",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_loan.capitalized_income_strategy",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_loan.capitalized_income_type",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_loan.currency_multiplesof",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_loan.days_in_year_custom_strategy",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_loan.disbursed_amount_percentage_for_down_payment",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_loan.grace_interest_free_periods",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_loan.grace_on_arrears_ageing",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_loan.grace_on_interest_periods",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_loan.grace_on_principal_periods",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_loan.recurring_moratorium_principal_periods",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_loan.total_charges_due_at_disbursement_derived",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_deposit_account_term_and_preclosure.in_multiples_of_deposit_term",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_deposit_account_term_and_preclosure.in_multiples_of_deposit_term_type_enum",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_deposit_account_term_and_preclosure.max_deposit_term_type_enum",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_deposit_account_term_and_preclosure.min_deposit_term_type_enum",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_deposit_product_term_and_preclosure.deposit_amount",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_deposit_product_term_and_preclosure.in_multiples_of_deposit_term",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_deposit_product_term_and_preclosure.in_multiples_of_deposit_term_type_enum",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_deposit_product_term_and_preclosure.max_deposit_amount",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_deposit_product_term_and_preclosure.min_deposit_amount",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_savings_account.currency_multiplesof",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_savings_account.interest_posted_till_date",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_savings_account.last_interest_calculation_date",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_savings_account.total_annual_fees_derived",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_savings_account.total_deposits_derived",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_savings_account.total_fees_charge_derived",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_savings_account.total_interest_earned_derived",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_savings_account.total_interest_posted_derived",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_savings_account.total_penalty_charge_derived",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_savings_account.total_withdrawal_fees_derived",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_savings_account.total_withdrawals_derived",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_savings_account.total_withhold_tax_derived",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ],
+   [
+    "m_savings_product.currency_multiplesof",
+    "null_rate=1 — 값 신호 없음(②④ 무력)"
    ]
   ],
   "W1_codedict_미확인값": [
