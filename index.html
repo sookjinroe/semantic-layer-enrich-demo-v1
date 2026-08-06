@@ -85,11 +85,20 @@ if (window.RENDER_DATASET === "fineract") {
 <script src="js/mapper-agent.js"></script>
 <script src="data/mapper-seeds-fineract.js"></script>
 <script src="data/mapper-snapshot-data-v0-fineract.js"></script>
+<script src="js/agent-pack.js"></script>
+<script src="js/prompt-pack-v1.js"></script>
+<!-- 팩은 fineract 전용 · 16.5MB라 필요할 때만 -->
+<script>
+if (window.RENDER_DATASET === "fineract") {
+  document.write('<script src="data/packs-fineract.js?v=202608061100"><\/script>');
+}
+</script>
 <script src="js/live-api.js"></script>
 
 <!-- UI (in-browser JSX) -->
 <script type="text/babel" src="js/render-screen.jsx"></script>
 <script type="text/babel" src="js/mapper-screen.jsx"></script>
+<script type="text/babel" src="js/pack-screen.jsx"></script>
 <script type="text/babel" src="js/explorer.jsx"></script>
 <script type="text/babel" src="js/intro.jsx"></script>
 <script type="text/babel" src="app.jsx"></script>

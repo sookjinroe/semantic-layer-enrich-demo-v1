@@ -124,6 +124,7 @@ function AppShell() {
     ["intro",    "소개"],
     ["agent_v3", "Render"],
     ["mapper",   "Mapper"],
+    ["pack",     "Render · 팩"],
     ["explorer", "데이터 · 코드 탐색"],
   ];
   return (
@@ -154,6 +155,7 @@ function AppShell() {
       {tab === "intro" && <window.RenderIntro />}
       <div style={{ display: tab === "agent_v3" ? "block" : "none" }}><window.RenderScreen /></div>
       <div style={{ display: tab === "mapper" ? "block" : "none" }}><window.MapperScreen /></div>
+      {tab === "pack" && <window.PackScreen />}
       {tab === "explorer" && <window.RenderExplorer />}
     </div>
   );
