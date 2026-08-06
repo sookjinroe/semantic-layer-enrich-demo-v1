@@ -90,7 +90,7 @@
  },
  "totals": {
   "major": 58,
-  "minor": 183
+  "minor": 194
  },
  "findings": {
   "I_후보채택": [
@@ -2133,6 +2133,52 @@
    [
     "m_savings_product.tax_group_id",
     "null_rate=1 — 값 신호 없음(②④ 무력)"
+   ]
+  ],
+  "W11_비운라벨_서술노출": [
+   [
+    "m_deposit_account_term_and_preclosure.transfer_interest_to_linked_account",
+    "codedict 비었는데 description에 라벨: \"0(비활성)\""
+   ],
+   [
+    "m_loan_charge.waived",
+    "codedict 비었는데 description에 라벨: \"0(미면제)\""
+   ],
+   [
+    "m_loan_recalculation_details.allow_compounding_on_eod",
+    "codedict 비었는데 description에 라벨: \"0(비활성)\""
+   ],
+   [
+    "m_loan_recalculation_details.compounding_frequency_interval",
+    "codedict 비었는데 description에 라벨: \"1(매일)\""
+   ],
+   [
+    "m_loan_repayment_schedule.is_additional",
+    "codedict 비었는데 description에 라벨: \"0(아니요)\""
+   ],
+   [
+    "m_loan_repayment_schedule.is_down_payment",
+    "codedict 비었는데 description에 라벨: \"0(아님)\""
+   ],
+   [
+    "m_loan_transaction.is_reversed",
+    "codedict 비었는데 description에 라벨: \"'0'이며\""
+   ],
+   [
+    "m_deposit_product_recurring_detail.is_mandatory",
+    "codedict 비었는데 description에 라벨: \"1(강제)\""
+   ],
+   [
+    "m_savings_account_charge.is_penalty",
+    "codedict 비었는데 description에 라벨: \"0(비부과)\""
+   ],
+   [
+    "m_savings_account_transaction.is_manual",
+    "codedict 비었는데 description에 라벨: \"1(수기)\""
+   ],
+   [
+    "m_savings_product.withhold_tax",
+    "codedict 비었는데 description에 라벨: \"1(적용)\""
    ]
   ],
   "W2_codedict_누락값": [

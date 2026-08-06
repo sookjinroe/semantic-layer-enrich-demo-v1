@@ -2097,7 +2097,7 @@ window.SIGNAL_STORE = {
         "definition": {
           "found": true,
           "type": "LegalForm",
-          "source": "corpus/fineract-core\\src\\main\\java\\org\\apache\\fineract\\portfolio\\client\\domain\\LegalForm.java",
+          "source": "corpus/fineract-core/src/main/java/org/apache/fineract/portfolio/client/domain/LegalForm.java",
           "matched_by": "field=legalForm 정확 일치",
           "values": [
             {
@@ -3267,7 +3267,7 @@ window.SIGNAL_STORE = {
         "definition": {
           "found": true,
           "type": "LoanStatus",
-          "source": "corpus/fineract-core\\src\\main\\java\\org\\apache\\fineract\\portfolio\\loanaccount\\domain\\LoanStatus.java",
+          "source": "corpus/fineract-core/src/main/java/org/apache/fineract/portfolio/loanaccount/domain/LoanStatus.java",
           "matched_by": "field=loanStatus 정확 일치",
           "values": [
             {
@@ -3712,7 +3712,7 @@ window.SIGNAL_STORE = {
         "definition": {
           "found": true,
           "type": "AccountType",
-          "source": "corpus/fineract-core\\src\\main\\java\\org\\apache\\fineract\\portfolio\\accountdetails\\domain\\AccountType.java",
+          "source": "corpus/fineract-core/src/main/java/org/apache/fineract/portfolio/accountdetails/domain/AccountType.java",
           "matched_by": "java_type=AccountType 정확 일치",
           "values": [
             {
@@ -4409,7 +4409,7 @@ window.SIGNAL_STORE = {
         "definition": {
           "found": true,
           "type": "PeriodFrequencyType",
-          "source": "corpus/fineract-core\\src\\main\\java\\org\\apache\\fineract\\portfolio\\common\\domain\\PeriodFrequencyType.java",
+          "source": "corpus/fineract-core/src/main/java/org/apache/fineract/portfolio/common/domain/PeriodFrequencyType.java",
           "matched_by": "java_type=PeriodFrequencyType 정확 일치",
           "values": [
             {
@@ -4549,7 +4549,7 @@ window.SIGNAL_STORE = {
         "definition": {
           "found": true,
           "type": "InterestMethod",
-          "source": "corpus/fineract-loan\\src\\main\\java\\org\\apache\\fineract\\portfolio\\loanproduct\\domain\\InterestMethod.java",
+          "source": "corpus/fineract-loan/src/main/java/org/apache/fineract/portfolio/loanproduct/domain/InterestMethod.java",
           "matched_by": "java_type=InterestMethod 정확 일치",
           "values": [
             {
@@ -4620,7 +4620,7 @@ window.SIGNAL_STORE = {
         "definition": {
           "found": true,
           "type": "InterestCalculationPeriodMethod",
-          "source": "corpus/fineract-loan\\src\\main\\java\\org\\apache\\fineract\\portfolio\\loanproduct\\domain\\InterestCalculationPeriodMethod.java",
+          "source": "corpus/fineract-loan/src/main/java/org/apache/fineract/portfolio/loanproduct/domain/InterestCalculationPeriodMethod.java",
           "matched_by": "java_type=InterestCalculationPeriodMethod 정확 일치",
           "values": [
             {
@@ -4830,7 +4830,7 @@ window.SIGNAL_STORE = {
         "definition": {
           "found": true,
           "type": "PeriodFrequencyType",
-          "source": "corpus/fineract-core\\src\\main\\java\\org\\apache\\fineract\\portfolio\\common\\domain\\PeriodFrequencyType.java",
+          "source": "corpus/fineract-core/src/main/java/org/apache/fineract/portfolio/common/domain/PeriodFrequencyType.java",
           "matched_by": "java_type=PeriodFrequencyType 정확 일치",
           "values": [
             {
@@ -5159,7 +5159,7 @@ window.SIGNAL_STORE = {
         "definition": {
           "found": true,
           "type": "AmortizationMethod",
-          "source": "corpus/fineract-loan\\src\\main\\java\\org\\apache\\fineract\\portfolio\\loanproduct\\domain\\AmortizationMethod.java",
+          "source": "corpus/fineract-loan/src/main/java/org/apache/fineract/portfolio/loanproduct/domain/AmortizationMethod.java",
           "matched_by": "java_type=AmortizationMethod 정확 일치",
           "values": [
             {
@@ -5318,7 +5318,7 @@ window.SIGNAL_STORE = {
         "definition": {
           "found": true,
           "type": "DaysInMonthType",
-          "source": "corpus/fineract-core\\src\\main\\java\\org\\apache\\fineract\\portfolio\\common\\domain\\DaysInMonthType.java",
+          "source": "corpus/fineract-core/src/main/java/org/apache/fineract/portfolio/common/domain/DaysInMonthType.java",
           "matched_by": "field=daysInMonthType 정확 일치",
           "values": [
             {
@@ -5383,7 +5383,7 @@ window.SIGNAL_STORE = {
         "definition": {
           "found": true,
           "type": "DaysInYearType",
-          "source": "corpus/fineract-core\\src\\main\\java\\org\\apache\\fineract\\portfolio\\common\\domain\\DaysInYearType.java",
+          "source": "corpus/fineract-core/src/main/java/org/apache/fineract/portfolio/common/domain/DaysInYearType.java",
           "matched_by": "field=daysInYearType 정확 일치",
           "values": [
             {
@@ -6283,7 +6283,7 @@ window.SIGNAL_STORE = {
         "definition": {
           "found": true,
           "type": "PeriodFrequencyType",
-          "source": "corpus/fineract-core\\src\\main\\java\\org\\apache\\fineract\\portfolio\\common\\domain\\PeriodFrequencyType.java",
+          "source": "corpus/fineract-core/src/main/java/org/apache/fineract/portfolio/common/domain/PeriodFrequencyType.java",
           "matched_by": "java_type=PeriodFrequencyType 정확 일치",
           "values": [
             {
@@ -6369,7 +6369,7 @@ window.SIGNAL_STORE = {
         "definition": {
           "found": true,
           "type": "LoanStatus",
-          "source": "corpus/fineract-core\\src\\main\\java\\org\\apache\\fineract\\portfolio\\loanaccount\\domain\\LoanStatus.java",
+          "source": "corpus/fineract-core/src/main/java/org/apache/fineract/portfolio/loanaccount/domain/LoanStatus.java",
           "matched_by": "java_type=LoanStatus 정확 일치",
           "values": [
             {
@@ -10496,7 +10496,7 @@ window.SIGNAL_STORE = {
         "definition": {
           "found": true,
           "type": "LoanSubStatus",
-          "source": "corpus/fineract-loan\\src\\main\\java\\org\\apache\\fineract\\portfolio\\loanaccount\\domain\\LoanSubStatus.java",
+          "source": "corpus/fineract-loan/src/main/java/org/apache/fineract/portfolio/loanaccount/domain/LoanSubStatus.java",
           "matched_by": "java_type=LoanSubStatus 정확 일치",
           "values": [
             {
@@ -11167,7 +11167,7 @@ window.SIGNAL_STORE = {
         "definition": {
           "found": true,
           "type": "RepaymentStartDateType",
-          "source": "corpus/fineract-loan\\src\\main\\java\\org\\apache\\fineract\\portfolio\\loanproduct\\domain\\RepaymentStartDateType.java",
+          "source": "corpus/fineract-loan/src/main/java/org/apache/fineract/portfolio/loanproduct/domain/RepaymentStartDateType.java",
           "matched_by": "java_type=RepaymentStartDateType 정확 일치",
           "values": [
             {
@@ -14782,7 +14782,7 @@ window.SIGNAL_STORE = {
         "definition": {
           "found": true,
           "type": "InterestRecalculationCompoundingMethod",
-          "source": "corpus/fineract-loan\\src\\main\\java\\org\\apache\\fineract\\portfolio\\loanproduct\\domain\\InterestRecalculationCompoundingMethod.java",
+          "source": "corpus/fineract-loan/src/main/java/org/apache/fineract/portfolio/loanproduct/domain/InterestRecalculationCompoundingMethod.java",
           "matched_by": "field=interestRecalculationCompoundingMethod 정확 일치",
           "values": [
             {
@@ -19056,7 +19056,7 @@ window.SIGNAL_STORE = {
         "definition": {
           "found": true,
           "type": "LoanTransactionType",
-          "source": "corpus/fineract-loan\\src\\main\\java\\org\\apache\\fineract\\portfolio\\loanaccount\\domain\\LoanTransactionType.java",
+          "source": "corpus/fineract-loan/src/main/java/org/apache/fineract/portfolio/loanaccount/domain/LoanTransactionType.java",
           "matched_by": "java_type=LoanTransactionType 정확 일치",
           "values": [
             {
@@ -20501,7 +20501,7 @@ window.SIGNAL_STORE = {
         "definition": {
           "found": true,
           "type": "LoanTransactionRelationTypeEnum",
-          "source": "corpus/fineract-loan\\src\\main\\java\\org\\apache\\fineract\\portfolio\\loanaccount\\domain\\LoanTransactionRelationTypeEnum.java",
+          "source": "corpus/fineract-loan/src/main/java/org/apache/fineract/portfolio/loanaccount/domain/LoanTransactionRelationTypeEnum.java",
           "matched_by": "java_type=LoanTransactionRelationTypeEnum 정확 일치",
           "values": [
             {
@@ -23102,7 +23102,7 @@ window.SIGNAL_STORE = {
         "definition": {
           "found": true,
           "type": "PreClosurePenalInterestOnType",
-          "source": "corpus/fineract-core\\src\\main\\java\\org\\apache\\fineract\\portfolio\\savings\\PreClosurePenalInterestOnType.java",
+          "source": "corpus/fineract-core/src/main/java/org/apache/fineract/portfolio/savings/PreClosurePenalInterestOnType.java",
           "matched_by": "field=preClosurePenalInterestOnType 정확 일치",
           "values": [
             {
@@ -24076,7 +24076,7 @@ window.SIGNAL_STORE = {
         "definition": {
           "found": true,
           "type": "PreClosurePenalInterestOnType",
-          "source": "corpus/fineract-core\\src\\main\\java\\org\\apache\\fineract\\portfolio\\savings\\PreClosurePenalInterestOnType.java",
+          "source": "corpus/fineract-core/src/main/java/org/apache/fineract/portfolio/savings/PreClosurePenalInterestOnType.java",
           "matched_by": "field=preClosurePenalInterestOnType 정확 일치",
           "values": [
             {
@@ -27367,7 +27367,7 @@ window.SIGNAL_STORE = {
         "definition": {
           "found": true,
           "type": "AccountType",
-          "source": "corpus/fineract-core\\src\\main\\java\\org\\apache\\fineract\\portfolio\\accountdetails\\domain\\AccountType.java",
+          "source": "corpus/fineract-core/src/main/java/org/apache/fineract/portfolio/accountdetails/domain/AccountType.java",
           "matched_by": "field=accountType 정확 일치",
           "values": [
             {

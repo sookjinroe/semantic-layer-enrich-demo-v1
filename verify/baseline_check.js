@@ -125,6 +125,14 @@ function check(snap, store) {
     } else if (cap === "dimension_categorical" && distinct.size && distinct.size <= 12) {
       add("W8_범주인데_codedict없음", cid, `distinct ${distinct.size}종인데 codedict 비어 있음`);
     }
+    // codedict를 비우면서 description에 그 라벨을 적으면 비운 것이 무의미해진다.
+    // NL은 슬롯을 읽지만 사람 검수자와 다른 소비자는 description을 읽는다.
+    // (2026-08-06 팩 E2E에서 관측: gender_cv_id가 codedict [] 인데 "15(남성)와 16(여성)")
+    if (!cd.length) {
+      const d = String(a.description || "");
+      const m = d.match(/\d+\s*\(\s*[가-힣]{1,10}\s*\)|'\d+'\s*(?:은|는|이|가)\s*[가-힣]/);
+      if (m) add("W11_비운라벨_서술노출", cid, `codedict 비었는데 description에 라벨: "${m[0]}"`);
+    }
 
     // ── capability / aggregation ──
     if (!cap) add("V5_capability_미채움", cid, "primary=None");

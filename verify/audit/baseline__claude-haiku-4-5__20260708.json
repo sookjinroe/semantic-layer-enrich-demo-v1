@@ -110,7 +110,7 @@
  },
  "totals": {
   "major": 35,
-  "minor": 223
+  "minor": 224
  },
  "findings": {
   "I_후보채택": [
@@ -2445,6 +2445,12 @@
    [
     "m_deposit_product_term_and_preclosure.in_multiples_of_deposit_term_type_enum",
     "[1, 2, 3, 4] (프로파일 비어 대조 불가)"
+   ]
+  ],
+  "W11_비운라벨_서술노출": [
+   [
+    "m_deposit_account_term_and_preclosure.min_deposit_term",
+    "codedict 비었는데 description에 라벨: \"2(월)\""
    ]
   ]
  }

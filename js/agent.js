@@ -36,12 +36,28 @@ function makeTools(store, corpus) {
     return cid;
   }
 
+  // ⑤-a 재료를 에이전틱 경로로도 흘린다 — B(신 재료 + 에이전틱) 측정을 위한 통로다.
+  // 팩 전환(C) 후에는 이 도구 자체가 사라지므로 이 확장도 함께 폐기된다.
+  // 프롬프트는 건드리지 않으므로 응답이 스스로 설명해야 한다.
   function peek_orm(cid, args) {
     const key = resolveCid(cid, args);
     const r = col(key);
     if (!r) return { error: "unknown column: " + key,
       note: "store 에 없는 컬럼(슬라이스 밖). 코드로 보려면 grep_code/read_file 을 써라." };
-    return r.orm && r.orm.present ? r.orm : { present: false, note: "orm 신호 없음(정보 부재)" };
+    const base = r.orm && r.orm.present ? { ...r.orm } : { present: false, note: "orm 신호 없음(정보 부재)" };
+    const e = r.enum || {};
+    const d = e.definition || {};
+    if (d.found) {
+      base.enum_definition = { type: d.type, source: d.source, values: d.values,
+        note: "코퍼스의 enum 선언. values[].key 는 i18n 메시지 키이고 사람이 읽는 라벨이 아니다." };
+    } else if (d.searched) {
+      base.enum_definition = { found: false, searched: d.searched,
+        note: "이 이름들로는 enum 선언을 못 찾았다. 다른 이름의 정의가 코드에 있을 수 있다." };
+    }
+    if ((e.candidates || []).length) {
+      base.enum_candidates = e.candidates.map((c) => ({ type: c.type, strength: c.strength, matched_by: c.matched_by }));
+    }
+    return base;
   }
   function peek_profile(cid, args) {
     const key = resolveCid(cid, args);
@@ -62,12 +78,28 @@ function makeTools(store, corpus) {
     }
     const groups = Object.entries(dump).map(([g, rows]) =>
       ({ group: g, row_count: Array.isArray(rows) ? rows.length : Object.keys(rows || {}).length }));
-    return {
-      column_linked: !!(r.reftable && r.reftable.present),
+    // ④ 링크 등급을 흘린다 (B 측정용 통로. C에서는 이 도구가 사라진다)
+    const rt = r.reftable || {};
+    const out = {
+      column_linked: !!rt.present,
       note: "이 컬럼→그룹 연결은 미선언. 그룹 목록을 보고 유망한 그룹을 {group:\"이름\"} 으로 다시 조회하라.",
       groups,
       dump: groups.length <= 3 ? dump : undefined,
     };
+    if (rt.note) {
+      out.link = null;
+      out.link_note = rt.note;
+    } else if (rt.link === "exact_name") {
+      out.link = "exact_name";
+      out.linked_group = rt.group;
+      out.rows = dump[rt.group];
+      out.link_note = "컬럼명과 그룹명이 정확히 일치한다. 다만 테이블 맥락이 다르면 다른 코드 체계일 수 있다.";
+    } else if (rt.link === "value_only") {
+      out.link = "value_only";
+      out.candidates = rt.candidates;
+      out.link_note = "실데이터 값집합이 이 그룹들에 들어맞는다. 값이 겹친다는 것만으로는 근거가 못 된다 — 연결로 확인하라.";
+    }
+    return out;
   }
 
   // 조망: 코퍼스의 구조를 본다. dir 프리픽스·pattern 부분일치 필터.
