@@ -23,7 +23,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -66,7 +67,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -111,7 +114,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -148,7 +153,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -190,7 +196,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -237,7 +244,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -270,7 +279,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -311,7 +321,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -352,7 +363,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -393,7 +405,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -440,7 +453,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -481,7 +495,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -522,7 +537,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -563,7 +579,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -604,7 +621,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -645,7 +663,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -682,7 +716,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -723,7 +758,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -766,7 +802,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -807,7 +845,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -860,7 +900,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -901,7 +943,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -956,7 +999,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -997,7 +1042,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -1032,7 +1078,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -1067,7 +1115,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -1106,7 +1156,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -1149,7 +1200,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -1188,7 +1241,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -1227,7 +1281,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -1266,7 +1322,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -1307,7 +1365,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -1350,7 +1409,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -1391,7 +1452,27 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "Customer Identifier",
+          "account_type_type_enum",
+          "accrual_accounts_for_loan_type_enum",
+          "calendar_type_enum",
+          "cash_account_for_shares_type_enum",
+          "cash_accounts_for_loan_type_enum",
+          "cash_accounts_for_savings_type_enum",
+          "entity_account_type_enum",
+          "glaccount_type_enum",
+          "loan_transaction_strategy_id",
+          "loan_transaction_type_enum",
+          "portfolio_account_type_enum",
+          "processing_result_enum",
+          "savings_transaction_type_enum",
+          "term_period_frequency_enum",
+          "transaction_type_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -1432,7 +1513,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -1476,7 +1558,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -1519,7 +1603,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -1562,7 +1648,31 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "Customer Identifier",
+          "account_type_type_enum",
+          "accrual_accounts_for_loan_type_enum",
+          "calendar_type_enum",
+          "cash_account_for_shares_type_enum",
+          "cash_accounts_for_loan_type_enum",
+          "cash_accounts_for_savings_type_enum",
+          "client_transaction_type_enum",
+          "entity_account_type_enum",
+          "glaccount_type_enum",
+          "journal_entry_type_type_enum",
+          "loan_transaction_strategy_id",
+          "loan_transaction_type_enum",
+          "loan_type_enum",
+          "portfolio_account_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "term_period_frequency_enum",
+          "transaction_type_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -1601,7 +1711,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -1636,7 +1747,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -1669,7 +1782,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -1706,7 +1820,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -1743,7 +1859,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -1780,7 +1898,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -1817,7 +1937,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -1856,7 +1978,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -1900,7 +2024,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -1941,7 +2067,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -1982,7 +2109,12 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "exact_name",
+        "group": "status_enum",
+        "candidates": [
+          "status_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -2019,7 +2151,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -2064,7 +2197,34 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "Customer Identifier",
+          "account_type_type_enum",
+          "accrual_accounts_for_loan_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "cash_account_for_shares_type_enum",
+          "cash_accounts_for_loan_type_enum",
+          "cash_accounts_for_savings_type_enum",
+          "client_transaction_type_enum",
+          "entity_account_type_enum",
+          "glaccount_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "journal_entry_type_type_enum",
+          "loan_transaction_strategy_id",
+          "loan_transaction_type_enum",
+          "loan_type_enum",
+          "portfolio_account_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "term_period_frequency_enum",
+          "transaction_type_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -2101,7 +2261,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -2142,7 +2304,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -2185,7 +2349,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -2222,7 +2388,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -2267,7 +2434,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -2312,7 +2480,18 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "accrual_accounts_for_loan_type_enum",
+          "calendar_type_enum",
+          "cash_accounts_for_loan_type_enum",
+          "entity_account_type_enum",
+          "loan_transaction_type_enum",
+          "savings_transaction_type_enum",
+          "transaction_type_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -2351,7 +2530,21 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -2390,7 +2583,12 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "exact_name",
+        "group": "loan_status_id",
+        "candidates": [
+          "loan_status_id"
+        ]
       },
       "profile": {
         "present": true,
@@ -2429,7 +2627,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -2466,7 +2680,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -2507,7 +2722,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -2550,7 +2766,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -2594,7 +2812,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -2629,7 +2849,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -2662,7 +2884,12 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "exact_name",
+        "group": "loan_type_enum",
+        "candidates": [
+          "loan_type_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -2701,7 +2928,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -2746,7 +2975,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -2781,7 +3012,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -2834,7 +3067,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -2879,7 +3114,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -2916,7 +3152,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -2953,7 +3190,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -2990,7 +3228,32 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "Customer Identifier",
+          "account_type_type_enum",
+          "accrual_accounts_for_loan_type_enum",
+          "calendar_type_enum",
+          "cash_account_for_shares_type_enum",
+          "cash_accounts_for_loan_type_enum",
+          "cash_accounts_for_savings_type_enum",
+          "client_transaction_type_enum",
+          "entity_account_type_enum",
+          "glaccount_type_enum",
+          "interest_period_frequency_enum",
+          "journal_entry_type_type_enum",
+          "loan_transaction_strategy_id",
+          "loan_transaction_type_enum",
+          "loan_type_enum",
+          "portfolio_account_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "term_period_frequency_enum",
+          "transaction_type_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -3027,7 +3290,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -3060,7 +3324,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -3102,7 +3367,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -3146,7 +3412,12 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "exact_name",
+        "group": "interest_period_frequency_enum",
+        "candidates": [
+          "interest_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -3183,7 +3454,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -3227,7 +3499,12 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "exact_name",
+        "group": "interest_method_enum",
+        "candidates": [
+          "interest_method_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -3266,7 +3543,12 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "exact_name",
+        "group": "interest_calculated_in_period_enum",
+        "candidates": [
+          "interest_calculated_in_period_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -3303,7 +3585,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -3340,7 +3638,34 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "Customer Identifier",
+          "account_type_type_enum",
+          "accrual_accounts_for_loan_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "cash_account_for_shares_type_enum",
+          "cash_accounts_for_loan_type_enum",
+          "cash_accounts_for_savings_type_enum",
+          "client_transaction_type_enum",
+          "entity_account_type_enum",
+          "glaccount_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "journal_entry_type_type_enum",
+          "loan_transaction_strategy_id",
+          "loan_transaction_type_enum",
+          "loan_type_enum",
+          "portfolio_account_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "term_period_frequency_enum",
+          "transaction_type_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -3379,7 +3704,12 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "exact_name",
+        "group": "repayment_period_frequency_enum",
+        "candidates": [
+          "repayment_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -3416,7 +3746,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -3467,7 +3798,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -3500,7 +3832,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -3533,7 +3866,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -3566,7 +3900,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -3601,7 +3936,12 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "exact_name",
+        "group": "amortization_method_enum",
+        "candidates": [
+          "amortization_method_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -3638,7 +3978,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -3671,7 +4012,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -3704,7 +4046,12 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "ClientTypeCategory"
+        ]
       },
       "profile": {
         "present": true,
@@ -3741,7 +4088,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -3778,7 +4126,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -3815,7 +4179,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -3852,7 +4232,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -3889,7 +4285,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -3922,7 +4319,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -3961,7 +4374,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -3994,7 +4408,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -4033,7 +4463,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -4068,7 +4499,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -4103,7 +4535,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -4136,7 +4569,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -4175,7 +4624,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -4210,7 +4660,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -4245,7 +4696,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -4278,7 +4730,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -4329,7 +4782,12 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "exact_name",
+        "group": "term_period_frequency_enum",
+        "candidates": [
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -4368,7 +4826,12 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "exact_name",
+        "group": "loan_status_id",
+        "candidates": [
+          "loan_status_id"
+        ]
       },
       "profile": {
         "present": true,
@@ -4417,7 +4880,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -4450,7 +4914,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -4491,7 +4956,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -4534,7 +5000,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -4575,7 +5043,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -4610,7 +5079,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -4643,7 +5114,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -4686,7 +5158,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -4727,7 +5201,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -4768,7 +5243,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -4811,7 +5287,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -4852,7 +5330,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -4895,7 +5374,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -4936,7 +5417,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -4989,7 +5471,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -5024,7 +5507,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -5057,7 +5542,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -5098,7 +5584,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -5139,7 +5626,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -5180,7 +5668,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -5221,7 +5710,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -5254,7 +5744,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -5301,7 +5792,14 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "accrual_accounts_for_loan_type_enum",
+          "loan_transaction_type_enum",
+          "transaction_type_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -5354,7 +5852,16 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "accrual_accounts_for_loan_type_enum",
+          "calendar_type_enum",
+          "loan_transaction_type_enum",
+          "savings_transaction_type_enum",
+          "transaction_type_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -5403,7 +5910,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -5440,7 +5963,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -5477,7 +6016,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -5514,7 +6069,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -5551,7 +6122,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -5588,7 +6175,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -5625,7 +6228,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -5662,7 +6281,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -5699,7 +6334,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -5736,7 +6387,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -5773,7 +6440,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -5810,7 +6493,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -5847,7 +6546,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -5884,7 +6599,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -5921,7 +6652,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -5954,7 +6686,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -5991,7 +6739,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -6028,7 +6792,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -6065,7 +6845,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -6102,7 +6898,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -6139,7 +6951,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -6176,7 +7004,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -6213,7 +7057,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -6250,7 +7110,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -6287,7 +7163,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -6324,7 +7216,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -6361,7 +7269,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -6398,7 +7322,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -6435,7 +7375,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -6472,7 +7428,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -6509,7 +7481,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -6546,7 +7534,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -6588,7 +7577,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -6630,7 +7620,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -6672,7 +7663,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -6705,7 +7697,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -6738,7 +7731,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -6771,7 +7765,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -6808,7 +7818,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -6845,7 +7856,21 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -6884,7 +7909,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -6917,7 +7943,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -6950,7 +7977,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -6987,7 +8030,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -7026,7 +8085,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -7065,7 +8126,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -7106,7 +8168,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -7143,7 +8221,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -7180,7 +8274,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -7213,7 +8308,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -7254,7 +8350,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -7293,7 +8405,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -7332,7 +8446,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -7375,7 +8490,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -7414,7 +8531,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -7451,7 +8584,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -7488,7 +8637,31 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "Customer Identifier",
+          "account_type_type_enum",
+          "accrual_accounts_for_loan_type_enum",
+          "calendar_type_enum",
+          "cash_account_for_shares_type_enum",
+          "cash_accounts_for_loan_type_enum",
+          "cash_accounts_for_savings_type_enum",
+          "client_transaction_type_enum",
+          "entity_account_type_enum",
+          "glaccount_type_enum",
+          "journal_entry_type_type_enum",
+          "loan_transaction_strategy_id",
+          "loan_transaction_type_enum",
+          "loan_type_enum",
+          "portfolio_account_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "term_period_frequency_enum",
+          "transaction_type_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -7527,7 +8700,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -7564,7 +8739,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -7601,7 +8778,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -7638,7 +8817,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -7675,7 +8856,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -7717,7 +8899,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -7759,7 +8942,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -7800,7 +8984,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -7844,7 +9029,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -7883,7 +9069,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -7925,7 +9112,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -7962,7 +9151,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -7999,7 +9190,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -8036,7 +9229,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -8075,7 +9270,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -8119,7 +9316,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -8156,7 +9355,14 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "accrual_accounts_for_loan_type_enum",
+          "loan_transaction_type_enum",
+          "transaction_type_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -8203,7 +9409,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -8244,7 +9451,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -8285,7 +9493,25 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "Customer Identifier",
+          "accrual_accounts_for_loan_type_enum",
+          "calendar_type_enum",
+          "cash_account_for_shares_type_enum",
+          "cash_accounts_for_loan_type_enum",
+          "cash_accounts_for_savings_type_enum",
+          "entity_account_type_enum",
+          "glaccount_type_enum",
+          "loan_transaction_strategy_id",
+          "loan_transaction_type_enum",
+          "portfolio_account_type_enum",
+          "processing_result_enum",
+          "savings_transaction_type_enum",
+          "transaction_type_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -8328,7 +9554,21 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -8367,7 +9607,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -8409,7 +9650,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -8451,7 +9693,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -8493,7 +9736,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -8535,7 +9779,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -8568,7 +9813,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -8601,7 +9847,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -8634,7 +9881,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -8676,7 +9924,21 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -8715,7 +9977,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -8752,7 +10030,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -8789,7 +10083,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -8826,7 +10121,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -8882,7 +10178,34 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "Customer Identifier",
+          "account_type_type_enum",
+          "accrual_accounts_for_loan_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "cash_account_for_shares_type_enum",
+          "cash_accounts_for_loan_type_enum",
+          "cash_accounts_for_savings_type_enum",
+          "client_transaction_type_enum",
+          "entity_account_type_enum",
+          "glaccount_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "journal_entry_type_type_enum",
+          "loan_transaction_strategy_id",
+          "loan_transaction_type_enum",
+          "loan_type_enum",
+          "portfolio_account_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "term_period_frequency_enum",
+          "transaction_type_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -8919,7 +10242,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -8962,7 +10286,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -9006,7 +10332,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -9048,7 +10376,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -9090,7 +10419,13 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "accrual_accounts_for_loan_type_enum",
+          "transaction_type_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -9147,7 +10482,27 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "Customer Identifier",
+          "account_type_type_enum",
+          "accrual_accounts_for_loan_type_enum",
+          "calendar_type_enum",
+          "cash_account_for_shares_type_enum",
+          "cash_accounts_for_loan_type_enum",
+          "cash_accounts_for_savings_type_enum",
+          "entity_account_type_enum",
+          "glaccount_type_enum",
+          "loan_transaction_strategy_id",
+          "loan_transaction_type_enum",
+          "portfolio_account_type_enum",
+          "processing_result_enum",
+          "savings_transaction_type_enum",
+          "term_period_frequency_enum",
+          "transaction_type_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -9190,7 +10545,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -9239,7 +10596,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -9296,7 +10655,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -9335,7 +10710,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -9394,7 +10771,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -9436,7 +10815,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -9477,7 +10857,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -9518,7 +10899,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -9560,7 +10942,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -9602,7 +10985,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -9641,7 +11040,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -9685,7 +11086,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -9727,7 +11130,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -9769,7 +11173,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -9802,7 +11207,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -9835,7 +11241,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -9868,7 +11275,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -9905,7 +11328,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -9947,7 +11371,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -9984,7 +11424,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -10023,7 +11479,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -10065,7 +11523,17 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "calendar_type_enum",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "savings_transaction_type_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -10108,7 +11576,25 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "Customer Identifier",
+          "accrual_accounts_for_loan_type_enum",
+          "calendar_type_enum",
+          "cash_account_for_shares_type_enum",
+          "cash_accounts_for_loan_type_enum",
+          "cash_accounts_for_savings_type_enum",
+          "entity_account_type_enum",
+          "glaccount_type_enum",
+          "loan_transaction_strategy_id",
+          "loan_transaction_type_enum",
+          "portfolio_account_type_enum",
+          "processing_result_enum",
+          "savings_transaction_type_enum",
+          "transaction_type_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -10151,7 +11637,25 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "Customer Identifier",
+          "accrual_accounts_for_loan_type_enum",
+          "calendar_type_enum",
+          "cash_account_for_shares_type_enum",
+          "cash_accounts_for_loan_type_enum",
+          "cash_accounts_for_savings_type_enum",
+          "entity_account_type_enum",
+          "glaccount_type_enum",
+          "loan_transaction_strategy_id",
+          "loan_transaction_type_enum",
+          "portfolio_account_type_enum",
+          "processing_result_enum",
+          "savings_transaction_type_enum",
+          "transaction_type_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -10192,7 +11696,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -10233,7 +11738,25 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "Customer Identifier",
+          "accrual_accounts_for_loan_type_enum",
+          "calendar_type_enum",
+          "cash_account_for_shares_type_enum",
+          "cash_accounts_for_loan_type_enum",
+          "cash_accounts_for_savings_type_enum",
+          "entity_account_type_enum",
+          "glaccount_type_enum",
+          "loan_transaction_strategy_id",
+          "loan_transaction_type_enum",
+          "portfolio_account_type_enum",
+          "processing_result_enum",
+          "savings_transaction_type_enum",
+          "transaction_type_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -10276,7 +11799,16 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "accrual_accounts_for_loan_type_enum",
+          "calendar_type_enum",
+          "loan_transaction_type_enum",
+          "savings_transaction_type_enum",
+          "transaction_type_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -10325,7 +11857,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -10358,7 +11891,25 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "Customer Identifier",
+          "accrual_accounts_for_loan_type_enum",
+          "calendar_type_enum",
+          "cash_account_for_shares_type_enum",
+          "cash_accounts_for_loan_type_enum",
+          "cash_accounts_for_savings_type_enum",
+          "entity_account_type_enum",
+          "glaccount_type_enum",
+          "loan_transaction_strategy_id",
+          "loan_transaction_type_enum",
+          "portfolio_account_type_enum",
+          "processing_result_enum",
+          "savings_transaction_type_enum",
+          "transaction_type_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -10401,7 +11952,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -10442,7 +11994,25 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "Customer Identifier",
+          "accrual_accounts_for_loan_type_enum",
+          "calendar_type_enum",
+          "cash_account_for_shares_type_enum",
+          "cash_accounts_for_loan_type_enum",
+          "cash_accounts_for_savings_type_enum",
+          "entity_account_type_enum",
+          "glaccount_type_enum",
+          "loan_transaction_strategy_id",
+          "loan_transaction_type_enum",
+          "portfolio_account_type_enum",
+          "processing_result_enum",
+          "savings_transaction_type_enum",
+          "transaction_type_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -10485,7 +12055,16 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "accrual_accounts_for_loan_type_enum",
+          "calendar_type_enum",
+          "loan_transaction_type_enum",
+          "savings_transaction_type_enum",
+          "transaction_type_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -10534,7 +12113,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -10567,7 +12147,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -10604,7 +12200,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -10641,7 +12253,21 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -10682,7 +12308,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -10741,7 +12369,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -10790,7 +12420,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -10831,7 +12462,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -10887,7 +12519,27 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "Customer Identifier",
+          "account_type_type_enum",
+          "accrual_accounts_for_loan_type_enum",
+          "calendar_type_enum",
+          "cash_account_for_shares_type_enum",
+          "cash_accounts_for_loan_type_enum",
+          "cash_accounts_for_savings_type_enum",
+          "entity_account_type_enum",
+          "glaccount_type_enum",
+          "loan_transaction_strategy_id",
+          "loan_transaction_type_enum",
+          "portfolio_account_type_enum",
+          "processing_result_enum",
+          "savings_transaction_type_enum",
+          "term_period_frequency_enum",
+          "transaction_type_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -10928,7 +12580,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -10969,7 +12622,27 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "Customer Identifier",
+          "account_type_type_enum",
+          "accrual_accounts_for_loan_type_enum",
+          "calendar_type_enum",
+          "cash_account_for_shares_type_enum",
+          "cash_accounts_for_loan_type_enum",
+          "cash_accounts_for_savings_type_enum",
+          "entity_account_type_enum",
+          "glaccount_type_enum",
+          "loan_transaction_strategy_id",
+          "loan_transaction_type_enum",
+          "portfolio_account_type_enum",
+          "processing_result_enum",
+          "savings_transaction_type_enum",
+          "term_period_frequency_enum",
+          "transaction_type_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -11010,7 +12683,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -11053,7 +12727,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -11106,7 +12782,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -11143,7 +12821,21 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "accrual_accounts_for_loan_type_enum",
+          "calendar_type_enum",
+          "cash_accounts_for_loan_type_enum",
+          "cash_accounts_for_savings_type_enum",
+          "entity_account_type_enum",
+          "glaccount_type_enum",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "savings_transaction_type_enum",
+          "transaction_type_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -11190,7 +12882,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -11232,7 +12926,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -11274,7 +12969,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -11315,7 +13011,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -11356,7 +13053,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -11398,7 +13096,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -11440,7 +13139,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -11473,7 +13173,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -11515,7 +13216,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -11557,7 +13259,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -11590,7 +13293,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -11623,7 +13327,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -11656,7 +13361,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -11689,7 +13395,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -11731,7 +13438,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -11764,7 +13472,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -11797,7 +13506,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -11830,7 +13540,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -11863,7 +13574,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -11905,7 +13617,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -11938,7 +13651,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -11971,7 +13685,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -12004,7 +13719,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -12037,7 +13753,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -12070,7 +13787,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -12103,7 +13821,21 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -12142,7 +13874,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -12183,7 +13916,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -12220,7 +13969,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -12257,7 +14022,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -12290,7 +14056,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -12323,7 +14090,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -12360,7 +14143,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -12401,7 +14186,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -12444,7 +14231,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -12486,7 +14275,16 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "accrual_accounts_for_loan_type_enum",
+          "calendar_type_enum",
+          "loan_transaction_type_enum",
+          "savings_transaction_type_enum",
+          "transaction_type_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -12531,7 +14329,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -12572,7 +14371,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -12614,7 +14414,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -12647,7 +14448,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -12684,7 +14501,13 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "financial_activity_type_enum",
+          "loan_status_id"
+        ]
       },
       "profile": {
         "present": true,
@@ -12725,7 +14548,34 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "Customer Identifier",
+          "account_type_type_enum",
+          "accrual_accounts_for_loan_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "cash_account_for_shares_type_enum",
+          "cash_accounts_for_loan_type_enum",
+          "cash_accounts_for_savings_type_enum",
+          "client_transaction_type_enum",
+          "entity_account_type_enum",
+          "glaccount_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "journal_entry_type_type_enum",
+          "loan_transaction_strategy_id",
+          "loan_transaction_type_enum",
+          "loan_type_enum",
+          "portfolio_account_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "term_period_frequency_enum",
+          "transaction_type_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -12764,7 +14614,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -12797,7 +14649,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -12838,7 +14692,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -12879,7 +14735,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -12920,7 +14778,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -12963,7 +14823,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -13007,7 +14869,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -13046,7 +14910,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -13079,7 +14945,12 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "exact_name",
+        "group": "transaction_type_enum",
+        "candidates": [
+          "transaction_type_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -13126,7 +14997,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -13167,7 +15039,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -13208,7 +15081,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -13250,7 +15124,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -13292,7 +15167,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -13334,7 +15210,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -13371,7 +15263,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -13408,7 +15316,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -13441,7 +15350,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -13474,7 +15384,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -13511,7 +15437,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -13552,7 +15479,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -13585,7 +15513,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -13640,7 +15569,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -13673,7 +15603,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -13710,7 +15656,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -13743,7 +15690,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -13780,7 +15729,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -13819,7 +15770,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -13863,7 +15816,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -13907,7 +15862,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -13942,7 +15899,25 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "Customer Identifier",
+          "accrual_accounts_for_loan_type_enum",
+          "calendar_type_enum",
+          "cash_account_for_shares_type_enum",
+          "cash_accounts_for_loan_type_enum",
+          "cash_accounts_for_savings_type_enum",
+          "entity_account_type_enum",
+          "glaccount_type_enum",
+          "loan_transaction_strategy_id",
+          "loan_transaction_type_enum",
+          "portfolio_account_type_enum",
+          "processing_result_enum",
+          "savings_transaction_type_enum",
+          "transaction_type_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -13985,7 +15960,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -14022,7 +15999,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -14059,7 +16038,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -14096,7 +16077,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -14135,7 +16118,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -14177,7 +16162,27 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "Customer Identifier",
+          "account_type_type_enum",
+          "accrual_accounts_for_loan_type_enum",
+          "calendar_type_enum",
+          "cash_account_for_shares_type_enum",
+          "cash_accounts_for_loan_type_enum",
+          "cash_accounts_for_savings_type_enum",
+          "entity_account_type_enum",
+          "glaccount_type_enum",
+          "loan_transaction_strategy_id",
+          "loan_transaction_type_enum",
+          "portfolio_account_type_enum",
+          "processing_result_enum",
+          "savings_transaction_type_enum",
+          "term_period_frequency_enum",
+          "transaction_type_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -14218,7 +16223,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -14259,7 +16265,13 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "accrual_accounts_for_loan_type_enum",
+          "transaction_type_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -14314,7 +16326,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -14351,7 +16365,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -14392,7 +16408,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -14429,7 +16447,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -14472,7 +16492,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -14529,7 +16551,13 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "financial_activity_type_enum",
+          "loan_status_id"
+        ]
       },
       "profile": {
         "present": true,
@@ -14570,7 +16598,14 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "accrual_accounts_for_loan_type_enum",
+          "loan_transaction_type_enum",
+          "transaction_type_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -14621,7 +16656,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -14677,7 +16713,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -14712,7 +16749,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -14751,7 +16790,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -14784,7 +16824,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -14843,7 +16884,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -14880,7 +16923,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -14915,7 +16959,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -14948,7 +16994,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -14983,7 +17030,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -15018,7 +17067,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -15065,7 +17116,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -15112,7 +17164,12 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "exact_name",
+        "group": "transaction_type_enum",
+        "candidates": [
+          "transaction_type_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -15151,7 +17208,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -15196,7 +17254,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -15233,7 +17307,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -15270,7 +17345,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -15307,7 +17384,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -15344,7 +17423,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -15381,7 +17462,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -15418,7 +17501,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -15460,7 +17544,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -15502,7 +17587,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -15535,7 +17621,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -15576,7 +17663,12 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "transaction_type_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -15619,7 +17711,27 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "Customer Identifier",
+          "account_type_type_enum",
+          "accrual_accounts_for_loan_type_enum",
+          "calendar_type_enum",
+          "cash_account_for_shares_type_enum",
+          "cash_accounts_for_loan_type_enum",
+          "cash_accounts_for_savings_type_enum",
+          "entity_account_type_enum",
+          "glaccount_type_enum",
+          "loan_transaction_strategy_id",
+          "loan_transaction_type_enum",
+          "portfolio_account_type_enum",
+          "processing_result_enum",
+          "savings_transaction_type_enum",
+          "term_period_frequency_enum",
+          "transaction_type_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -15660,7 +17772,13 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "financial_activity_type_enum",
+          "loan_status_id"
+        ]
       },
       "profile": {
         "present": true,
@@ -15701,7 +17819,34 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "Customer Identifier",
+          "account_type_type_enum",
+          "accrual_accounts_for_loan_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "cash_account_for_shares_type_enum",
+          "cash_accounts_for_loan_type_enum",
+          "cash_accounts_for_savings_type_enum",
+          "client_transaction_type_enum",
+          "entity_account_type_enum",
+          "glaccount_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "journal_entry_type_type_enum",
+          "loan_transaction_strategy_id",
+          "loan_transaction_type_enum",
+          "loan_type_enum",
+          "portfolio_account_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "term_period_frequency_enum",
+          "transaction_type_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -15738,7 +17883,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -15780,7 +17926,34 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "Customer Identifier",
+          "account_type_type_enum",
+          "accrual_accounts_for_loan_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "cash_account_for_shares_type_enum",
+          "cash_accounts_for_loan_type_enum",
+          "cash_accounts_for_savings_type_enum",
+          "client_transaction_type_enum",
+          "entity_account_type_enum",
+          "glaccount_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "journal_entry_type_type_enum",
+          "loan_transaction_strategy_id",
+          "loan_transaction_type_enum",
+          "loan_type_enum",
+          "portfolio_account_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "term_period_frequency_enum",
+          "transaction_type_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -15817,7 +17990,19 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "GuarantorRelationship",
+          "accrual_accounts_for_loan_type_enum",
+          "calendar_type_enum",
+          "cash_accounts_for_loan_type_enum",
+          "entity_account_type_enum",
+          "loan_transaction_type_enum",
+          "savings_transaction_type_enum",
+          "transaction_type_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -15854,7 +18039,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -15891,7 +18077,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -15924,7 +18111,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -15957,7 +18145,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -15990,7 +18179,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -16025,7 +18215,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -16067,7 +18259,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -16104,7 +18312,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -16137,7 +18346,34 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "Customer Identifier",
+          "account_type_type_enum",
+          "accrual_accounts_for_loan_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "cash_account_for_shares_type_enum",
+          "cash_accounts_for_loan_type_enum",
+          "cash_accounts_for_savings_type_enum",
+          "client_transaction_type_enum",
+          "entity_account_type_enum",
+          "glaccount_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "journal_entry_type_type_enum",
+          "loan_transaction_strategy_id",
+          "loan_transaction_type_enum",
+          "loan_type_enum",
+          "portfolio_account_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "term_period_frequency_enum",
+          "transaction_type_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -16174,7 +18410,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -16211,7 +18463,34 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "Customer Identifier",
+          "account_type_type_enum",
+          "accrual_accounts_for_loan_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "cash_account_for_shares_type_enum",
+          "cash_accounts_for_loan_type_enum",
+          "cash_accounts_for_savings_type_enum",
+          "client_transaction_type_enum",
+          "entity_account_type_enum",
+          "glaccount_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "journal_entry_type_type_enum",
+          "loan_transaction_strategy_id",
+          "loan_transaction_type_enum",
+          "loan_type_enum",
+          "portfolio_account_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "term_period_frequency_enum",
+          "transaction_type_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -16250,7 +18529,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -16287,7 +18568,34 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "Customer Identifier",
+          "account_type_type_enum",
+          "accrual_accounts_for_loan_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "cash_account_for_shares_type_enum",
+          "cash_accounts_for_loan_type_enum",
+          "cash_accounts_for_savings_type_enum",
+          "client_transaction_type_enum",
+          "entity_account_type_enum",
+          "glaccount_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "journal_entry_type_type_enum",
+          "loan_transaction_strategy_id",
+          "loan_transaction_type_enum",
+          "loan_type_enum",
+          "portfolio_account_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "term_period_frequency_enum",
+          "transaction_type_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -16324,7 +18632,34 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "Customer Identifier",
+          "account_type_type_enum",
+          "accrual_accounts_for_loan_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "cash_account_for_shares_type_enum",
+          "cash_accounts_for_loan_type_enum",
+          "cash_accounts_for_savings_type_enum",
+          "client_transaction_type_enum",
+          "entity_account_type_enum",
+          "glaccount_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "journal_entry_type_type_enum",
+          "loan_transaction_strategy_id",
+          "loan_transaction_type_enum",
+          "loan_type_enum",
+          "portfolio_account_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "term_period_frequency_enum",
+          "transaction_type_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -16361,7 +18696,34 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "Customer Identifier",
+          "account_type_type_enum",
+          "accrual_accounts_for_loan_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "cash_account_for_shares_type_enum",
+          "cash_accounts_for_loan_type_enum",
+          "cash_accounts_for_savings_type_enum",
+          "client_transaction_type_enum",
+          "entity_account_type_enum",
+          "glaccount_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "journal_entry_type_type_enum",
+          "loan_transaction_strategy_id",
+          "loan_transaction_type_enum",
+          "loan_type_enum",
+          "portfolio_account_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "term_period_frequency_enum",
+          "transaction_type_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -16398,7 +18760,12 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "ClientTypeCategory"
+        ]
       },
       "profile": {
         "present": true,
@@ -16435,7 +18802,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -16472,7 +18840,34 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "Customer Identifier",
+          "account_type_type_enum",
+          "accrual_accounts_for_loan_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "cash_account_for_shares_type_enum",
+          "cash_accounts_for_loan_type_enum",
+          "cash_accounts_for_savings_type_enum",
+          "client_transaction_type_enum",
+          "entity_account_type_enum",
+          "glaccount_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "journal_entry_type_type_enum",
+          "loan_transaction_strategy_id",
+          "loan_transaction_type_enum",
+          "loan_type_enum",
+          "portfolio_account_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "term_period_frequency_enum",
+          "transaction_type_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -16509,7 +18904,34 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "Customer Identifier",
+          "account_type_type_enum",
+          "accrual_accounts_for_loan_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "cash_account_for_shares_type_enum",
+          "cash_accounts_for_loan_type_enum",
+          "cash_accounts_for_savings_type_enum",
+          "client_transaction_type_enum",
+          "entity_account_type_enum",
+          "glaccount_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "journal_entry_type_type_enum",
+          "loan_transaction_strategy_id",
+          "loan_transaction_type_enum",
+          "loan_type_enum",
+          "portfolio_account_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "term_period_frequency_enum",
+          "transaction_type_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -16546,7 +18968,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -16579,7 +19002,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -16614,7 +19038,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -16653,7 +19079,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -16686,7 +19113,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -16719,7 +19147,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -16752,7 +19181,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -16793,7 +19223,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -16834,7 +19265,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -16867,7 +19299,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -16904,7 +19337,32 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "Customer Identifier",
+          "account_type_type_enum",
+          "accrual_accounts_for_loan_type_enum",
+          "calendar_type_enum",
+          "cash_account_for_shares_type_enum",
+          "cash_accounts_for_loan_type_enum",
+          "cash_accounts_for_savings_type_enum",
+          "client_transaction_type_enum",
+          "entity_account_type_enum",
+          "glaccount_type_enum",
+          "interest_period_frequency_enum",
+          "journal_entry_type_type_enum",
+          "loan_transaction_strategy_id",
+          "loan_transaction_type_enum",
+          "loan_type_enum",
+          "portfolio_account_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "term_period_frequency_enum",
+          "transaction_type_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -16941,7 +19399,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -16974,7 +19433,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -17015,7 +19475,25 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "Customer Identifier",
+          "accrual_accounts_for_loan_type_enum",
+          "calendar_type_enum",
+          "cash_account_for_shares_type_enum",
+          "cash_accounts_for_loan_type_enum",
+          "cash_accounts_for_savings_type_enum",
+          "entity_account_type_enum",
+          "glaccount_type_enum",
+          "loan_transaction_strategy_id",
+          "loan_transaction_type_enum",
+          "portfolio_account_type_enum",
+          "processing_result_enum",
+          "savings_transaction_type_enum",
+          "transaction_type_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -17052,7 +19530,25 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "Customer Identifier",
+          "accrual_accounts_for_loan_type_enum",
+          "calendar_type_enum",
+          "cash_account_for_shares_type_enum",
+          "cash_accounts_for_loan_type_enum",
+          "cash_accounts_for_savings_type_enum",
+          "entity_account_type_enum",
+          "glaccount_type_enum",
+          "loan_transaction_strategy_id",
+          "loan_transaction_type_enum",
+          "portfolio_account_type_enum",
+          "processing_result_enum",
+          "savings_transaction_type_enum",
+          "transaction_type_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -17089,7 +19585,34 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "Customer Identifier",
+          "account_type_type_enum",
+          "accrual_accounts_for_loan_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "cash_account_for_shares_type_enum",
+          "cash_accounts_for_loan_type_enum",
+          "cash_accounts_for_savings_type_enum",
+          "client_transaction_type_enum",
+          "entity_account_type_enum",
+          "glaccount_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "journal_entry_type_type_enum",
+          "loan_transaction_strategy_id",
+          "loan_transaction_type_enum",
+          "loan_type_enum",
+          "portfolio_account_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "term_period_frequency_enum",
+          "transaction_type_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -17126,7 +19649,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -17163,7 +19687,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -17196,7 +19721,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -17229,7 +19755,32 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "Customer Identifier",
+          "account_type_type_enum",
+          "accrual_accounts_for_loan_type_enum",
+          "calendar_type_enum",
+          "cash_account_for_shares_type_enum",
+          "cash_accounts_for_loan_type_enum",
+          "cash_accounts_for_savings_type_enum",
+          "client_transaction_type_enum",
+          "entity_account_type_enum",
+          "glaccount_type_enum",
+          "interest_period_frequency_enum",
+          "journal_entry_type_type_enum",
+          "loan_transaction_strategy_id",
+          "loan_transaction_type_enum",
+          "loan_type_enum",
+          "portfolio_account_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "term_period_frequency_enum",
+          "transaction_type_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -17266,7 +19817,34 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "Customer Identifier",
+          "account_type_type_enum",
+          "accrual_accounts_for_loan_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "cash_account_for_shares_type_enum",
+          "cash_accounts_for_loan_type_enum",
+          "cash_accounts_for_savings_type_enum",
+          "client_transaction_type_enum",
+          "entity_account_type_enum",
+          "glaccount_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "journal_entry_type_type_enum",
+          "loan_transaction_strategy_id",
+          "loan_transaction_type_enum",
+          "loan_type_enum",
+          "portfolio_account_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "term_period_frequency_enum",
+          "transaction_type_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -17303,7 +19881,34 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "Customer Identifier",
+          "account_type_type_enum",
+          "accrual_accounts_for_loan_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "cash_account_for_shares_type_enum",
+          "cash_accounts_for_loan_type_enum",
+          "cash_accounts_for_savings_type_enum",
+          "client_transaction_type_enum",
+          "entity_account_type_enum",
+          "glaccount_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "journal_entry_type_type_enum",
+          "loan_transaction_strategy_id",
+          "loan_transaction_type_enum",
+          "loan_type_enum",
+          "portfolio_account_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "term_period_frequency_enum",
+          "transaction_type_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -17340,7 +19945,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -17377,7 +19998,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -17410,7 +20032,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -17447,7 +20085,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -17484,7 +20138,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -17521,7 +20191,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -17554,7 +20225,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -17591,7 +20278,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -17624,7 +20312,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -17657,7 +20346,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -17696,7 +20401,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -17729,7 +20436,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -17762,7 +20470,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -17795,7 +20504,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -17828,7 +20538,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -17863,7 +20574,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -17900,7 +20613,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -17945,7 +20659,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -17990,7 +20705,15 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "accrual_accounts_for_loan_type_enum",
+          "loan_transaction_type_enum",
+          "savings_transaction_type_enum",
+          "transaction_type_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -18033,7 +20756,21 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -18072,7 +20809,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -18111,7 +20849,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -18148,7 +20902,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -18189,7 +20944,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -18232,7 +20988,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -18276,7 +21034,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -18311,7 +21071,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -18346,7 +21108,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -18389,7 +21153,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -18440,7 +21206,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -18489,7 +21256,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -18526,7 +21309,34 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "Customer Identifier",
+          "account_type_type_enum",
+          "accrual_accounts_for_loan_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "cash_account_for_shares_type_enum",
+          "cash_accounts_for_loan_type_enum",
+          "cash_accounts_for_savings_type_enum",
+          "client_transaction_type_enum",
+          "entity_account_type_enum",
+          "glaccount_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "journal_entry_type_type_enum",
+          "loan_transaction_strategy_id",
+          "loan_transaction_type_enum",
+          "loan_type_enum",
+          "portfolio_account_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "term_period_frequency_enum",
+          "transaction_type_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -18563,7 +21373,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -18606,7 +21417,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -18647,7 +21460,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -18682,7 +21496,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -18715,7 +21531,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -18750,7 +21567,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -18783,7 +21602,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -18826,7 +21646,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -18867,7 +21689,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -18910,7 +21733,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -18951,7 +21776,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -19012,7 +21838,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -19053,7 +21881,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -19086,7 +21915,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -19123,7 +21953,32 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "Customer Identifier",
+          "account_type_type_enum",
+          "accrual_accounts_for_loan_type_enum",
+          "calendar_type_enum",
+          "cash_account_for_shares_type_enum",
+          "cash_accounts_for_loan_type_enum",
+          "cash_accounts_for_savings_type_enum",
+          "client_transaction_type_enum",
+          "entity_account_type_enum",
+          "glaccount_type_enum",
+          "interest_period_frequency_enum",
+          "journal_entry_type_type_enum",
+          "loan_transaction_strategy_id",
+          "loan_transaction_type_enum",
+          "loan_type_enum",
+          "portfolio_account_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "term_period_frequency_enum",
+          "transaction_type_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -19160,7 +22015,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -19193,7 +22049,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -19234,7 +22091,25 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "Customer Identifier",
+          "accrual_accounts_for_loan_type_enum",
+          "calendar_type_enum",
+          "cash_account_for_shares_type_enum",
+          "cash_accounts_for_loan_type_enum",
+          "cash_accounts_for_savings_type_enum",
+          "entity_account_type_enum",
+          "glaccount_type_enum",
+          "loan_transaction_strategy_id",
+          "loan_transaction_type_enum",
+          "portfolio_account_type_enum",
+          "processing_result_enum",
+          "savings_transaction_type_enum",
+          "transaction_type_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -19271,7 +22146,25 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "Customer Identifier",
+          "accrual_accounts_for_loan_type_enum",
+          "calendar_type_enum",
+          "cash_account_for_shares_type_enum",
+          "cash_accounts_for_loan_type_enum",
+          "cash_accounts_for_savings_type_enum",
+          "entity_account_type_enum",
+          "glaccount_type_enum",
+          "loan_transaction_strategy_id",
+          "loan_transaction_type_enum",
+          "portfolio_account_type_enum",
+          "processing_result_enum",
+          "savings_transaction_type_enum",
+          "transaction_type_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -19308,7 +22201,34 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "Customer Identifier",
+          "account_type_type_enum",
+          "accrual_accounts_for_loan_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "cash_account_for_shares_type_enum",
+          "cash_accounts_for_loan_type_enum",
+          "cash_accounts_for_savings_type_enum",
+          "client_transaction_type_enum",
+          "entity_account_type_enum",
+          "glaccount_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "journal_entry_type_type_enum",
+          "loan_transaction_strategy_id",
+          "loan_transaction_type_enum",
+          "loan_type_enum",
+          "portfolio_account_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "term_period_frequency_enum",
+          "transaction_type_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -19345,7 +22265,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -19382,7 +22303,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -19419,7 +22356,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -19452,7 +22390,27 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "Customer Identifier",
+          "account_type_type_enum",
+          "accrual_accounts_for_loan_type_enum",
+          "calendar_type_enum",
+          "cash_account_for_shares_type_enum",
+          "cash_accounts_for_loan_type_enum",
+          "cash_accounts_for_savings_type_enum",
+          "entity_account_type_enum",
+          "glaccount_type_enum",
+          "loan_transaction_strategy_id",
+          "loan_transaction_type_enum",
+          "portfolio_account_type_enum",
+          "processing_result_enum",
+          "savings_transaction_type_enum",
+          "term_period_frequency_enum",
+          "transaction_type_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -19493,7 +22451,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -19534,7 +22493,34 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "Customer Identifier",
+          "account_type_type_enum",
+          "accrual_accounts_for_loan_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "cash_account_for_shares_type_enum",
+          "cash_accounts_for_loan_type_enum",
+          "cash_accounts_for_savings_type_enum",
+          "client_transaction_type_enum",
+          "entity_account_type_enum",
+          "glaccount_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "journal_entry_type_type_enum",
+          "loan_transaction_strategy_id",
+          "loan_transaction_type_enum",
+          "loan_type_enum",
+          "portfolio_account_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "term_period_frequency_enum",
+          "transaction_type_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -19571,7 +22557,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -19608,7 +22610,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -19641,7 +22644,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -19678,7 +22697,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -19715,7 +22750,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -19752,7 +22803,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -19785,7 +22837,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -19822,7 +22890,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -19855,7 +22924,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -19918,7 +22988,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -19951,7 +23022,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -19984,7 +23056,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -20017,7 +23090,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -20050,7 +23124,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -20083,7 +23158,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -20116,7 +23192,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -20149,7 +23226,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -20182,7 +23260,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -20215,7 +23294,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -20252,7 +23347,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -20289,7 +23400,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -20322,7 +23434,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -20355,7 +23468,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -20388,7 +23502,13 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "financial_activity_type_enum",
+          "loan_status_id"
+        ]
       },
       "profile": {
         "present": true,
@@ -20429,7 +23549,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -20462,7 +23583,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -20501,7 +23638,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -20534,7 +23673,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -20567,7 +23707,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -20604,7 +23746,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -20641,7 +23785,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -20678,7 +23824,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -20717,7 +23865,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -20761,7 +23911,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -20798,7 +23950,14 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "loan_transaction_type_enum",
+          "savings_transaction_type_enum",
+          "transaction_type_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -20843,7 +24002,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -20876,7 +24036,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -20909,7 +24070,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -20942,7 +24104,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -20975,7 +24138,21 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "accrual_accounts_for_loan_type_enum",
+          "calendar_type_enum",
+          "cash_accounts_for_loan_type_enum",
+          "cash_accounts_for_savings_type_enum",
+          "entity_account_type_enum",
+          "glaccount_type_enum",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "savings_transaction_type_enum",
+          "transaction_type_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -21016,7 +24193,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -21053,7 +24246,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -21086,7 +24280,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -21119,7 +24314,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -21152,7 +24348,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -21194,7 +24391,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -21227,7 +24425,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -21260,7 +24459,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -21293,7 +24493,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -21335,7 +24536,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -21372,7 +24589,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -21409,7 +24642,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -21446,7 +24695,34 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "Customer Identifier",
+          "account_type_type_enum",
+          "accrual_accounts_for_loan_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "cash_account_for_shares_type_enum",
+          "cash_accounts_for_loan_type_enum",
+          "cash_accounts_for_savings_type_enum",
+          "client_transaction_type_enum",
+          "entity_account_type_enum",
+          "glaccount_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "journal_entry_type_type_enum",
+          "loan_transaction_strategy_id",
+          "loan_transaction_type_enum",
+          "loan_type_enum",
+          "portfolio_account_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "term_period_frequency_enum",
+          "transaction_type_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -21483,7 +24759,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -21516,7 +24793,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -21553,7 +24832,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -21590,7 +24871,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -21627,7 +24910,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -21666,7 +24951,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -21719,7 +25006,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -21770,7 +25059,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -21823,7 +25113,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -21867,7 +25159,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -21906,7 +25200,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -21939,7 +25235,12 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "exact_name",
+        "group": "transaction_type_enum",
+        "candidates": [
+          "transaction_type_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -21982,7 +25283,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -22023,7 +25325,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -22065,7 +25368,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -22102,7 +25421,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -22139,7 +25474,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -22176,7 +25527,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -22217,7 +25569,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -22254,7 +25622,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -22291,7 +25675,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -22328,7 +25713,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -22369,7 +25755,34 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "Customer Identifier",
+          "account_type_type_enum",
+          "accrual_accounts_for_loan_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "cash_account_for_shares_type_enum",
+          "cash_accounts_for_loan_type_enum",
+          "cash_accounts_for_savings_type_enum",
+          "client_transaction_type_enum",
+          "entity_account_type_enum",
+          "glaccount_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "journal_entry_type_type_enum",
+          "loan_transaction_strategy_id",
+          "loan_transaction_type_enum",
+          "loan_type_enum",
+          "portfolio_account_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "term_period_frequency_enum",
+          "transaction_type_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -22406,7 +25819,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -22439,7 +25853,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -22472,7 +25887,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -22505,7 +25921,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -22542,7 +25974,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -22575,7 +26008,23 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": true,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
       },
       "profile": {
         "present": true,
@@ -22612,7 +26061,8 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null
       },
       "profile": {
         "present": true,
@@ -22653,7 +26103,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -22686,7 +26138,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,
@@ -22719,7 +26173,9 @@ window.SIGNAL_STORE = {
         "deprecated": false
       },
       "reftable": {
-        "present": false
+        "present": false,
+        "link": null,
+        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
       },
       "profile": {
         "present": true,

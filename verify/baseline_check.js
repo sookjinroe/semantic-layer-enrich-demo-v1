@@ -42,22 +42,14 @@ function loadStore() {
   return g.window.SIGNAL_STORE;
 }
 
-// reftable 그룹 확정 규칙 — 이름 토큰 일치 ∧ 값집합 포함 ∧ 값 3종 이상.
-// 값 1~2종에서는 우연 일치가 대량 발생하므로(코드성 컬럼 104개가 1~2종) 가드가 필수다.
-const norm = (s) => String(s).toLowerCase().replace(/[^a-z0-9]/g, "");
-const strip = (n) => norm(n).replace(/(cvid|id|enum|type|code|status)$/, "");
-function linkGroup(col, dump) {
-  const p = col.profile;
-  if (!p || !p.present || !(p.distinct_sample || []).length) return null;
-  const vals = p.distinct_sample.map(String);
-  if (vals.length < 3) return null;
-  const cands = Object.entries(dump)
-    .filter(([, rows]) => vals.every((v) => rows[v] !== undefined))
-    .map(([g]) => g);
-  const base = strip(col.schema.name);
-  if (base.length <= 2) return null;
-  const named = cands.filter((g) => norm(g).includes(base) || base.includes(norm(g).replace(/enum$/, "")));
-  return named.length === 1 ? named[0] : null;
+// 컬럼→reftable 그룹 링크는 **번들이 계산해 담아준다** (cbse의 build_render_bundle.py:
+// build_reftable_link). 여기서 다시 계산하지 않는다 — Python/JS 두 곳에 같은 규칙을
+// 복제하면 갈라지고, 규칙을 고칠 때 번들 재생성 한 번으로 양쪽이 동기화되지 않는다.
+//   reftable: {present, link: "exact_name"|"value_only"|null, group, candidates, note}
+// 부수 효과 — "팩이 준 후보를 에이전트가 실제로 채택했는가"를 여기서 직접 잴 수 있다.
+function linkOf(col) {
+  const r = (col && col.reftable) || {};
+  return r.link ? r : null;
 }
 
 function check(snap, store) {
@@ -91,7 +83,17 @@ function check(snap, store) {
     // ── codedict ──
     if (cd.length) {
       withCd++;
-      const g = linkGroup(col, dump);
+      const lk = linkOf(col);
+      // exact_name이면 그 그룹, value_only면 후보 중 에이전트 codedict를 전부 담는 그룹.
+      // 후자가 있으면 '후보를 채택했다'로 본다 — ④의 효과 측정 축이다.
+      let g = null;
+      if (lk && lk.link === "exact_name") g = lk.group;
+      else if (lk && lk.link === "value_only") {
+        const vals = cd.map((e) => String(e.value));
+        g = (lk.candidates || []).find((c) => vals.every((v) => (dump[c] || {})[v] !== undefined)) || null;
+        if (g) add("I_후보채택", cid, `value_only 후보 ${lk.candidates.length}개 중 '${g}' 채택`);
+        else add("W10_후보_미채택", cid, `후보 ${(lk.candidates || []).length}개 중 어느 정의와도 불일치`);
+      }
       if (g) linked[cid] = g;
       const rows = g ? dump[g] : null;
       const ghost = [], byRef = [];
@@ -155,6 +157,10 @@ console.log(`\n스냅샷 : ${src}`);
 console.log(`모델   : ${snap.model || "?"} · prompt ${snap.prompt_id || "?"} · ${snap.created || ""}`);
 console.log(`컬럼   : ${n} · codedict 보유 ${withCd} · reftable 그룹 확정 ${Object.keys(linked).length}`);
 console.log(`         값 신호 보유 ${bucket.valued} · 전량 NULL ${bucket.null_only} (②④ 무력 — 효과 측정 시 분리)`);
+{ const t = {}; for (const c of Object.values(store.columns)) {
+    const r = c.reftable || {}; const k = r.link || (r.note ? "FK·감사 제외" : "값없음/미매칭");
+    t[k] = (t[k] || 0) + 1; }
+  console.log(`         번들 링크 등급: ` + Object.entries(t).map(([k, v]) => `${k} ${v}`).join(" · ")); }
 console.log(`\n── major (소비 시 오답 유발) ── 합계 ${sum(MAJOR)}`);
 for (const k of MAJOR.sort()) console.log(`  ${k.padEnd(28)} ${String(F[k].length).padStart(4)}`);
 console.log(`\n── minor ── 합계 ${sum(MINOR)}`);
