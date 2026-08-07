@@ -86,7 +86,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -144,7 +145,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -313,7 +315,9 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "codevalue_fk",
+        "candidates": [],
+        "note": "코드값 FK — 고정된 코드 그룹을 참조하나, 어느 그룹인지 실데이터로 좁혀지지 않았다(값이 없거나 여러 그룹에 걸린다)."
       },
       "enum": {
         "definition": {
@@ -1013,8 +1017,13 @@ window.SIGNAL_STORE = {
       },
       "reftable": {
         "present": false,
-        "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "link": "codevalue_ids",
+        "kind": "codevalue_fk",
+        "group": "Gender",
+        "candidates": [
+          "Gender"
+        ],
+        "note": "코드값 FK — 고정된 코드 그룹을 참조한다. 실데이터가 이 그룹의 코드값 번호와 통째로 맞아떨어진다(번호는 그룹을 가로질러 유일하다)."
       },
       "enum": {
         "definition": {
@@ -1068,7 +1077,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -1133,8 +1143,13 @@ window.SIGNAL_STORE = {
       },
       "reftable": {
         "present": false,
-        "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "link": "codevalue_ids",
+        "kind": "codevalue_fk",
+        "group": "ClientClosureReason",
+        "candidates": [
+          "ClientClosureReason"
+        ],
+        "note": "코드값 FK — 고정된 코드 그룹을 참조한다. 실데이터가 이 그룹의 코드값 번호와 통째로 맞아떨어진다(번호는 그룹을 가로질러 유일하다)."
       },
       "enum": {
         "definition": {
@@ -1254,8 +1269,13 @@ window.SIGNAL_STORE = {
       },
       "reftable": {
         "present": false,
-        "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "link": "codevalue_ids",
+        "kind": "codevalue_fk",
+        "group": "ClientRejectReason",
+        "candidates": [
+          "ClientRejectReason"
+        ],
+        "note": "코드값 FK — 고정된 코드 그룹을 참조한다. 실데이터가 이 그룹의 코드값 번호와 통째로 맞아떨어진다(번호는 그룹을 가로질러 유일하다)."
       },
       "enum": {
         "definition": {
@@ -1356,7 +1376,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -1403,8 +1424,13 @@ window.SIGNAL_STORE = {
       },
       "reftable": {
         "present": false,
-        "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "link": "codevalue_ids",
+        "kind": "codevalue_fk",
+        "group": "ClientWithdrawReason",
+        "candidates": [
+          "ClientWithdrawReason"
+        ],
+        "note": "코드값 FK — 고정된 코드 그룹을 참조한다. 실데이터가 이 그룹의 코드값 번호와 통째로 맞아떨어진다(번호는 그룹을 가로질러 유일하다)."
       },
       "enum": {
         "definition": {
@@ -1511,7 +1537,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -1614,7 +1641,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -1666,7 +1694,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -1775,7 +1804,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -1956,8 +1986,13 @@ window.SIGNAL_STORE = {
       },
       "reftable": {
         "present": false,
-        "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "link": "codevalue_ids",
+        "kind": "codevalue_fk",
+        "group": "ClientTypeCategory",
+        "candidates": [
+          "ClientTypeCategory"
+        ],
+        "note": "코드값 FK — 고정된 코드 그룹을 참조한다. 실데이터가 이 그룹의 코드값 번호와 통째로 맞아떨어진다(번호는 그룹을 가로질러 유일하다)."
       },
       "enum": {
         "definition": {
@@ -2012,8 +2047,13 @@ window.SIGNAL_STORE = {
       },
       "reftable": {
         "present": false,
-        "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "link": "codevalue_ids",
+        "kind": "codevalue_fk",
+        "group": "ClientClassification",
+        "candidates": [
+          "ClientClassification"
+        ],
+        "note": "코드값 FK — 고정된 코드 그룹을 참조한다. 실데이터가 이 그룹의 코드값 번호와 통째로 맞아떨어진다(번호는 그룹을 가로질러 유일하다)."
       },
       "enum": {
         "definition": {
@@ -2201,7 +2241,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -2296,7 +2337,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -2346,7 +2388,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -2396,7 +2439,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -2446,7 +2490,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -2498,7 +2543,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -2554,8 +2600,13 @@ window.SIGNAL_STORE = {
       },
       "reftable": {
         "present": false,
-        "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "link": "codevalue_ids",
+        "kind": "codevalue_fk",
+        "group": "Customer Identifier",
+        "candidates": [
+          "Customer Identifier"
+        ],
+        "note": "코드값 FK — 고정된 코드 그룹을 참조한다. 실데이터가 이 그룹의 코드값 번호와 통째로 맞아떨어진다(번호는 그룹을 가로질러 유일하다)."
       },
       "enum": {
         "definition": {
@@ -2853,7 +2904,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -2907,7 +2959,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -2963,7 +3016,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -3552,7 +3606,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -3609,7 +3664,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -3657,7 +3713,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -3789,7 +3846,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -3853,7 +3911,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -3901,7 +3960,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -3966,8 +4026,13 @@ window.SIGNAL_STORE = {
       },
       "reftable": {
         "present": false,
-        "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "link": "codevalue_ids",
+        "kind": "codevalue_fk",
+        "group": "LoanPurpose",
+        "candidates": [
+          "LoanPurpose"
+        ],
+        "note": "코드값 FK — 고정된 코드 그룹을 참조한다. 실데이터가 이 그룹의 코드값 번호와 통째로 맞아떨어진다(번호는 그룹을 가로질러 유일하다)."
       },
       "enum": {
         "definition": {
@@ -6639,7 +6704,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -6740,7 +6806,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -6841,7 +6908,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -7003,7 +7071,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -7112,7 +7181,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -7278,7 +7348,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -10438,8 +10509,13 @@ window.SIGNAL_STORE = {
       },
       "reftable": {
         "present": false,
-        "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "link": "codevalue_ids",
+        "kind": "codevalue_fk",
+        "group": "LoanWriteOffReason",
+        "candidates": [
+          "LoanWriteOffReason"
+        ],
+        "note": "코드값 FK — 고정된 코드 그룹을 참조한다. 실데이터가 이 그룹의 코드값 번호와 통째로 맞아떨어진다(번호는 그룹을 가로질러 유일하다)."
       },
       "enum": {
         "definition": {
@@ -10851,8 +10927,13 @@ window.SIGNAL_STORE = {
       },
       "reftable": {
         "present": false,
-        "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "link": "codevalue_ids",
+        "kind": "codevalue_fk",
+        "group": "LoanChargeOffReason",
+        "candidates": [
+          "LoanChargeOffReason"
+        ],
+        "note": "코드값 FK — 고정된 코드 그룹을 참조한다. 실데이터가 이 그룹의 코드값 번호와 통째로 맞아떨어진다(번호는 그룹을 가로질러 유일하다)."
       },
       "enum": {
         "definition": {
@@ -10959,7 +11040,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -11229,7 +11311,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -11279,7 +11362,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -11329,7 +11413,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -11379,7 +11464,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -11757,7 +11843,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -11807,7 +11894,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -11857,7 +11945,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -11907,7 +11996,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -11959,7 +12049,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -12016,7 +12107,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -13223,7 +13315,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -13291,7 +13384,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -13548,7 +13642,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -13621,7 +13716,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -13757,7 +13853,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -13829,7 +13926,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -14164,7 +14262,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -14221,7 +14320,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -14713,7 +14813,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -15739,7 +15840,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -15811,7 +15913,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -16246,7 +16349,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -16312,7 +16416,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -16434,7 +16539,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -18047,7 +18153,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -18101,7 +18208,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -18157,7 +18265,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -18628,7 +18737,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -18674,7 +18784,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -18728,7 +18839,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -18782,7 +18894,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -18836,7 +18949,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -18892,7 +19006,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -18949,7 +19064,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -19001,7 +19117,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -20215,7 +20332,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -20265,7 +20383,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -20317,7 +20436,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -20374,7 +20494,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -20431,7 +20552,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -20582,7 +20704,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -20632,7 +20755,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -20682,7 +20806,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -20732,7 +20857,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -20784,7 +20910,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -21047,7 +21174,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -21097,7 +21225,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -21151,7 +21280,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -21201,7 +21331,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -21257,7 +21388,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -21568,8 +21700,13 @@ window.SIGNAL_STORE = {
       },
       "reftable": {
         "present": false,
-        "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "link": "codevalue_ids",
+        "kind": "codevalue_fk",
+        "group": "LoanRescheduleReason",
+        "candidates": [
+          "LoanRescheduleReason"
+        ],
+        "note": "코드값 FK — 고정된 코드 그룹을 참조한다. 실데이터가 이 그룹의 코드값 번호와 통째로 맞아떨어진다(번호는 그룹을 가로질러 유일하다)."
       },
       "enum": {
         "definition": {
@@ -21737,7 +21874,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -21834,7 +21972,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -21927,7 +22066,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -21975,7 +22115,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -22341,7 +22482,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -22391,7 +22533,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -22441,7 +22584,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -22491,7 +22635,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -23453,7 +23598,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -23839,7 +23985,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -24480,7 +24627,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -26179,7 +26327,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -26407,7 +26556,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -26932,7 +27082,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -26989,7 +27140,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -27037,7 +27189,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -27085,7 +27238,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -27141,7 +27295,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -27497,7 +27652,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -27598,7 +27754,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -27691,7 +27848,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -27792,7 +27950,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -27901,7 +28060,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -28028,7 +28188,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -30279,7 +30440,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -30370,7 +30532,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -30420,7 +30583,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -30470,7 +30634,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -30520,7 +30685,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -30572,7 +30738,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -30635,7 +30802,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -31760,7 +31928,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -31810,7 +31979,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -31860,7 +32030,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -31910,7 +32081,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -31962,7 +32134,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -32034,7 +32207,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -32163,7 +32337,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -32226,7 +32401,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -32278,7 +32454,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -33401,7 +33578,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -33447,7 +33625,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
@@ -33493,7 +33672,8 @@ window.SIGNAL_STORE = {
       "reftable": {
         "present": false,
         "link": null,
-        "note": "FK·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 변함)"
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
       },
       "enum": {
         "definition": {
