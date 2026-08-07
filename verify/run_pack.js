@@ -22,10 +22,22 @@ const KEY = env.match(/LLM_API_KEY\s*=\s*(\S+)/)[1];
 const BASE = (env.match(/LLM_BASE_URL\s*=\s*(\S+)/) || [, "http://172.21.135.113:4000/v1"])[1];
 
 global.window = {};
-new Function("window", fs.readFileSync(path.join(ROOT, "data/packs-fineract.js"), "utf8"))(global.window);
+new Function("window", fs.readFileSync(path.join(ROOT, arg("packs", "data/packs-fineract.js")), "utf8"))(global.window);
 const PACKS = global.window.RENDER_PACKS;
 const Agent = require(path.join(ROOT, "js/agent-pack.js"));
-const SYSTEM = require(path.join(ROOT, "js/prompt-pack-v1.js")).PACK;
+const PROMPT = arg("prompt", "v2");           // v1 은 C 실행 재현용으로 남겨둔다
+const SYSTEM = require(path.join(ROOT, `js/prompt-pack-${PROMPT}.js`)).PACK;
+
+// Qwen 산출에 한자가 섞인다 — 584 실측에서 25건이었다("연名义 금리", "미放款 상태",
+// "금액(金钱)"). 프롬프트에 "한국어로 쓴다"가 이미 있는데도 새므로 규약으로는 못 막는다.
+// 한글은 U+AC00~D7AF 로 별개 블록이고 코드 식별자는 라틴 문자이므로, 한중일 통합한자가
+// 산출 문장에 있으면 예외 없이 오염이다. 값싸게 한 번 더 부른다.
+const CJK = /[一-鿿㐀-䶿]/;
+function hasCJK(a) {
+  return !!a && [a.description, a.review_note, a.thinking].some((s) => CJK.test(String(s || "")));
+}
+const RETRY_NUDGE = "\n\n[재확인] 직전 답에 한국어가 아닌 한자가 섞였다. " +
+  "description·review_note·thinking 을 순 한국어로만 다시 쓴다. 한자·중국어 낱말을 쓰지 않는다.";
 
 let calls = 0, inTok = 0, outTok = 0, trunc = 0;
 async function callModel({ system, user }) {
@@ -51,16 +63,23 @@ async function callModel({ system, user }) {
 (async () => {
   let cids = Object.keys(PACKS);
   if (LIMIT) cids = cids.slice(0, LIMIT);
-  console.log(`model ${MODEL} · 컬럼 ${cids.length} · 동시 ${CONC}`);
+  console.log(`model ${MODEL} · prompt ${PROMPT} · 컬럼 ${cids.length} · 동시 ${CONC}`);
   const results = {};
-  let done = 0, failed = 0, perr = 0;
+  let done = 0, failed = 0, perr = 0, cjkRetry = 0, cjkLeft = 0;
   const t0 = Date.now();
   const queue = cids.slice();
   async function worker() {
     while (queue.length) {
       const cid = queue.shift();
       try {
-        const out = await Agent.run(cid, { packs: PACKS, callModel, system: SYSTEM, onStep: () => {} });
+        let out = await Agent.run(cid, { packs: PACKS, callModel, system: SYSTEM, onStep: () => {} });
+        if (hasCJK(out.answer)) {
+          cjkRetry++;
+          const retry = await Agent.run(cid, { packs: PACKS, callModel,
+            system: SYSTEM + RETRY_NUDGE, onStep: () => {} });
+          if (retry.answer && !hasCJK(retry.answer)) out = retry;
+          else cjkLeft++;
+        }
         if (out.error) perr++;
         results[cid] = { trace: out.trace, answer: out.answer };
       } catch (e) {
@@ -74,12 +93,13 @@ async function callModel({ system, user }) {
   await Promise.all(Array.from({ length: CONC }, worker));
 
   const snap = { version: 1, kind: "render", mode: "v3", model: MODEL,
-    prompt_id: "pack_v1", created: new Date().toISOString(), results };
+    prompt_id: "pack_" + PROMPT, created: new Date().toISOString(), results };
   if (OUT) {
     fs.writeFileSync(path.join(ROOT, OUT), JSON.stringify(snap));
     console.log(`\n저장: ${OUT} (${(fs.statSync(path.join(ROOT, OUT)).size / 1048576).toFixed(1)}MB)`);
   }
   const answered = Object.values(results).filter((r) => r.answer).length;
   console.log(`\n완료 ${done} · 답변 ${answered} · 실패 ${failed} · parse_error ${perr} · ${((Date.now() - t0) / 1000 / 60).toFixed(1)}분`);
+  console.log(`한자 혼입 재호출 ${cjkRetry} (재호출 후에도 남음 ${cjkLeft})`);
   console.log(`모델 호출 ${calls} (컬럼당 ${(calls / done).toFixed(2)}) · in ${inTok.toLocaleString()} / out ${outTok.toLocaleString()} tok · 잘림 ${trunc}`);
 })().catch((e) => { console.error("FATAL:", e.message); process.exitCode = 1; });

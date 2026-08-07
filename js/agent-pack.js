@@ -65,6 +65,30 @@
     return s;
   }
 
+  // 584 실측(2026-08-06)에서, JSON 은 멀쩡히 파싱됐는데 **키 이름이 어긋난** 12건이
+  // 나왔다: "Codedict" 11건(첫 글자 대문자) · "gregation" 1건(ag 가 잘림).
+  // 소비 코드는 answer.codedict 를 읽으므로 이 11건은 값을 채우고도 빈 것으로 보인다.
+  // 파싱 실패가 아니라 조용한 유실이라 더 위험하다 — 마지막에 키를 제자리로 돌린다.
+  const SLOTS = ["description", "capability", "codedict", "format", "aggregation",
+                 "confidence", "review_note", "needs_review", "thinking"];
+  function normalizeKeys(obj) {
+    if (!obj || typeof obj !== "object" || Array.isArray(obj)) return obj;
+    const out = {};
+    for (const [k, v] of Object.entries(obj)) {
+      if (SLOTS.includes(k)) { out[k] = v; continue; }
+      const lower = k.toLowerCase().replace(/[^a-z_]/g, "");
+      // 대소문자만 다른 경우 → 그대로 이동. 잘린 경우 → 접미사가 유일하게 맞는 슬롯으로.
+      let hit = SLOTS.find((s) => s === lower);
+      if (!hit && lower.length >= 4) {
+        const tail = SLOTS.filter((s) => s.endsWith(lower));
+        if (tail.length === 1) hit = tail[0];
+      }
+      if (hit && !(hit in out)) out[hit] = v;
+      else out[k] = v;                      // 못 가르면 원래 이름으로 남긴다
+    }
+    return out;
+  }
+
   function balanced(t) {
     const s = t.indexOf("{"); if (s < 0) return null;
     let d = 0, inStr = false, esc = false;
@@ -92,11 +116,11 @@
       ["shape+newline", repairRawNewlines(shape)],
     ];
     for (const [via, s] of cands) {
-      try { return { ok: true, value: JSON.parse(s), via }; } catch (e) {}
+      try { return { ok: true, value: normalizeKeys(JSON.parse(s)), via }; } catch (e) {}
     }
     for (const [, s] of cands.slice(1)) {
       const b = balanced(s);
-      if (b) return { ok: true, value: b, via: "balanced" };
+      if (b) return { ok: true, value: normalizeKeys(b), via: "balanced" };
     }
     return { ok: false, raw: t };
   }
