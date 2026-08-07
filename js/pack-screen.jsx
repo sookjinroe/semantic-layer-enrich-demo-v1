@@ -89,7 +89,7 @@
       const t0 = performance.now();
       try {
         const out = await window.RenderAgentPack.run(cid, {
-          packs: PACKS, system: window.RenderPromptPackV1.PACK,
+          packs: PACKS, system: (window.RenderPromptPackV2 || window.RenderPromptPackV1).PACK,
           callModel: (args) => window.RenderAPI.callModel(args, { onRetry: (a) => setNote(`재시도 ${a}회…`) }),
           onStep: () => {},
         });

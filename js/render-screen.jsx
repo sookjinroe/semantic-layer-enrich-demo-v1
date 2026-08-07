@@ -532,6 +532,7 @@ function AnswerCard({ a }) {
     categorical_dimension: "var(--accent)",  // 구 표기
     time_dimension:        "var(--med)",     // 구 표기
     measure:               "var(--high)",
+    attribute:             "var(--lin)",       // 팩 v2 에서 추가 — 표시·검색용 자유 텍스트
   };
   const capColor = (cap.primary && CAP_COLOR[cap.primary]) || "var(--dim)";
   const ADD_LABEL = { yes: "additive", semi: "semi-additive", no: "non-additive" };
