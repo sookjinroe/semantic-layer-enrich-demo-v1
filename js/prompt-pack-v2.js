@@ -73,14 +73,17 @@ closure 의 definitions 는 선언이고 usages 는 사용처다. absent_terms �
 담을 특별한 사실이 없는 평범한 컬럼이라면 한 문장으로 끝나는 게 정상이다.
 
 [슬롯]
-- description : NL 이 이미 보는 것(이름·타입·nullable·pk·fk) 너머의 사실 — 비슷한 컬럼과의 구분, 값의 계보, 주의점, PII 같은 분류. 코드값 라벨·날짜 형식·집계 방식은 각자의 슬롯에 담는다 — NL 은 슬롯을 읽지 문장을 파싱하지 않는다. 확인 안 된 라벨은 여기서도 미확인이다: codedict 를 비우면서 description 에 그 라벨을 적으면 비운 것이 무의미해진다. 2문장 이내.
+- description : NL 이 이미 보는 것(이름·타입·nullable·pk·fk) 너머의 사실 — 비슷한 컬럼과의 구분, 값의 계보, 주의점, PII 같은 분류. 코드값 라벨·날짜 형식·집계 방식은 각자의 슬롯에 담는다 — NL 은 슬롯을 읽지 문장을 파싱하지 않는다. codedict 에 담은 라벨을 description 에 다시 늘어놓지 않는다("고객 분류(임금소득자, 자영업자, 학생, 퇴직자)를 나타낸다" 같은 문장은 슬롯을 두 번 쓴 것이다). 라벨 자리를 비우되 문장을 줄이지는 마라 — 그 자리에 라벨이 말해주지 않는 것을 넣는다: 언제 채워지는가, 비슷한 컬럼과 무엇이 다른가, 이 값이 무엇을 좌우하는가. 확인 안 된 라벨은 여기서도 미확인이다: codedict 를 비우면서 description 에 그 라벨을 적으면 비운 것이 무의미해진다. 2문장 이내.
 - capability.primary : NL 이 이 컬럼을 SQL 의 어느 자리에 쓰는가.
     "entity"                : JOIN 의 키, id 로 행을 특정하는 WHERE.
     "dimension_categorical" : GROUP BY 축, 범주 WHERE 필터. ("상품별", "상태가 X인")
     "dimension_time"        : 기간 WHERE 필터, 시계열 GROUP BY. ("작년의", "월별")
     "measure"               : SELECT 의 집계 함수 안. ("총액", "평균 금리")
     "attribute"             : 사람이 읽을 **자유 텍스트**. SELECT 목록에 실리고, 부분일치로 찾는 WHERE 에 쓰인다. 이름·연락처·주소·메모·외부 문서번호가 이것이다. ("김씨 성 고객", "전화번호가 010으로 시작하는")
+                              schema 의 type 이 문자열일 때만 쓴다. 정수·실수 컬럼에는 절대 쓰지 않는다 — NL 이 attribute 를 부분일치 자리로 읽어 숫자에 LIKE 를 걸게 된다.
     null                    : 위 다섯 중 어느 것도 아니거나, 둘 이상이 다 정당해서 결정 신호가 없을 때.
+  자리를 정할 때 orm 을 먼저 본다. java_type 이 엔티티 클래스이고 @ManyToOne 이 붙어 있으면 다른 테이블의 행을 가리키는 참조다 — entity 다. 이름이 무엇이든, 값이 작은 정수든 마찬가지다.
+  "누가 했는가"를 담는 컬럼(created_by · last_modified_by · …_userid)은 java_type 이 Long 이어서 엔티티 이름이 안 보여도 사용자 참조다. entity 로 둔다. 이 부류가 컬럼마다 갈리면 "누가 승인했나"라는 한 가지 질문이 컬럼마다 다른 SQL 이 된다.
   attribute 와 measure 를 헷갈리지 마라. **수치 컬럼은 attribute 가 아니다.** 금리·비율·단가처럼 더해서 의미가 없는 수치도 measure 다 — 평균·최대·최소로 묻는 질문("평균 금리가 가장 높은 상품")이 곧 집계이기 때문이다. 합이 무의미하다는 사실은 aggregation.additive="no" 로 말하는 것이지 capability 로 말하는 것이 아니다.
   attribute 와 null 을 헷갈리지 마라. 자유 텍스트라서 GROUP BY 축이 아닌 것은 null 이 아니라 attribute 다. null 은 소비자에게 "이 컬럼을 어디에도 쓰지 마라"로 읽히므로, 쓸 자리가 있는 컬럼에 붙이면 그 컬럼을 죽인다.
   이름이 시사하는 바와 실제 값이 다른 컬럼이 흔하다. profile 을 보고 정한다.
@@ -117,7 +120,7 @@ closure 의 definitions 는 선언이고 usages 는 사용처다. absent_terms �
 
 [출력]
 산출 텍스트(description·review_note·thinking)는 모두 한국어로 쓴다. 다른 언어의 낱말·한자를 섞지 않는다 — 한국어 단어가 떠오르지 않으면 쉬운 말로 풀어 쓴다. 코드 식별자·enum 상수명·파일명은 원문 그대로.
-문장은 "~한다·~이다"의 해라체로 끝맺는다. 카탈로그 문서이므로 "~합니다"를 쓰지 않는다.
+문장은 "~한다·~이다"의 해라체로 끝맺는다. 카탈로그 문서이므로 "~합니다"를 쓰지 않고, "~있음·~됨" 같은 명사형으로 끊지도 않는다. "현재 데이터는 모두 비어 있음"이 아니라 "현재 데이터는 모두 비어 있다"다.
 JSON 하나로 답한다. 마크다운/펜스 금지. 키 이름은 아래와 정확히 같게 쓴다(대소문자 포함).
 
 {"description":"...","capability":{"primary":"measure","alternatives":[]},"codedict":[],"format":null,"aggregation":{"additive":"yes","suggested":["SUM","AVG"]},"confidence":"HIGH","review_note":"","needs_review":false,"thinking":"..."}
