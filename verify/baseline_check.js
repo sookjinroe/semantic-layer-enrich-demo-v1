@@ -65,6 +65,12 @@ function isLookupAttr(col) {
   return LOOKUP_NAME.test(((col && col.schema) || {}).name || "");
 }
 
+const SLOT_KEYS = ["description", "capability", "codedict", "format", "aggregation",
+                   "confidence", "review_note", "needs_review", "thinking", "parsed_via"];
+// 프롬프트 v2 §저작이 금한 부류를 대표 낱말로 잡는다. 정확히 이 목록이 금지어인 건 아니고,
+// "독자가 본 적 없는 개발자 어휘"의 표본이다 — 늘리기보다 대표성이 있는 것만 둔다.
+const DEV_TERM = /\bORM\b|\bJPA\b|@Column|@Enumerated|@ManyToOne|BigDecimal|LocalDate|Instant\b|VARCHAR|SMALLINT|TINYINT|엔티티|필드명|자바|카디널리티|cardinality|null_rate|코드사전 대상|프로파일|코퍼스|reftable|codedict|closure/;
+
 function check(snap, store) {
   const dump = store.reftable_dump, cols = store.columns;
   const F = {};                                  // 규칙 → [[cid, 설명]]
@@ -99,8 +105,12 @@ function check(snap, store) {
       const lk = linkOf(col);
       // exact_name이면 그 그룹, value_only면 후보 중 에이전트 codedict를 전부 담는 그룹.
       // 후자가 있으면 '후보를 채택했다'로 본다 — ④의 효과 측정 축이다.
+      // codevalue_ids 는 코드값 번호로 그룹이 확정된 것이라 exact_name 과 같은 자격이다
+      // — 오히려 더 강하다(번호가 그룹을 가로질러 유일하므로 값이 겹쳐 걸릴 수 없다).
+      // 이걸 빼놨더니 그룹 정의에 실제로 있는 값을 유령값으로 셌다: document_type_id 의
+      // 4('기타') · charge_off_reason_cv_id 의 39('사기') 둘 다 그룹에 있는 값이다.
       let g = null;
-      if (lk && lk.link === "exact_name") g = lk.group;
+      if (lk && (lk.link === "exact_name" || lk.link === "codevalue_ids")) g = lk.group;
       else if (lk && lk.link === "value_only") {
         const vals = cd.map((e) => String(e.value));
         g = (lk.candidates || []).find((c) => vals.every((v) => (dump[c] || {})[v] !== undefined)) || null;
@@ -179,6 +189,39 @@ function check(snap, store) {
     if (sums && cap !== "measure") add("W4_additive_비measure", cid, `additive=${agg}, capability=${cap}`);
     if (sums && /Date|Time|Instant/.test(String(orm.java_type || "")))
       add("V4_additive_타입모순", cid, `additive=${agg}, java_type=${orm.java_type}`);
+
+    // ── 프롬프트 v2 가 새로 금한 것들 ────────────────────────────────
+    // v1 산출 573건을 읽고 찾은 결함이다. 기존 규칙은 손대지 않았으므로 C(v1)도
+    // 같은 자로 다시 잴 수 있다 — v2 에서 줄어야 할 것이 실제로 줄었는지 보려는 것이다.
+    //
+    // ① primary 가 비었는데 후보는 차 있는 모양. 소비자는 primary 부터 읽으므로
+    //    후보가 있어도 못 쓴다. v1 에서 20건.
+    if (!cap && alts.length)
+      add("V8_primary없는데_alternatives", cid, `alternatives=${JSON.stringify(alts)}`);
+    // ② 코드값 번호로 그룹이 확정됐는데 라벨을 안 담은 경우. codevalue_ids 는 값이 겹쳐
+    //    걸린 게 아니라 그 그룹이라서 걸린 것이므로, 비우면 있는 재료를 버리는 것이다.
+    {
+      const lk = linkOf(col);
+      if (lk && lk.link === "codevalue_ids" && !cd.length)
+        add("V9_코드값그룹_확정인데_codedict비움", cid, `group=${lk.group}`);
+    }
+    // ③ 집계 함수 표기. 소비자가 문자열을 그대로 SQL 에 넣으므로 소문자는 못 쓴다.
+    for (const s of (a.aggregation || {}).suggested || [])
+      if (s !== String(s).toUpperCase())
+        add("W12_suggested_소문자", cid, `suggested=${JSON.stringify((a.aggregation || {}).suggested)}`);
+    // ④ 슬롯 키가 어긋난 채로 남은 경우. 파서가 정규화하므로 여기 걸리면 정규화 실패다.
+    for (const k of Object.keys(a))
+      if (!SLOT_KEYS.includes(k)) add("W13_슬롯키_오염", cid, `키="${k}"`);
+    // ⑤ 산출 문장의 한자 혼입. 한글은 별개 블록이고 코드 식별자는 라틴 문자이므로 예외가 없다.
+    {
+      const txt = [a.description, a.review_note, a.thinking].map((x) => String(x || "")).join(" ");
+      const m = txt.match(/[一-鿿]+/);
+      if (m) add("W14_한자_혼입", cid, `"${m[0]}"`);
+    }
+    // ⑥ 개발 어휘. v2 §저작이 원칙으로 금했다 — 타입·클래스·매핑 계층·재료 슬롯 이름.
+    if (DEV_TERM.test(String(a.description || "")))
+      add("W15_개발어휘_노출", cid,
+          `"${(String(a.description).match(DEV_TERM) || [""])[0]}"`);
 
     // ── confidence 규율 (프롬프트 §confidence) ──
     if (alts.length && a.confidence === "HIGH")
