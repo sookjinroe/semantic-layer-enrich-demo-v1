@@ -1,0 +1,258 @@
+{
+ "snapshot": "verify/audit/render-snapshot-C5-packv3-584__qwen3.5-122b-no-think.json",
+ "columns": 584,
+ "total": 53,
+ "findings": {
+  "X4_라벨을_description이_되풀이": [
+   [
+    "m_client.client_type_cv_id",
+    "[일반, VIP, 법인]"
+   ],
+   [
+    "m_client.status_enum",
+    "[활성화, 종료]"
+   ],
+   [
+    "m_client.client_classification_cv_id",
+    "[정규직, 자영업, 학생, 퇴직자]"
+   ],
+   [
+    "m_client.reject_reason_cv_id",
+    "[KYC 실패, 중복 지원자, 블랙리스트]"
+   ],
+   [
+    "m_client_identifier.document_type_id",
+    "[여권, 신분증, 운전면허증]"
+   ],
+   [
+    "m_client_identifier.status",
+    "[대기, 활성]"
+   ],
+   [
+    "m_loan.loan_type_enum",
+    "[개인, 그룹, JLG, GLIM]"
+   ],
+   [
+    "m_loan.loan_status_id",
+    "[승인, 활동 중, 상환 완료, 상각]"
+   ],
+   [
+    "m_loan.loan_sub_status_id",
+    "[강제 회수, 계약 해지]"
+   ],
+   [
+    "m_loan_charge.charge_time_enum",
+    "[차용일 부과, 지정일 부과]"
+   ],
+   [
+    "m_loan_recalculation_details.compound_type_enum",
+    "[이자, 수수료]"
+   ],
+   [
+    "m_loan_recalculation_details.rest_frequency_weekday_enum",
+    "[월요일, 일요일]"
+   ],
+   [
+    "m_loan_term_variations.term_type",
+    "[이자율, 원금]"
+   ],
+   [
+    "m_loan_transaction_relation.relation_type_enum",
+    "[할부, 재반영, 연관, 조정]"
+   ],
+   [
+    "m_loan_transaction.transaction_type_enum",
+    "[대출금 지급, 상환, 상각, 수수료 면제]"
+   ],
+   [
+    "m_deposit_account_term_and_preclosure.pre_closure_penal_interest_on_enum",
+    "[전체 예치금 기간, 조기인출 시점까지]"
+   ],
+   [
+    "m_deposit_account_term_and_preclosure.on_account_closure_enum",
+    "[인출, 예금계좌 이체, 원리금 재투자, 원금만 재투자]"
+   ],
+   [
+    "m_savings_product.interest_posting_period_enum",
+    "[일간, 월간, 분기별, 반기별]"
+   ],
+   [
+    "gsim_accounts.savings_status_id",
+    "[활성화, 거절, 만료]"
+   ],
+   [
+    "m_deposit_account_on_hold_transaction.transaction_type_enum",
+    "[입금, 출금, 환급]"
+   ],
+   [
+    "m_savings_account.account_type_enum",
+    "[개인, 그룹, JLG]"
+   ],
+   [
+    "m_savings_account.sub_status_enum",
+    "[정상, 불활성, 휴면, 상각]"
+   ],
+   [
+    "m_savings_account.status_enum",
+    "[생성, 승인, 활성화, 거절]"
+   ],
+   [
+    "m_savings_account.interest_posting_period_enum",
+    "[일별, 월별, 분기별]"
+   ],
+   [
+    "m_savings_account.deposit_type_enum",
+    "[일반 저축, 정기 예금, 상납 예금]"
+   ],
+   [
+    "m_savings_account_charge.charge_calculation_enum",
+    "[정액, 잔액 기준, 원금 기준]"
+   ],
+   [
+    "m_savings_account_charge.charge_time_enum",
+    "[입금, 출금, 이자 포스트링]"
+   ],
+   [
+    "m_savings_account_transaction.transaction_type_enum",
+    "[이자 면제, 수수료 적용]"
+   ]
+  ],
+  "X15_수치인데_attribute": [
+   [
+    "m_loan.currency_digits",
+    "type=INTEGER"
+   ],
+   [
+    "m_savings_product.days_to_escheat",
+    "type=INTEGER"
+   ],
+   [
+    "m_savings_account.currency_multiplesof",
+    "type=INTEGER"
+   ]
+  ],
+  "X1_additive_no인데_SUM제안": [
+   [
+    "m_loan.grace_interest_free_periods",
+    "suggested=[\"SUM\",\"AVG\",\"MIN\",\"MAX\"]"
+   ],
+   [
+    "gsim_accounts.child_accounts_count",
+    "suggested=[\"SUM\",\"AVG\",\"MIN\",\"MAX\",\"COUNT\"]"
+   ]
+  ],
+  "X11_어체_명사형": [
+   [
+    "m_loan.max_outstanding_loan_balance",
+    "\"…이므로 현재 데이터는 비어 있음.\""
+   ]
+  ],
+  "X2_additive없는데_suggested있음": [
+   [
+    "m_savings_product.days_to_dormancy",
+    "suggested=[\"MIN\",\"MAX\",\"AVG\"]"
+   ]
+  ],
+  "X6_review_note_과다": [
+   [
+    "m_savings_account.nominal_annual_interest_rate_overdraft",
+    "534자"
+   ]
+  ],
+  "X14_동명컬럼_additive_불일치": [
+   [
+    "glim_accounts.child_accounts_count",
+    "\"child_accounts_count\" → yes / no"
+   ],
+   [
+    "glim_accounts.principal_amount",
+    "\"principal_amount\" → semi / yes"
+   ],
+   [
+    "m_loan_amortization_allocation_mapping.amount",
+    "\"amount\" → semi / yes"
+   ],
+   [
+    "m_loan_charge.amount_writtenoff_derived",
+    "\"amount_writtenoff_derived\" → semi / yes"
+   ],
+   [
+    "m_loan_charge.amount_paid_derived",
+    "\"amount_paid_derived\" → yes / semi"
+   ],
+   [
+    "m_loan_charge.amount_outstanding_derived",
+    "\"amount_outstanding_derived\" → semi / yes"
+   ],
+   [
+    "m_deposit_account_term_and_preclosure.deposit_amount",
+    "\"deposit_amount\" → semi / no"
+   ],
+   [
+    "m_deposit_account_term_and_preclosure.min_deposit_term",
+    "\"min_deposit_term\" → no / null"
+   ],
+   [
+    "m_deposit_product_term_and_preclosure.max_deposit_term",
+    "\"max_deposit_term\" → no / null"
+   ],
+   [
+    "m_savings_product.min_required_opening_balance",
+    "\"min_required_opening_balance\" → no / semi"
+   ],
+   [
+    "m_savings_product.min_balance_for_interest_calculation",
+    "\"min_balance_for_interest_calculation\" → semi / null"
+   ],
+   [
+    "m_savings_product.max_allowed_lien_limit",
+    "\"max_allowed_lien_limit\" → no / semi"
+   ],
+   [
+    "m_savings_product.min_overdraft_for_interest_calculation",
+    "\"min_overdraft_for_interest_calculation\" → no / null"
+   ]
+  ],
+  "X13_동명컬럼_capability_불일치": [
+   [
+    "m_loan.currency_digits",
+    "\"currency_digits\" 3개 → attribute / dimension_categorical"
+   ],
+   [
+    "m_loan.currency_multiplesof",
+    "\"currency_multiplesof\" 3개 → dimension_categorical / attribute"
+   ],
+   [
+    "m_deposit_account_term_and_preclosure.in_multiples_of_deposit_term",
+    "\"in_multiples_of_deposit_term\" 2개 → dimension_categorical / measure"
+   ],
+   [
+    "m_savings_product.lockin_period_frequency",
+    "\"lockin_period_frequency\" 2개 → measure / (null)"
+   ]
+  ]
+ },
+ "suggested_shapes": {
+  "yes": {
+   "COUNT,SUM": 1,
+   "AVG,MAX,MIN,SUM": 75,
+   "AVG,COUNT,MAX,MIN,SUM": 10,
+   "MAX,MIN,SUM": 6,
+   "SUM": 8,
+   "COUNT,MAX,SUM": 1
+  },
+  "semi": {
+   "AVG,MAX,MIN,SUM": 14,
+   "MAX,MIN,SUM": 7,
+   "MAX,SUM": 2,
+   "AVG,MAX,SUM": 1
+  },
+  "no": {
+   "AVG,MAX,MIN": 23,
+   "AVG,COUNT,MAX,MIN": 2,
+   "AVG,MAX,MIN,SUM": 1,
+   "MAX,MIN": 6,
+   "AVG,COUNT,MAX,MIN,SUM": 1
+  }
+ }
+}

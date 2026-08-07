@@ -1,0 +1,558 @@
+{
+ "snapshot": "verify/audit/render-snapshot-C3-packv2b-584__qwen3.5-122b-no-think.json",
+ "judge": "deepseek-ai/DeepSeek-V4-Flash_high",
+ "tally": {
+  "grounded": {
+   "ok": 18,
+   "bad": 2,
+   "?": 0
+  },
+  "citation": {
+   "ok": 20,
+   "bad": 0,
+   "?": 0
+  },
+  "capability": {
+   "ok": 17,
+   "bad": 3,
+   "?": 0
+  },
+  "labels": {
+   "ok": 20,
+   "bad": 0,
+   "?": 0
+  },
+  "informative": {
+   "ok": 20,
+   "bad": 0,
+   "?": 0
+  },
+  "wellformed": {
+   "ok": 19,
+   "bad": 1,
+   "?": 0
+  }
+ },
+ "verdicts": {
+  "m_client.activation_date": {
+   "grounded": {
+    "v": "ok",
+    "why": "설명의 '미활성화 고객은 비어 있다'가 null_rate 0.1과 nullable true로 뒷받침됨"
+   },
+   "citation": {
+    "v": "ok",
+    "why": "인용한 inferred_format·샘플·Client.java 매핑·리포트 SQL 사용처가 모두 재료에 존재"
+   },
+   "capability": {
+    "v": "ok",
+    "why": "날짜 컬럼으로서 시계열 그룹핑·기간 필터에 적합하며 description과 모순 없음"
+   },
+   "labels": {
+    "v": "ok",
+    "why": "codedict가 비어 있어 해당 없음"
+   },
+   "informative": {
+    "v": "ok",
+    "why": "null 의미를 설명하여 컬럼명만으로 알기 어려운 정보를 추가함"
+   },
+   "wellformed": {
+    "v": "ok",
+    "why": "비문·혼입 없이 자연스러운 한국어 문장"
+   }
+  },
+  "m_client.client_classification_cv_id": {
+   "grounded": {
+    "v": "ok",
+    "why": "재료의 reftable과 InterestIncentiveAttributeName 정의로부터 직업 분류 및 금리 차등 적용 가능성이 확인됨"
+   },
+   "citation": {
+    "v": "ok",
+    "why": "thinking이 인용한 reftable과 코드 정의가 재료에 실제로 존재함"
+   },
+   "capability": {
+    "v": "ok",
+    "why": "코드값 FK이므로 범주형 차원(dimension_categorical)이 적절함"
+   },
+   "labels": {
+    "v": "ok",
+    "why": "codedict의 라벨이 재료 원문 라벨(Salaried 등)을 정확히 번역함"
+   },
+   "informative": {
+    "v": "ok",
+    "why": "description이 컬럼명 이상의 의미(분류 기준, 금리 적용 가능성)를 제공함"
+   },
+   "wellformed": {
+    "v": "ok",
+    "why": "한국어 문장이 비문·혼입 없이 자연스러움"
+   }
+  },
+  "glim_accounts.application_id": {
+   "grounded": {
+    "v": "ok",
+    "why": "description의 '데이터 모두 0'은 profile의 distinct_sample=0, top_values=0으로 확인되며, '초기화 상태 추정'은 업무적 해석으로 허용됨"
+   },
+   "citation": {
+    "v": "ok",
+    "why": "thinking에서 인용한 profile 분포와 ORM enum 미참조는 재료에서 직접 확인 가능"
+   },
+   "capability": {
+    "v": "bad",
+    "why": "description은 '식별자'라고 하나 capability가 attribute인데, 수치형 식별자는 WHERE equals 필터(dimension_categorical)나 JOIN 키(entity)에 적합하며 자유 텍스트 검색 용도인 attribute는 부적합"
+   },
+   "labels": {
+    "v": "ok",
+    "why": "codedict 비어 있어 해당 없음"
+   },
+   "informative": {
+    "v": "ok",
+    "why": "컬럼명 풀이 외에 값 분포(모두 0)와 기능적 의미(초기화 상태 가능성)를 추가로 제시"
+   },
+   "wellformed": {
+    "v": "ok",
+    "why": "비문·자기모순·잘못된 음차 없음"
+   }
+  },
+  "m_client_identifier.active": {
+   "grounded": {
+    "v": "ok",
+    "why": "description의 '유효 상태' 해석은 컬럼명과 맥락에서 자연스럽고, '데이터 모두 유효'는 프로파일(1만 존재)과 일치"
+   },
+   "citation": {
+    "v": "ok",
+    "why": "thinking이 언급한 실데이터 분포, reftable 미연결, enum 미발견 모두 재료에서 확인됨"
+   },
+   "capability": {
+    "v": "ok",
+    "why": "유효/무효 플래그이므로 dimension_categorical이 적절하며 description과 모순 없음"
+   },
+   "labels": {
+    "v": "ok",
+    "why": "codedict가 비어 있어 해당 없음"
+   },
+   "informative": {
+    "v": "ok",
+    "why": "컬럼 의미와 현재 데이터 분포를 추가로 제공하여 단순 풀이 이상의 정보를 담음"
+   },
+   "wellformed": {
+    "v": "ok",
+    "why": "한국어 문장이 자연스럽고 비문·혼입 없음"
+   }
+  },
+  "glim_accounts.account_number": {
+   "grounded": {
+    "v": "ok",
+    "why": "description의 '고유 계좌 번호'와 'GLIM 접두사 + 연속 번호'는 프로파일 샘플과 유니크 제약 조건으로 확인됨"
+   },
+   "citation": {
+    "v": "ok",
+    "why": "thinking에서 인용한 @Table(uniqueConstraints)와 Entity 식별자 사용이 재료에 실제로 존재함"
+   },
+   "capability": {
+    "v": "ok",
+    "why": "계좌 행을 식별하는 고유 키이므로 capability entity가 적절함, description과 모순 없음"
+   },
+   "labels": {
+    "v": "ok",
+    "why": "codedict가 비어 있어 해당 없음"
+   },
+   "informative": {
+    "v": "ok",
+    "why": "접두사 구조와 행 특정 용도를 설명하여 단순 이름 풀이 이상의 정보 제공"
+   },
+   "wellformed": {
+    "v": "bad",
+    "why": "description에서 GLIM을 '글리머'로 음차한 것은 표준이 아닌 잘못된 음차에 해당함"
+   }
+  },
+  "m_client.withdraw_reason_cv_id": {
+   "grounded": {
+    "v": "ok",
+    "why": "description의 '데이터 대부분이 비어 있음'은 profile의 null_rate 0.97, '두 가지 사유'는 cardinality 2와 definitions와 일치"
+   },
+   "citation": {
+    "v": "ok",
+    "why": "thinking에서 인용한 reftable의 link, kind, definitions, enum 미발견이 재료에 모두 존재"
+   },
+   "capability": {
+    "v": "ok",
+    "why": "dimension_categorical은 코드값 FK로서 탈퇴 사유별 GROUP BY/필터에 적합하며 description과 모순 없음"
+   },
+   "labels": {
+    "v": "ok",
+    "why": "codedict의 '당사자의 요청'과 '서류 분실'이 reftable definitions의 'Applicant request', 'Documentation lost'를 적절히 번역"
+   },
+   "informative": {
+    "v": "ok",
+    "why": "description에 null_rate 높음과 두 가지 값만 존재한다는 정보가 포함되어 이름 풀이 이상의 가치를 제공"
+   },
+   "wellformed": {
+    "v": "ok",
+    "why": "한국어 문장이 자연스럽고 비문, 자기모순, 음차 오류 없음"
+   }
+  },
+  "glim_accounts.loan_status_id": {
+   "grounded": {
+    "v": "ok",
+    "why": "재료의 enum 정의와 프로파일(300,600만 존재)이 설명과 일치"
+   },
+   "citation": {
+    "v": "ok",
+    "why": "thinking이 인용한 LoanStatus 열거형, LoanStatusConverter, reftable이 모두 재료에 존재"
+   },
+   "capability": {
+    "v": "ok",
+    "why": "대출 상태는 범주형 변수로 dimension_categorical이 적합하며 산출 내 모순 없음"
+   },
+   "labels": {
+    "v": "ok",
+    "why": "codedict 라벨이 LoanStatus 상수명을 충실히 번역하였고 지어낸 값 없음"
+   },
+   "informative": {
+    "v": "ok",
+    "why": "설명이 컬럼명 이상의 생명주기 맥락과 현재 분포 정보를 제공"
+   },
+   "wellformed": {
+    "v": "ok",
+    "why": "한국어 문장이 자연스럽고 비문·혼입 없음"
+   }
+  },
+  "glim_accounts.child_accounts_count": {
+   "grounded": {
+    "v": "ok",
+    "why": "description의 '개별 대출 또는 예금 계좌의 건수'는 재료의 childLoan/childSaving 세트와 profile의 이산 정수 분포로 뒷받침됨"
+   },
+   "citation": {
+    "v": "ok",
+    "why": "thinking에서 인용한 incrementChildAccountCount 메서드와 childLoan/childSaving 연관성이 재료의 사용처와 정의에 실제로 존재함"
+   },
+   "capability": {
+    "v": "ok",
+    "why": "수치 컬럼으로 measure 분류가 적절하며 description과 aggregation이 상호 모순되지 않음"
+   },
+   "labels": {
+    "v": "ok",
+    "why": "codedict가 비어 있어 해당 없음"
+   },
+   "informative": {
+    "v": "ok",
+    "why": "description이 '개별 대출 또는 예금 계좌'라는 맥락을 추가하여 단순 풀이 이상의 정보를 제공함"
+   },
+   "wellformed": {
+    "v": "ok",
+    "why": "한국어 문장이 자연스럽고 비문·혼입 없음"
+   }
+  },
+  "m_client.rejectedon_date": {
+   "grounded": {
+    "v": "ok",
+    "why": "description과 review_note의 단정이 재료의 컬럼명·ORM 매핑·프로파일과 일치"
+   },
+   "citation": {
+    "v": "ok",
+    "why": "thinking이 인용한 ORM과 엔티티 정의가 재료에 존재"
+   },
+   "capability": {
+    "v": "ok",
+    "why": "날짜 컬럼으로서 dimension_time이 적절하며 다른 슬롯과 모순 없음"
+   },
+   "labels": {
+    "v": "ok",
+    "why": "codedict가 비어 있어 해당 사항 없음"
+   },
+   "informative": {
+    "v": "ok",
+    "why": "컬럼명 이상으로 데이터 상태와 활용 방안을 제시"
+   },
+   "wellformed": {
+    "v": "ok",
+    "why": "한국어 문장이 자연스럽고 비문·혼입 없음"
+   }
+  },
+  "m_client.activatedon_userid": {
+   "grounded": {
+    "v": "bad",
+    "why": "description에서 '사원 번호가 아닌 경우를 제외하면 조직 관리 시스템의 고유번호를 참조한다'는 단정이 재료(ORM, schema, profile, reftable)에 근거가 없음"
+   },
+   "citation": {
+    "v": "ok",
+    "why": "thinking에서 인용한 ORM @ManyToOne(AppUser)와 reftable kind(entity_fk)가 모두 재료에 존재"
+   },
+   "capability": {
+    "v": "ok",
+    "why": "entity는 외래키 컬럼의 적절한 capability이며, description과 모순되지 않음"
+   },
+   "labels": {
+    "v": "ok",
+    "why": "codedict 비어 있어 해당 없음"
+   },
+   "informative": {
+    "v": "ok",
+    "why": "description이 컬럼 이름 이상의 정보(직원 식별자, 특정 조건)를 제공함"
+   },
+   "wellformed": {
+    "v": "ok",
+    "why": "비문 없음, 한국어 문장 정상"
+   }
+  },
+  "m_loan.term_frequency": {
+   "grounded": {
+    "v": "ok",
+    "why": "description과 review_note의 '상환 횟수' 단정은 재료의 profile(3,6,12 등)과 인접 컬럼(term_period_frequency_enum) 존재로 뒷받침됨"
+   },
+   "citation": {
+    "v": "ok",
+    "why": "thinking이 근거로 든 실데이터 분포와 인접 컬럼 모두 재료에 실제로 있음"
+   },
+   "capability": {
+    "v": "ok",
+    "why": "수치(횟수)이므로 measure가 적절하고, 필터 용도로 dimension_categorical도 대안으로 제시됨 – 산출 내 모순 없음"
+   },
+   "labels": {
+    "v": "ok",
+    "why": "codedict 비어 있어 해당 없음"
+   },
+   "informative": {
+    "v": "ok",
+    "why": "단위가 별개 컬럼에 있음을 명시하여 단순 이름 풀이 이상의 정보를 제공함"
+   },
+   "wellformed": {
+    "v": "ok",
+    "why": "비문, 자기모순, 잘못된 음차, 타언어 혼입 없음"
+   }
+  },
+  "m_loan_amortization_allocation_mapping.created_by": {
+   "grounded": {
+    "v": "ok",
+    "why": "description의 '생성자 식별자'와 '조인 필요'는 reftable의 '참조·감사 컬럼'과 일치"
+   },
+   "citation": {
+    "v": "ok",
+    "why": "thinking이 인용한 reftable.kind='entity_fk'와 note가 재료에 존재함"
+   },
+   "capability": {
+    "v": "ok",
+    "why": "isolation이 설명하는 조인 키 역할이 entity에 적합"
+   },
+   "labels": {
+    "v": "ok",
+    "why": "codedict가 비어 있어 해당 없음"
+   },
+   "informative": {
+    "v": "ok",
+    "why": "값의 의미(코드값)와 조인 필요성을 추가로 설명함"
+   },
+   "wellformed": {
+    "v": "ok",
+    "why": "비문·혼입 없이 자연스러운 한국어"
+   }
+  },
+  "m_loan_charge.submitted_on_date": {
+   "grounded": {
+    "v": "ok",
+    "why": "description의 '생성 요청 날짜'는 재료의 submittedOnDate 정의와 일치하는 자연스러운 업무적 해석"
+   },
+   "citation": {
+    "v": "ok",
+    "why": "thinking이 인용한 프로파일 포맷과 LoanCharge.java의 필드 선언이 재료에 존재"
+   },
+   "capability": {
+    "v": "ok",
+    "why": "날짜 컬럼에 dimension_time이 적절하며 description과 모순 없음"
+   },
+   "labels": {
+    "v": "ok",
+    "why": "codedict 비어 있어 해당 없음"
+   },
+   "informative": {
+    "v": "ok",
+    "why": "description이 단순 이름 풀이 이상으로 수수료/벌금 항목임을 명시하여 구분됨"
+   },
+   "wellformed": {
+    "v": "ok",
+    "why": "한국어 문장이 자연스럽고 비문·모순·혼입 없음"
+   }
+  },
+  "m_loan_installment_charge.amount_waived_derived": {
+   "grounded": {
+    "v": "ok",
+    "why": "description의 '면제 금액'은 컬럼명과 ORM 필드명 amountWaived로 확인 가능하며, 데이터 부재는 null_rate=1로 확인됨"
+   },
+   "citation": {
+    "v": "ok",
+    "why": "thinking이 인용한 ORM 정의와 코드 상수명(amountWaivedParamName)이 재료에 존재함"
+   },
+   "capability": {
+    "v": "ok",
+    "why": "수치 컬럼이므로 measure가 적합하며 description과 일관됨"
+   },
+   "labels": {
+    "v": "ok",
+    "why": "codedict가 비어 있어 해당 없음"
+   },
+   "informative": {
+    "v": "ok",
+    "why": "컬럼의 의미와 데이터 부재 사실을 함께 기술하여 단순 풀이 이상의 정보를 제공함"
+   },
+   "wellformed": {
+    "v": "ok",
+    "why": "비문·혼입·부자연스러운 표현 없음"
+   }
+  },
+  "m_loan.interest_period_frequency_enum": {
+   "grounded": {
+    "v": "ok",
+    "why": "설명('이자 계산 주기')과 코드 라벨이 재료의 PeriodFrequencyType enum 정의 및 LoanProductRelatedDetail 사용처와 일치하며, 현재 데이터 분포(3만 존재)도 profile에서 확인됨"
+   },
+   "citation": {
+    "v": "ok",
+    "why": "thinking에서 인용한 ORM 매핑(@Enumerated(ORDINAL))과 enum 정의(코드 0~5)가 모두 재료에 존재함"
+   },
+   "capability": {
+    "v": "ok",
+    "why": "열거형 정수 코드이므로 dimension_categorical이 적합하며 description(분류 코드)과 모순 없음"
+   },
+   "labels": {
+    "v": "ok",
+    "why": "Java enum 상수(DAYS→일, WEEKS→주, … INVALID→잘못된 값)를 적절히 번역하였고, 재료의 enum 정의와 일치"
+   },
+   "informative": {
+    "v": "ok",
+    "why": "단순한 이름 풀이 이상으로 '이자 계산 주기'라는 업무 의미, 현재 연간만 채워져 있음, 다양한 주기 지원 가능을 포함하여 정보 제공"
+   },
+   "wellformed": {
+    "v": "ok",
+    "why": "모든 한국어 문장이 자연스럽고 비문·음차·혼입 없음"
+   }
+  },
+  "m_loan_officer_assignment_history.createdby_id": {
+   "grounded": {
+    "v": "ok",
+    "why": "시스템 사용자 식별자라는 해석과 값 겹침 경고가 재료의 컬럼 정의·상속 계층·프로파일 값 분포로 뒷받침됨"
+   },
+   "citation": {
+    "v": "ok",
+    "why": "인용한 reftable 후보와 AbstractAuditableCustom 필드 정의가 재료 안에 실제로 존재"
+   },
+   "capability": {
+    "v": "ok",
+    "why": "생성자 ID는 행 식별 및 JOIN 키(Entity)로 쓰는 것이 타당하며 description과 모순 없음"
+   },
+   "labels": {
+    "v": "ok",
+    "why": "codedict가 비어 있어 해당 사항 없음"
+   },
+   "informative": {
+    "v": "ok",
+    "why": "컬럼의 의미와 유사 코드표와의 구분점을 제시하여 이름 풀이 이상의 정보를 제공"
+   },
+   "wellformed": {
+    "v": "ok",
+    "why": "한국어 문장이 자연스럽고 비문·혼입·자기모순 없음"
+   }
+  },
+  "m_loan_reschedule_request.recalculate_interest": {
+   "grounded": {
+    "v": "ok",
+    "why": "description의 데이터 공백 및 review_note의 부울 의미가 재료의 profile(null_rate=1)과 ORM(java_type=Boolean), schema remarks(1이면 재계산)로 확인됨"
+   },
+   "citation": {
+    "v": "ok",
+    "why": "thinking에서 인용한 schema remarks(0001_initial_schema.xml)가 재료 사용처에 존재함"
+   },
+   "capability": {
+    "v": "ok",
+    "why": "boolean 플래그를 dimension_categorical로 분류한 것은 적절하며 description과 모순 없음"
+   },
+   "labels": {
+    "v": "ok",
+    "why": "codedict 라벨 '이자 재계산', '이자 비재계산'은 컬럼 의미와 일치"
+   },
+   "informative": {
+    "v": "ok",
+    "why": "컬럼이 사용되는 맥락(대출 재조정)과 현재 데이터 상태를 추가로 제공하여 이름 이상의 정보를 담음"
+   },
+   "wellformed": {
+    "v": "ok",
+    "why": "한국어 문장이 자연스럽고 비문·혼입·모순 없음"
+   }
+  },
+  "m_loan_overdue_installment_charge.frequency_number": {
+   "grounded": {
+    "v": "bad",
+    "why": "description에서 '상환 할부금의 일련번호'라고 단정했으나 재료에는 이 컬럼이 일련번호임을 뒷받침하는 명시적 근거가 없으며(프로파일만으로 불충분), 오히려 재연령 파라미터 테이블의 같은 이름 컬럼은 다른 의미로 쓰일 가능성이 있음"
+   },
+   "citation": {
+    "v": "ok",
+    "why": "thinking이 profile의 distinct_sample, closure의 LoanOverdueInstallmentCharge-Installment 연관 등 재료에 실제 있는 내용만 인용함"
+   },
+   "capability": {
+    "v": "ok",
+    "why": "description에서 '순차적인 정수, 단순한 번호'라고 하였으므로 attribute 분류가 크게 어긋나지 않음"
+   },
+   "labels": {
+    "v": "ok",
+    "why": "codedict가 비어 있어 해당 없음"
+   },
+   "informative": {
+    "v": "ok",
+    "why": "컬럼 이름만으로는 알 수 없는 부과 문맥, 값의 성질(1부터 시작, 순차), 코드 체계 아님을 추가로 제공함"
+   },
+   "wellformed": {
+    "v": "ok",
+    "why": "비문, 혼입, 잘못된 음차 없이 자연스러운 한국어 문장"
+   }
+  },
+  "m_loan_reage_parameter.frequency_number": {
+   "grounded": {
+    "v": "ok",
+    "why": "description의 '대출 재원리금 상환 일정 수정 시 주기 횟수' 및 review_note의 'term_period_frequency_enum과 명시적 연결 없음'이 재료의 엔티티 정의·Liquibase 기본값·API 상수·profile 값 분포와 모두 일치"
+   },
+   "citation": {
+    "v": "ok",
+    "why": "review_note에서 'value_only 수준', '값 집합(1,2,3)만 겹친다'는 재료의 reftable·profile에서 직접 관찰 가능한 사실이며, 인용 없이 서술되었음"
+   },
+   "capability": {
+    "v": "bad",
+    "why": "description은 '주기의 횟수를 나타내는 정수 값'이라고 명시했으나 capability primary는 dimension_categorical로 설정되어 산출 내에서 자기모순"
+   },
+   "labels": {
+    "v": "ok",
+    "why": "codedict가 비어 있어 해당 축은 적용되지 않음"
+   },
+   "informative": {
+    "v": "ok",
+    "why": "description이 컬럼명(frequency_number)의 단순 풀이를 넘어 구체적 사용 맥락(재원리금 일정 수정), 예시(1개월·2주), 결합 컬럼(frequency_type)을 제공함"
+   },
+   "wellformed": {
+    "v": "ok",
+    "why": "description과 review_note 모두 자연스러운 한국어 문장이며, 비문·혼입·자기모순 없음"
+   }
+  },
+  "gsim_accounts.child_accounts_count": {
+   "grounded": {
+    "v": "ok",
+    "why": "description('그룹 단위로 관리하는 대출 또는 예금 계좌에 속한 개별 구성원 계좌의 개수')이 재료의 정의(OneToMany 관계의 childLoan/childSaving 세트)와 profile(값 2,5,7,8이 개수로 적절)에 의해 뒷받침됨"
+   },
+   "citation": {
+    "v": "ok",
+    "why": "thinking에서 인용한 'OneToMany 관계의 childLoan/childSaving 세트'가 closure의 정의 파일에 실제로 존재함"
+   },
+   "capability": {
+    "v": "bad",
+    "why": "aggregation.additive='no'(합이 무의미)이지만 suggested에 'SUM'이 포함되어 산출이 스스로를 반박함"
+   },
+   "labels": {
+    "v": "ok",
+    "why": "codedict가 비어 있어 해당 사항 없음"
+   },
+   "informative": {
+    "v": "ok",
+    "why": "description이 컬럼명을 단순 풀이한 수준을 넘어 '대출 또는 예금'이라는 계좌 종류를 추가로 명시하여 비슷한 컬럼과 구분됨"
+   },
+   "wellformed": {
+    "v": "ok",
+    "why": "비문·자기모순·음차·혼입 없음"
+   }
+  }
+ }
+}

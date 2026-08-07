@@ -1,0 +1,278 @@
+{
+ "snapshot": "verify/audit/render-snapshot-C4-packv2c-584__qwen3.5-122b-no-think.json",
+ "columns": 580,
+ "total": 57,
+ "findings": {
+  "X4_라벨을_description이_되풀이": [
+   [
+    "m_client.client_type_cv_id",
+    "[일반 개인, VIP, 법인]"
+   ],
+   [
+    "m_client.reject_reason_cv_id",
+    "[KYC 실패, 블랙리스트]"
+   ],
+   [
+    "m_loan.loan_type_enum",
+    "[개인, 그룹, JLG]"
+   ],
+   [
+    "m_loan.days_in_month_enum",
+    "[실수일, 30일 기준]"
+   ],
+   [
+    "m_loan.loan_sub_status_id",
+    "[채권 회수, 계약 해지]"
+   ],
+   [
+    "m_loan_charge.charge_time_enum",
+    "[자금 지급 시, 특정 납부 기한일]"
+   ],
+   [
+    "m_loan_recalculation_details.rest_frequency_type_enum",
+    "[상환 기간과 동일, 일별, 주별, 월별]"
+   ],
+   [
+    "m_loan_recalculation_details.compound_type_enum",
+    "[이자, 수수료]"
+   ],
+   [
+    "m_loan_recalculation_details.reschedule_strategy_enum",
+    "[다음 상환일 재설정, 할부 횟수 감소, 원리금 상환액 감소, 마지막 미상환 기간 조정]"
+   ],
+   [
+    "m_loan_term_variations.term_type",
+    "[원금, 이자 일시 중단]"
+   ],
+   [
+    "m_loan_term_variations.applied_on_loan_status",
+    "[접수 대기, 승인, 활성]"
+   ],
+   [
+    "m_loan_transaction_relation.relation_type_enum",
+    "[충전 보복, 재플레이, 조정]"
+   ],
+   [
+    "m_loan_reschedule_request.status_enum",
+    "[승인, 활성]"
+   ],
+   [
+    "m_deposit_account_term_and_preclosure.on_account_closure_enum",
+    "[현금 인출, 예금 계좌 전환, 원리금 재투자]"
+   ],
+   [
+    "m_deposit_product_term_and_preclosure.pre_closure_penal_interest_on_enum",
+    "[약정 기간 전체, 조기인출일 현재까지]"
+   ],
+   [
+    "m_savings_account.account_type_enum",
+    "[개인, 그룹, JLG]"
+   ],
+   [
+    "m_savings_account.sub_status_enum",
+    "[비활성, 동면]"
+   ],
+   [
+    "m_savings_account.status_enum",
+    "[활성화, 거절, 폐쇄, 과납]"
+   ],
+   [
+    "m_savings_account.deposit_type_enum",
+    "[일반 예금, 정기 예금, 반복 예금]"
+   ],
+   [
+    "m_savings_account_charge.charge_calculation_enum",
+    "[고정액, 잔고 기준 비율, 납부원금 기준 비율]"
+   ]
+  ],
+  "X1_additive_no인데_SUM제안": [
+   [
+    "glim_accounts.child_accounts_count",
+    "suggested=[\"SUM\",\"AVG\",\"MIN\",\"MAX\"]"
+   ],
+   [
+    "m_savings_account_charge.free_withdrawal_count",
+    "suggested=[\"SUM\",\"AVG\",\"MIN\",\"MAX\"]"
+   ],
+   [
+    "m_savings_account_transaction.running_balance_derived",
+    "suggested=[\"SUM\",\"AVG\",\"MIN\",\"MAX\"]"
+   ],
+   [
+    "m_savings_account_transaction.cumulative_balance_derived",
+    "suggested=[\"SUM\",\"MAX\"]"
+   ]
+  ],
+  "X15_수치인데_attribute": [
+   [
+    "m_loan.currency_digits",
+    "type=INTEGER"
+   ],
+   [
+    "m_loan.grace_interest_free_periods",
+    "type=INTEGER"
+   ],
+   [
+    "m_loan_reage_parameter.number_of_installments",
+    "type=INTEGER"
+   ],
+   [
+    "m_deposit_product_term_and_preclosure.in_multiples_of_deposit_term",
+    "type=INTEGER"
+   ],
+   [
+    "m_savings_product.currency_digits",
+    "type=INTEGER"
+   ],
+   [
+    "m_savings_product.currency_multiplesof",
+    "type=INTEGER"
+   ],
+   [
+    "m_savings_product.min_balance_for_interest_calculation",
+    "type=NUMERIC"
+   ],
+   [
+    "m_savings_product.max_allowed_lien_limit",
+    "type=NUMERIC"
+   ],
+   [
+    "m_savings_product.days_to_dormancy",
+    "type=INTEGER"
+   ],
+   [
+    "m_savings_product.days_to_escheat",
+    "type=INTEGER"
+   ],
+   [
+    "m_savings_product.days_to_inactive",
+    "type=INTEGER"
+   ],
+   [
+    "m_savings_account.currency_digits",
+    "type=INTEGER"
+   ],
+   [
+    "m_savings_account_charge.fee_on_month",
+    "type=INTEGER"
+   ]
+  ],
+  "X11_어체_명사형": [
+   [
+    "m_loan.expected_disbursedon_date",
+    "\"…mburse일과 혼동하지 말 것.\""
+   ]
+  ],
+  "X3_codedict가_boolean리터럴": [
+   [
+    "m_savings_product.is_dormancy_tracking_active",
+    "type=INTEGER, value=[true,false]"
+   ],
+   [
+    "m_savings_product.withhold_tax",
+    "type=INTEGER, value=[true,false]"
+   ]
+  ],
+  "X6_review_note_과다": [
+   [
+    "m_savings_account_transaction.transaction_type_enum",
+    "408자"
+   ]
+  ],
+  "X13_동명컬럼_capability_불일치": [
+   [
+    "m_client.account_no",
+    "\"account_no\" 3개 → attribute / entity"
+   ],
+   [
+    "m_loan.currency_multiplesof",
+    "\"currency_multiplesof\" 3개 → measure / attribute / (null)"
+   ],
+   [
+    "m_deposit_account_term_and_preclosure.in_multiples_of_deposit_term",
+    "\"in_multiples_of_deposit_term\" 2개 → measure / attribute"
+   ],
+   [
+    "m_savings_product.lockin_period_frequency",
+    "\"lockin_period_frequency\" 2개 → dimension_categorical / measure"
+   ],
+   [
+    "m_savings_product.min_balance_for_interest_calculation",
+    "\"min_balance_for_interest_calculation\" 2개 → attribute / measure"
+   ],
+   [
+    "m_savings_product.max_allowed_lien_limit",
+    "\"max_allowed_lien_limit\" 2개 → attribute / measure"
+   ]
+  ],
+  "X14_동명컬럼_additive_불일치": [
+   [
+    "glim_accounts.child_accounts_count",
+    "\"child_accounts_count\" → no / yes"
+   ],
+   [
+    "m_loan.principal_writtenoff_derived",
+    "\"principal_writtenoff_derived\" → semi / yes"
+   ],
+   [
+    "m_loan.penalty_charges_writtenoff_derived",
+    "\"penalty_charges_writtenoff_derived\" → semi / yes"
+   ],
+   [
+    "m_loan.net_disbursal_amount",
+    "\"net_disbursal_amount\" → yes / semi"
+   ],
+   [
+    "m_loan_charge.calculation_on_amount",
+    "\"calculation_on_amount\" → semi / yes"
+   ],
+   [
+    "m_loan_charge.amount_outstanding_derived",
+    "\"amount_outstanding_derived\" → yes / semi"
+   ],
+   [
+    "m_deposit_account_term_and_preclosure.deposit_amount",
+    "\"deposit_amount\" → semi / null"
+   ],
+   [
+    "m_savings_product.min_required_opening_balance",
+    "\"min_required_opening_balance\" → no / semi"
+   ],
+   [
+    "m_savings_product.min_required_balance",
+    "\"min_required_balance\" → no / null"
+   ],
+   [
+    "m_savings_product.min_overdraft_for_interest_calculation",
+    "\"min_overdraft_for_interest_calculation\" → no / null"
+   ]
+  ]
+ },
+ "suggested_shapes": {
+  "yes": {
+   "AVG,COUNT,MAX,MIN,SUM": 7,
+   "AVG,MAX,MIN,SUM": 57,
+   "SUM": 9,
+   "AVG,SUM": 13,
+   "COUNT,SUM": 3,
+   "COUNT,MAX,MIN,SUM": 2,
+   "MAX,MIN,SUM": 1,
+   "AVG,MAX,SUM": 1
+  },
+  "no": {
+   "AVG,MAX,MIN,SUM": 3,
+   "MAX,MIN": 7,
+   "AVG,MAX,MIN": 20,
+   "MAX": 1,
+   "": 1,
+   "MAX,SUM": 1
+  },
+  "semi": {
+   "SUM": 5,
+   "AVG,SUM": 1,
+   "AVG,MAX,MIN,SUM": 11,
+   "MAX,MIN,SUM": 6,
+   "MAX,SUM": 1
+  }
+ }
+}
