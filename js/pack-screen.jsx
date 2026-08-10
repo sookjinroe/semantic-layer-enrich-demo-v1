@@ -20,7 +20,19 @@
   const kmono = { fontFamily: "var(--mono)" };
 
   // 팩 → REvent가 읽는 op 이벤트. 원문을 다 펼치면 화면이 안 읽히므로 요약 + 정의 목록만.
-  function packEvent(pack) {
+  // 팩 프롬프트 — index.html 이 실은 것 중 가장 높은 판을 고른다. 화면이 v2 까지만
+// 알고 있어서 v3(2026-08-07 재설계)가 헤드리스 run_pack.js 에서만 돌던 상태였다.
+// 어느 판으로 돌렸는지는 스냅샷에 그대로 적는다 — 이전에는 "pack_v1" 로 고정돼 있어
+// v2 로 돌린 산출도 v1 로 기록됐다.
+function packPrompt() {
+  const cands = [["pack_v3", window.RenderPromptPackV3],
+                 ["pack_v2", window.RenderPromptPackV2],
+                 ["pack_v1", window.RenderPromptPackV1]];
+  const hit = cands.find(([, m]) => m && m.PACK);
+  return hit ? { id: hit[0], system: hit[1].PACK } : { id: null, system: "" };
+}
+
+function packEvent(pack) {
     const cl = pack.closure || {}, rt = pack.reftable || {}, en = (pack.enum || {}).definition || {};
     const result = {
       schema: pack.schema,
@@ -89,7 +101,7 @@
       const t0 = performance.now();
       try {
         const out = await window.RenderAgentPack.run(cid, {
-          packs: PACKS, system: (window.RenderPromptPackV2 || window.RenderPromptPackV1).PACK,
+          packs: PACKS, system: packPrompt().system,
           callModel: (args) => window.RenderAPI.callModel(args, { onRetry: (a) => setNote(`재시도 ${a}회…`) }),
           onStep: () => {},
         });
@@ -115,13 +127,14 @@
     }
 
     function saveSnapshot() {
+      const pp = packPrompt();
       const snap = { version: 1, kind: "render", mode: "v3", model: window.RenderAPI.getModel(),
-        prompt_id: "pack_v1", created: new Date().toISOString(),
+        prompt_id: pp.id, created: new Date().toISOString(),
         results: Object.fromEntries(Object.entries(results).filter(([, r]) => r && r.trace)
           .map(([c, r]) => [c, { trace: r.trace, answer: r.answer }])) };
       const a = document.createElement("a");
       a.href = URL.createObjectURL(new Blob([JSON.stringify(snap)], { type: "application/json" }));
-      a.download = "pack-snapshot-v1.json"; a.click();
+      a.download = `pack-snapshot-${pp.id}.json`; a.click();
     }
     function applySnapshot(snap) {
       const res = snap && snap.results ? snap.results : snap;
