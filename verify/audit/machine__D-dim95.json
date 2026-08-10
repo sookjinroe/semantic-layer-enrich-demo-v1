@@ -1,0 +1,41 @@
+{
+ "snapshot": "verify/audit/render-snapshot-D-dim95-packv3__qwen3.5-122b-no-think.json",
+ "columns": 95,
+ "total": 7,
+ "findings": {
+  "X15_수치인데_attribute": [
+   [
+    "m_staff.image_id",
+    "type=INTEGER"
+   ],
+   [
+    "m_product_loan.grace_on_interest_periods",
+    "type=INTEGER"
+   ],
+   [
+    "m_product_loan.arrearstolerance_amount",
+    "type=NUMERIC"
+   ],
+   [
+    "m_product_loan.min_number_of_repayments",
+    "type=INTEGER"
+   ]
+  ],
+  "X11_어체_명사형": [
+   [
+    "m_product_loan.currency_digits",
+    "\"…값이며, 실제 거래 금액은 아님.\""
+   ]
+  ],
+  "X13_동명컬럼_capability_불일치": [
+   [
+    "m_office.external_id",
+    "\"external_id\" 3개 → entity / attribute"
+   ],
+   [
+    "m_office.name",
+    "\"name\" 2개 → dimension_categorical / attribute"
+   ]
+  ]
+ }
+}

@@ -1,6 +1,1010 @@
-// 생성됨: scripts/build_render_bundle.py — 직접 수정 금지. Fineract SIGNAL_STORE (584 컬럼).
+// 생성됨: scripts/build_render_bundle.py — 직접 수정 금지. Fineract SIGNAL_STORE (679 컬럼).
 window.SIGNAL_STORE = {
   "columns": {
+    "m_office.parent_id": {
+      "archetype": "자명",
+      "schema": {
+        "table": "m_office",
+        "name": "parent_id",
+        "type": "INTEGER",
+        "nullable": true,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "children",
+        "java_type": "List<Office>",
+        "is_id": false,
+        "enum": null,
+        "annotations": [
+          "@OneToMany"
+        ],
+        "format_pattern": null,
+        "join_column": "parent_id",
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": null,
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=List<Office>",
+            "field=children → Children"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 0,
+        "distinct_sample": [],
+        "inferred_format": null,
+        "null_rate": 1.0,
+        "top_values": {}
+      }
+    },
+    "m_office.name": {
+      "archetype": "자명",
+      "schema": {
+        "table": "m_office",
+        "name": "name",
+        "type": "TEXT",
+        "nullable": false,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "name",
+        "java_type": "String",
+        "is_id": false,
+        "enum": null,
+        "annotations": [],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=String",
+            "field=name → Name"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 5,
+        "distinct_sample": [
+          "Head Office",
+          "강남지점",
+          "대구지점",
+          "부산지점",
+          "인천지점"
+        ],
+        "inferred_format": null,
+        "null_rate": 0,
+        "top_values": {
+          "Head Office": 0.2,
+          "강남지점": 0.2,
+          "대구지점": 0.2,
+          "부산지점": 0.2,
+          "인천지점": 0.2
+        }
+      }
+    },
+    "m_office.hierarchy": {
+      "archetype": "자명",
+      "schema": {
+        "table": "m_office",
+        "name": "hierarchy",
+        "type": "TEXT",
+        "nullable": true,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "hierarchy",
+        "java_type": "String",
+        "is_id": false,
+        "enum": null,
+        "annotations": [],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=String",
+            "field=hierarchy → Hierarchy"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 2,
+        "distinct_sample": [
+          ".1.",
+          "."
+        ],
+        "inferred_format": null,
+        "null_rate": 0,
+        "top_values": {
+          ".1.": 0.8,
+          ".": 0.2
+        }
+      }
+    },
+    "m_office.opening_date": {
+      "archetype": "자명",
+      "schema": {
+        "table": "m_office",
+        "name": "opening_date",
+        "type": "TEXT",
+        "nullable": false,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "openingDate",
+        "java_type": "LocalDate",
+        "is_id": false,
+        "enum": null,
+        "annotations": [],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LocalDate",
+            "field=openingDate → OpeningDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 5,
+        "distinct_sample": [
+          "2021-06-05",
+          "2021-02-10",
+          "2020-04-20",
+          "2020-03-15",
+          "2009-01-01"
+        ],
+        "inferred_format": "YYYY-MM-DD",
+        "null_rate": 0,
+        "top_values": {
+          "2021-06-05": 0.2,
+          "2021-02-10": 0.2,
+          "2020-04-20": 0.2,
+          "2020-03-15": 0.2,
+          "2009-01-01": 0.2
+        }
+      }
+    },
+    "m_office.external_id": {
+      "archetype": "자명",
+      "schema": {
+        "table": "m_office",
+        "name": "external_id",
+        "type": "TEXT",
+        "nullable": true,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "externalId",
+        "java_type": "ExternalId",
+        "is_id": false,
+        "enum": null,
+        "annotations": [],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "Customer Identifier",
+          "account_type_type_enum",
+          "accrual_accounts_for_loan_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "cash_account_for_shares_type_enum",
+          "cash_accounts_for_loan_type_enum",
+          "cash_accounts_for_savings_type_enum",
+          "client_transaction_type_enum",
+          "entity_account_type_enum",
+          "glaccount_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "journal_entry_type_type_enum",
+          "loan_transaction_strategy_id",
+          "loan_transaction_type_enum",
+          "loan_type_enum",
+          "portfolio_account_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "term_period_frequency_enum",
+          "transaction_type_enum"
+        ]
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=ExternalId",
+            "field=externalId → ExternalId"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 1,
+        "distinct_sample": [
+          "1"
+        ],
+        "inferred_format": null,
+        "null_rate": 0.8,
+        "top_values": {
+          "1": 0.2
+        }
+      }
+    },
+    "m_staff.firstname": {
+      "archetype": "자명",
+      "schema": {
+        "table": "m_staff",
+        "name": "firstname",
+        "type": "TEXT",
+        "nullable": true,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "firstname",
+        "java_type": "String",
+        "is_id": false,
+        "enum": null,
+        "annotations": [],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=String",
+            "field=firstname → Firstname"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 8,
+        "distinct_sample": [
+          "철수",
+          "지영",
+          "재현",
+          "은지",
+          "영희",
+          "소영",
+          "성훈",
+          "민수"
+        ],
+        "inferred_format": null,
+        "null_rate": 0,
+        "top_values": {
+          "철수": 0.125,
+          "지영": 0.125,
+          "재현": 0.125,
+          "은지": 0.125,
+          "영희": 0.125,
+          "소영": 0.125,
+          "성훈": 0.125,
+          "민수": 0.125
+        }
+      }
+    },
+    "m_staff.lastname": {
+      "archetype": "자명",
+      "schema": {
+        "table": "m_staff",
+        "name": "lastname",
+        "type": "TEXT",
+        "nullable": true,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "lastname",
+        "java_type": "String",
+        "is_id": false,
+        "enum": null,
+        "annotations": [],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=String",
+            "field=lastname → Lastname"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 8,
+        "distinct_sample": [
+          "한",
+          "최",
+          "조",
+          "정",
+          "이",
+          "윤",
+          "박",
+          "김"
+        ],
+        "inferred_format": null,
+        "null_rate": 0,
+        "top_values": {
+          "한": 0.125,
+          "최": 0.125,
+          "조": 0.125,
+          "정": 0.125,
+          "이": 0.125,
+          "윤": 0.125,
+          "박": 0.125,
+          "김": 0.125
+        }
+      }
+    },
+    "m_staff.display_name": {
+      "archetype": "자명",
+      "schema": {
+        "table": "m_staff",
+        "name": "display_name",
+        "type": "TEXT",
+        "nullable": false,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "displayName",
+        "java_type": "String",
+        "is_id": false,
+        "enum": null,
+        "annotations": [],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=String",
+            "field=displayName → DisplayName"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 8,
+        "distinct_sample": [
+          "김철수",
+          "박민수",
+          "윤재현",
+          "이영희",
+          "정성훈",
+          "조은지",
+          "최지영",
+          "한소영"
+        ],
+        "inferred_format": null,
+        "null_rate": 0,
+        "top_values": {
+          "김철수": 0.125,
+          "박민수": 0.125,
+          "윤재현": 0.125,
+          "이영희": 0.125,
+          "정성훈": 0.125,
+          "조은지": 0.125,
+          "최지영": 0.125,
+          "한소영": 0.125
+        }
+      }
+    },
+    "m_staff.mobile_no": {
+      "archetype": "자명",
+      "schema": {
+        "table": "m_staff",
+        "name": "mobile_no",
+        "type": "TEXT",
+        "nullable": true,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "mobileNo",
+        "java_type": "String",
+        "is_id": false,
+        "enum": null,
+        "annotations": [],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=String",
+            "field=mobileNo → MobileNo"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 0,
+        "distinct_sample": [],
+        "inferred_format": null,
+        "null_rate": 1.0,
+        "top_values": {}
+      }
+    },
+    "m_staff.external_id": {
+      "archetype": "자명",
+      "schema": {
+        "table": "m_staff",
+        "name": "external_id",
+        "type": "TEXT",
+        "nullable": true,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "externalId",
+        "java_type": "String",
+        "is_id": false,
+        "enum": null,
+        "annotations": [],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=String",
+            "field=externalId → ExternalId"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 0,
+        "distinct_sample": [],
+        "inferred_format": null,
+        "null_rate": 1.0,
+        "top_values": {}
+      }
+    },
+    "m_staff.email_address": {
+      "archetype": "자명",
+      "schema": {
+        "table": "m_staff",
+        "name": "email_address",
+        "type": "TEXT",
+        "nullable": true,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "emailAddress",
+        "java_type": "String",
+        "is_id": false,
+        "enum": null,
+        "annotations": [],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=String",
+            "field=emailAddress → EmailAddress"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 0,
+        "distinct_sample": [],
+        "inferred_format": null,
+        "null_rate": 1.0,
+        "top_values": {}
+      }
+    },
+    "m_staff.office_id": {
+      "archetype": "자명",
+      "schema": {
+        "table": "m_staff",
+        "name": "office_id",
+        "type": "INTEGER",
+        "nullable": true,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "office",
+        "java_type": "Office",
+        "is_id": false,
+        "enum": null,
+        "annotations": [
+          "@ManyToOne"
+        ],
+        "format_pattern": null,
+        "join_column": "office_id",
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": null,
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Office",
+            "field=office → Office"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 3,
+        "distinct_sample": [
+          2,
+          3,
+          4
+        ],
+        "inferred_format": null,
+        "null_rate": 0,
+        "top_values": {
+          "2": 0.5,
+          "3": 0.375,
+          "4": 0.125
+        }
+      }
+    },
+    "m_staff.is_loan_officer": {
+      "archetype": "자명",
+      "schema": {
+        "table": "m_staff",
+        "name": "is_loan_officer",
+        "type": "INTEGER",
+        "nullable": false,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "loanOfficer",
+        "java_type": "boolean",
+        "is_id": false,
+        "enum": null,
+        "annotations": [],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "Customer Identifier",
+          "account_type_type_enum",
+          "accrual_accounts_for_loan_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "cash_account_for_shares_type_enum",
+          "cash_accounts_for_loan_type_enum",
+          "cash_accounts_for_savings_type_enum",
+          "client_transaction_type_enum",
+          "entity_account_type_enum",
+          "glaccount_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "journal_entry_type_type_enum",
+          "loan_transaction_strategy_id",
+          "loan_transaction_type_enum",
+          "loan_type_enum",
+          "portfolio_account_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "term_period_frequency_enum",
+          "transaction_type_enum"
+        ]
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=boolean",
+            "field=loanOfficer → LoanOfficer"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 1,
+        "distinct_sample": [
+          1
+        ],
+        "inferred_format": null,
+        "null_rate": 0,
+        "top_values": {
+          "1": 1.0
+        }
+      }
+    },
+    "m_staff.organisational_role_enum": {
+      "archetype": "충돌-크럭스",
+      "schema": {
+        "table": "m_staff",
+        "name": "organisational_role_enum",
+        "type": "INTEGER",
+        "nullable": true,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "organisationalRoleType",
+        "java_type": "Integer",
+        "is_id": false,
+        "enum": null,
+        "annotations": [],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=organisationalRoleType → OrganisationalRoleType"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 0,
+        "distinct_sample": [],
+        "inferred_format": null,
+        "null_rate": 1.0,
+        "top_values": {}
+      }
+    },
+    "m_staff.is_active": {
+      "archetype": "자명",
+      "schema": {
+        "table": "m_staff",
+        "name": "is_active",
+        "type": "INTEGER",
+        "nullable": false,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "active",
+        "java_type": "boolean",
+        "is_id": false,
+        "enum": null,
+        "annotations": [],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "Customer Identifier",
+          "account_type_type_enum",
+          "accrual_accounts_for_loan_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "cash_account_for_shares_type_enum",
+          "cash_accounts_for_loan_type_enum",
+          "cash_accounts_for_savings_type_enum",
+          "client_transaction_type_enum",
+          "entity_account_type_enum",
+          "glaccount_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "journal_entry_type_type_enum",
+          "loan_transaction_strategy_id",
+          "loan_transaction_type_enum",
+          "loan_type_enum",
+          "portfolio_account_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "term_period_frequency_enum",
+          "transaction_type_enum"
+        ]
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=boolean",
+            "field=active → Active"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 1,
+        "distinct_sample": [
+          1
+        ],
+        "inferred_format": null,
+        "null_rate": 0,
+        "top_values": {
+          "1": 1.0
+        }
+      }
+    },
+    "m_staff.joining_date": {
+      "archetype": "자명",
+      "schema": {
+        "table": "m_staff",
+        "name": "joining_date",
+        "type": "TEXT",
+        "nullable": true,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "joiningDate",
+        "java_type": "LocalDate",
+        "is_id": false,
+        "enum": null,
+        "annotations": [],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LocalDate",
+            "field=joiningDate → JoiningDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 0,
+        "distinct_sample": [],
+        "inferred_format": null,
+        "null_rate": 1.0,
+        "top_values": {}
+      }
+    },
+    "m_staff.organisational_role_parent_staff_id": {
+      "archetype": "자명",
+      "schema": {
+        "table": "m_staff",
+        "name": "organisational_role_parent_staff_id",
+        "type": "INTEGER",
+        "nullable": true,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "organisationalRoleParentStaff",
+        "java_type": "Staff",
+        "is_id": false,
+        "enum": null,
+        "annotations": [
+          "@ManyToOne"
+        ],
+        "format_pattern": null,
+        "join_column": "organisational_role_parent_staff_id",
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": null,
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Staff",
+            "field=organisationalRoleParentStaff → OrganisationalRoleParentStaff"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 0,
+        "distinct_sample": [],
+        "inferred_format": null,
+        "null_rate": 1.0,
+        "top_values": {}
+      }
+    },
+    "m_staff.image_id": {
+      "archetype": "자명",
+      "schema": {
+        "table": "m_staff",
+        "name": "image_id",
+        "type": "INTEGER",
+        "nullable": true,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "imageId",
+        "java_type": "Long",
+        "is_id": false,
+        "enum": null,
+        "annotations": [],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Long",
+            "field=imageId → ImageId"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 0,
+        "distinct_sample": [],
+        "inferred_format": null,
+        "null_rate": 1.0,
+        "top_values": {}
+      }
+    },
     "m_client.account_no": {
       "archetype": "자명",
       "schema": {
@@ -22075,6 +23079,4357 @@ window.SIGNAL_STORE = {
           "searched": [
             "java_type=AppUser",
             "field=rejectedByUser → RejectedByUser"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 0,
+        "distinct_sample": [],
+        "inferred_format": null,
+        "null_rate": 1.0,
+        "top_values": {}
+      }
+    },
+    "m_product_loan.fund_id": {
+      "archetype": "자명",
+      "schema": {
+        "table": "m_product_loan",
+        "name": "fund_id",
+        "type": "INTEGER",
+        "nullable": true,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "fund",
+        "java_type": "Fund",
+        "is_id": false,
+        "enum": null,
+        "annotations": [
+          "@ManyToOne"
+        ],
+        "format_pattern": null,
+        "join_column": "fund_id",
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": null,
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Fund",
+            "field=fund → Fund"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 0,
+        "distinct_sample": [],
+        "inferred_format": null,
+        "null_rate": 1.0,
+        "top_values": {}
+      }
+    },
+    "m_product_loan.loan_transaction_strategy_code": {
+      "archetype": "자명",
+      "schema": {
+        "table": "m_product_loan",
+        "name": "loan_transaction_strategy_code",
+        "type": "TEXT",
+        "nullable": false,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "transactionProcessingStrategyCode",
+        "java_type": "String",
+        "is_id": false,
+        "enum": null,
+        "annotations": [],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=String",
+            "field=transactionProcessingStrategyCode → TransactionProcessingStrategyCode"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 1,
+        "distinct_sample": [
+          "mifos-standard-strategy"
+        ],
+        "inferred_format": null,
+        "null_rate": 0,
+        "top_values": {
+          "mifos-standard-strategy": 1.0
+        }
+      }
+    },
+    "m_product_loan.loan_transaction_strategy_name": {
+      "archetype": "자명",
+      "schema": {
+        "table": "m_product_loan",
+        "name": "loan_transaction_strategy_name",
+        "type": "TEXT",
+        "nullable": false,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "transactionProcessingStrategyName",
+        "java_type": "String",
+        "is_id": false,
+        "enum": null,
+        "annotations": [],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=String",
+            "field=transactionProcessingStrategyName → TransactionProcessingStrategyName"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 1,
+        "distinct_sample": [
+          "-"
+        ],
+        "inferred_format": null,
+        "null_rate": 0,
+        "top_values": {
+          "-": 1.0
+        }
+      }
+    },
+    "m_product_loan.name": {
+      "archetype": "자명",
+      "schema": {
+        "table": "m_product_loan",
+        "name": "name",
+        "type": "TEXT",
+        "nullable": false,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "name",
+        "java_type": "String",
+        "is_id": false,
+        "enum": null,
+        "annotations": [],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=String",
+            "field=name → Name"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 4,
+        "distinct_sample": [
+          "긴급대출",
+          "소액대출",
+          "일반대출",
+          "주택대출"
+        ],
+        "inferred_format": null,
+        "null_rate": 0,
+        "top_values": {
+          "긴급대출": 0.25,
+          "소액대출": 0.25,
+          "일반대출": 0.25,
+          "주택대출": 0.25
+        }
+      }
+    },
+    "m_product_loan.short_name": {
+      "archetype": "자명",
+      "schema": {
+        "table": "m_product_loan",
+        "name": "short_name",
+        "type": "TEXT",
+        "nullable": false,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "shortName",
+        "java_type": "String",
+        "is_id": false,
+        "enum": null,
+        "annotations": [],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=String",
+            "field=shortName → ShortName"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 4,
+        "distinct_sample": [
+          "EMG",
+          "GNL",
+          "HSG",
+          "MCR"
+        ],
+        "inferred_format": null,
+        "null_rate": 0,
+        "top_values": {
+          "EMG": 0.25,
+          "GNL": 0.25,
+          "HSG": 0.25,
+          "MCR": 0.25
+        }
+      }
+    },
+    "m_product_loan.description": {
+      "archetype": "자명",
+      "schema": {
+        "table": "m_product_loan",
+        "name": "description",
+        "type": "TEXT",
+        "nullable": true,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "description",
+        "java_type": "String",
+        "is_id": false,
+        "enum": null,
+        "annotations": [],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=String",
+            "field=description → Description"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 0,
+        "distinct_sample": [],
+        "inferred_format": null,
+        "null_rate": 1.0,
+        "top_values": {}
+      }
+    },
+    "m_product_loan.currency_code": {
+      "archetype": "자명",
+      "schema": {
+        "table": "m_product_loan",
+        "name": "currency_code",
+        "type": "TEXT",
+        "nullable": false,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "code",
+        "java_type": "String",
+        "is_id": false,
+        "enum": null,
+        "annotations": [],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=String",
+            "field=code → Code"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 1,
+        "distinct_sample": [
+          "AED"
+        ],
+        "inferred_format": null,
+        "null_rate": 0,
+        "top_values": {
+          "AED": 1.0
+        }
+      }
+    },
+    "m_product_loan.currency_digits": {
+      "archetype": "floor",
+      "schema": {
+        "table": "m_product_loan",
+        "name": "currency_digits",
+        "type": "INTEGER",
+        "nullable": false,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "digitsAfterDecimal",
+        "java_type": "int",
+        "is_id": false,
+        "enum": null,
+        "annotations": [],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "Customer Identifier",
+          "account_type_type_enum",
+          "accrual_accounts_for_loan_type_enum",
+          "calendar_type_enum",
+          "cash_account_for_shares_type_enum",
+          "cash_accounts_for_loan_type_enum",
+          "cash_accounts_for_savings_type_enum",
+          "client_transaction_type_enum",
+          "entity_account_type_enum",
+          "glaccount_type_enum",
+          "interest_period_frequency_enum",
+          "journal_entry_type_type_enum",
+          "loan_transaction_strategy_id",
+          "loan_transaction_type_enum",
+          "loan_type_enum",
+          "portfolio_account_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "term_period_frequency_enum",
+          "transaction_type_enum"
+        ]
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=int",
+            "field=digitsAfterDecimal → DigitsAfterDecimal"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 1,
+        "distinct_sample": [
+          2
+        ],
+        "inferred_format": null,
+        "null_rate": 0,
+        "top_values": {
+          "2": 1.0
+        }
+      }
+    },
+    "m_product_loan.currency_multiplesof": {
+      "archetype": "자명",
+      "schema": {
+        "table": "m_product_loan",
+        "name": "currency_multiplesof",
+        "type": "INTEGER",
+        "nullable": true,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "inMultiplesOf",
+        "java_type": "Integer",
+        "is_id": false,
+        "enum": null,
+        "annotations": [],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=inMultiplesOf → InMultiplesOf"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 0,
+        "distinct_sample": [],
+        "inferred_format": null,
+        "null_rate": 1.0,
+        "top_values": {}
+      }
+    },
+    "m_product_loan.principal_amount": {
+      "archetype": "자명",
+      "schema": {
+        "table": "m_product_loan",
+        "name": "principal_amount",
+        "type": "NUMERIC",
+        "nullable": true,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "principal",
+        "java_type": "BigDecimal",
+        "is_id": false,
+        "enum": null,
+        "annotations": [],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=principal → Principal"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 4,
+        "distinct_sample": [
+          125000000,
+          5500000,
+          3000000,
+          1150000
+        ],
+        "inferred_format": null,
+        "null_rate": 0,
+        "top_values": {
+          "125000000": 0.25,
+          "5500000": 0.25,
+          "3000000": 0.25,
+          "1150000": 0.25
+        }
+      }
+    },
+    "m_product_loan.nominal_interest_rate_per_period": {
+      "archetype": "자명",
+      "schema": {
+        "table": "m_product_loan",
+        "name": "nominal_interest_rate_per_period",
+        "type": "NUMERIC",
+        "nullable": true,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "nominalInterestRatePerPeriod",
+        "java_type": "BigDecimal",
+        "is_id": false,
+        "enum": null,
+        "annotations": [],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=nominalInterestRatePerPeriod → NominalInterestRatePerPeriod"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 4,
+        "distinct_sample": [
+          1.5416666666666667,
+          1.25,
+          0.8333333333333334,
+          0.4166666666666667
+        ],
+        "inferred_format": null,
+        "null_rate": 0,
+        "top_values": {
+          "1.5416666666666667": 0.25,
+          "1.25": 0.25,
+          "0.8333333333333334": 0.25,
+          "0.4166666666666667": 0.25
+        }
+      }
+    },
+    "m_product_loan.interest_period_frequency_enum": {
+      "archetype": "enum-clean",
+      "schema": {
+        "table": "m_product_loan",
+        "name": "interest_period_frequency_enum",
+        "type": "INTEGER",
+        "nullable": true,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "interestPeriodFrequencyType",
+        "java_type": "PeriodFrequencyType",
+        "is_id": false,
+        "enum": null,
+        "annotations": [
+          "@Enumerated(ORDINAL)"
+        ],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": "exact_name",
+        "group": "interest_period_frequency_enum",
+        "candidates": [
+          "interest_period_frequency_enum"
+        ]
+      },
+      "enum": {
+        "definition": {
+          "found": true,
+          "type": "PeriodFrequencyType",
+          "source": "corpus/fineract-core/src/main/java/org/apache/fineract/portfolio/common/domain/PeriodFrequencyType.java",
+          "matched_by": "java_type=PeriodFrequencyType 정확 일치",
+          "values": [
+            {
+              "code": "0",
+              "constant": "DAYS",
+              "key": "periodFrequencyType.days"
+            },
+            {
+              "code": "1",
+              "constant": "WEEKS",
+              "key": "periodFrequencyType.weeks"
+            },
+            {
+              "code": "2",
+              "constant": "MONTHS",
+              "key": "periodFrequencyType.months"
+            },
+            {
+              "code": "3",
+              "constant": "YEARS",
+              "key": "periodFrequencyType.years"
+            },
+            {
+              "code": "4",
+              "constant": "WHOLE_TERM",
+              "key": "periodFrequencyType.whole_term"
+            },
+            {
+              "code": "5",
+              "constant": "INVALID",
+              "key": "periodFrequencyType.invalid"
+            }
+          ],
+          "label_note": "values[].key는 i18n 메시지 키다. 사람이 읽는 라벨은 리소스 번들에 있고 코퍼스에 없다."
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 1,
+        "distinct_sample": [
+          3
+        ],
+        "inferred_format": null,
+        "null_rate": 0,
+        "top_values": {
+          "3": 1.0
+        }
+      }
+    },
+    "m_product_loan.annual_nominal_interest_rate": {
+      "archetype": "자명",
+      "schema": {
+        "table": "m_product_loan",
+        "name": "annual_nominal_interest_rate",
+        "type": "NUMERIC",
+        "nullable": true,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "annualNominalInterestRate",
+        "java_type": "BigDecimal",
+        "is_id": false,
+        "enum": null,
+        "annotations": [],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=annualNominalInterestRate → AnnualNominalInterestRate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 4,
+        "distinct_sample": [
+          18.5,
+          15,
+          10,
+          5
+        ],
+        "inferred_format": null,
+        "null_rate": 0,
+        "top_values": {
+          "18.5": 0.25,
+          "15": 0.25,
+          "10": 0.25,
+          "5": 0.25
+        }
+      }
+    },
+    "m_product_loan.interest_method_enum": {
+      "archetype": "enum-clean",
+      "schema": {
+        "table": "m_product_loan",
+        "name": "interest_method_enum",
+        "type": "INTEGER",
+        "nullable": false,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "interestMethod",
+        "java_type": "InterestMethod",
+        "is_id": false,
+        "enum": null,
+        "annotations": [
+          "@Enumerated(ORDINAL)"
+        ],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": "exact_name",
+        "group": "interest_method_enum",
+        "candidates": [
+          "interest_method_enum"
+        ]
+      },
+      "enum": {
+        "definition": {
+          "found": true,
+          "type": "InterestMethod",
+          "source": "corpus/fineract-loan/src/main/java/org/apache/fineract/portfolio/loanproduct/domain/InterestMethod.java",
+          "matched_by": "java_type=InterestMethod 정확 일치",
+          "values": [
+            {
+              "code": "0",
+              "constant": "DECLINING_BALANCE",
+              "key": "interestType.declining.balance"
+            },
+            {
+              "code": "1",
+              "constant": "FLAT",
+              "key": "interestType.flat"
+            },
+            {
+              "code": "2",
+              "constant": "INVALID",
+              "key": "interestType.invalid"
+            }
+          ],
+          "label_note": "values[].key는 i18n 메시지 키다. 사람이 읽는 라벨은 리소스 번들에 있고 코퍼스에 없다."
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 1,
+        "distinct_sample": [
+          1
+        ],
+        "inferred_format": null,
+        "null_rate": 0,
+        "top_values": {
+          "1": 1.0
+        }
+      }
+    },
+    "m_product_loan.interest_calculated_in_period_enum": {
+      "archetype": "enum-clean",
+      "schema": {
+        "table": "m_product_loan",
+        "name": "interest_calculated_in_period_enum",
+        "type": "INTEGER",
+        "nullable": false,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "interestCalculationPeriodMethod",
+        "java_type": "InterestCalculationPeriodMethod",
+        "is_id": false,
+        "enum": null,
+        "annotations": [
+          "@Enumerated(ORDINAL)"
+        ],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": "exact_name",
+        "group": "interest_calculated_in_period_enum",
+        "candidates": [
+          "interest_calculated_in_period_enum"
+        ]
+      },
+      "enum": {
+        "definition": {
+          "found": true,
+          "type": "InterestCalculationPeriodMethod",
+          "source": "corpus/fineract-loan/src/main/java/org/apache/fineract/portfolio/loanproduct/domain/InterestCalculationPeriodMethod.java",
+          "matched_by": "java_type=InterestCalculationPeriodMethod 정확 일치",
+          "values": [
+            {
+              "code": "0",
+              "constant": "DAILY",
+              "key": "interestCalculationPeriodType.daily"
+            },
+            {
+              "code": "1",
+              "constant": "SAME_AS_REPAYMENT_PERIOD",
+              "key": "interestCalculationPeriodType.same.as.repayment.period"
+            },
+            {
+              "code": "2",
+              "constant": "INVALID",
+              "key": "interestCalculationPeriodType.invalid"
+            }
+          ],
+          "label_note": "values[].key는 i18n 메시지 키다. 사람이 읽는 라벨은 리소스 번들에 있고 코퍼스에 없다."
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 1,
+        "distinct_sample": [
+          1
+        ],
+        "inferred_format": null,
+        "null_rate": 0,
+        "top_values": {
+          "1": 1.0
+        }
+      }
+    },
+    "m_product_loan.allow_partial_period_interest_calcualtion": {
+      "archetype": "자명",
+      "schema": {
+        "table": "m_product_loan",
+        "name": "allow_partial_period_interest_calcualtion",
+        "type": "INTEGER",
+        "nullable": false,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "allowPartialPeriodInterestCalculation",
+        "java_type": "boolean",
+        "is_id": false,
+        "enum": null,
+        "annotations": [],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=boolean",
+            "field=allowPartialPeriodInterestCalculation → AllowPartialPeriodInterestCalculation"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 1,
+        "distinct_sample": [
+          0
+        ],
+        "inferred_format": null,
+        "null_rate": 0,
+        "top_values": {
+          "0": 1.0
+        }
+      }
+    },
+    "m_product_loan.repay_every": {
+      "archetype": "자명",
+      "schema": {
+        "table": "m_product_loan",
+        "name": "repay_every",
+        "type": "INTEGER",
+        "nullable": false,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "repayEvery",
+        "java_type": "Integer",
+        "is_id": false,
+        "enum": null,
+        "annotations": [],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "Customer Identifier",
+          "account_type_type_enum",
+          "accrual_accounts_for_loan_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "cash_account_for_shares_type_enum",
+          "cash_accounts_for_loan_type_enum",
+          "cash_accounts_for_savings_type_enum",
+          "client_transaction_type_enum",
+          "entity_account_type_enum",
+          "glaccount_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "journal_entry_type_type_enum",
+          "loan_transaction_strategy_id",
+          "loan_transaction_type_enum",
+          "loan_type_enum",
+          "portfolio_account_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "term_period_frequency_enum",
+          "transaction_type_enum"
+        ]
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=repayEvery → RepayEvery"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 1,
+        "distinct_sample": [
+          1
+        ],
+        "inferred_format": null,
+        "null_rate": 0,
+        "top_values": {
+          "1": 1.0
+        }
+      }
+    },
+    "m_product_loan.repayment_period_frequency_enum": {
+      "archetype": "enum-clean",
+      "schema": {
+        "table": "m_product_loan",
+        "name": "repayment_period_frequency_enum",
+        "type": "INTEGER",
+        "nullable": false,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "repaymentPeriodFrequencyType",
+        "java_type": "PeriodFrequencyType",
+        "is_id": false,
+        "enum": null,
+        "annotations": [
+          "@Enumerated(ORDINAL)"
+        ],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": "exact_name",
+        "group": "repayment_period_frequency_enum",
+        "candidates": [
+          "repayment_period_frequency_enum"
+        ]
+      },
+      "enum": {
+        "definition": {
+          "found": true,
+          "type": "PeriodFrequencyType",
+          "source": "corpus/fineract-core/src/main/java/org/apache/fineract/portfolio/common/domain/PeriodFrequencyType.java",
+          "matched_by": "java_type=PeriodFrequencyType 정확 일치",
+          "values": [
+            {
+              "code": "0",
+              "constant": "DAYS",
+              "key": "periodFrequencyType.days"
+            },
+            {
+              "code": "1",
+              "constant": "WEEKS",
+              "key": "periodFrequencyType.weeks"
+            },
+            {
+              "code": "2",
+              "constant": "MONTHS",
+              "key": "periodFrequencyType.months"
+            },
+            {
+              "code": "3",
+              "constant": "YEARS",
+              "key": "periodFrequencyType.years"
+            },
+            {
+              "code": "4",
+              "constant": "WHOLE_TERM",
+              "key": "periodFrequencyType.whole_term"
+            },
+            {
+              "code": "5",
+              "constant": "INVALID",
+              "key": "periodFrequencyType.invalid"
+            }
+          ],
+          "label_note": "values[].key는 i18n 메시지 키다. 사람이 읽는 라벨은 리소스 번들에 있고 코퍼스에 없다."
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 1,
+        "distinct_sample": [
+          2
+        ],
+        "inferred_format": null,
+        "null_rate": 0,
+        "top_values": {
+          "2": 1.0
+        }
+      }
+    },
+    "m_product_loan.number_of_repayments": {
+      "archetype": "자명",
+      "schema": {
+        "table": "m_product_loan",
+        "name": "number_of_repayments",
+        "type": "INTEGER",
+        "nullable": false,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "numberOfRepayments",
+        "java_type": "Integer",
+        "is_id": false,
+        "enum": null,
+        "annotations": [],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=numberOfRepayments → NumberOfRepayments"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 4,
+        "distinct_sample": [
+          84,
+          24,
+          12,
+          6
+        ],
+        "inferred_format": null,
+        "null_rate": 0,
+        "top_values": {
+          "84": 0.25,
+          "24": 0.25,
+          "12": 0.25,
+          "6": 0.25
+        }
+      }
+    },
+    "m_product_loan.grace_on_principal_periods": {
+      "archetype": "자명",
+      "schema": {
+        "table": "m_product_loan",
+        "name": "grace_on_principal_periods",
+        "type": "INTEGER",
+        "nullable": true,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "graceOnPrincipalPayment",
+        "java_type": "Integer",
+        "is_id": false,
+        "enum": null,
+        "annotations": [],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=graceOnPrincipalPayment → GraceOnPrincipalPayment"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 0,
+        "distinct_sample": [],
+        "inferred_format": null,
+        "null_rate": 1.0,
+        "top_values": {}
+      }
+    },
+    "m_product_loan.recurring_moratorium_principal_periods": {
+      "archetype": "자명",
+      "schema": {
+        "table": "m_product_loan",
+        "name": "recurring_moratorium_principal_periods",
+        "type": "INTEGER",
+        "nullable": true,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "recurringMoratoriumOnPrincipalPeriods",
+        "java_type": "Integer",
+        "is_id": false,
+        "enum": null,
+        "annotations": [],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=recurringMoratoriumOnPrincipalPeriods → RecurringMoratoriumOnPrincipalPeriods"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 0,
+        "distinct_sample": [],
+        "inferred_format": null,
+        "null_rate": 1.0,
+        "top_values": {}
+      }
+    },
+    "m_product_loan.grace_on_interest_periods": {
+      "archetype": "자명",
+      "schema": {
+        "table": "m_product_loan",
+        "name": "grace_on_interest_periods",
+        "type": "INTEGER",
+        "nullable": true,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "graceOnInterestPayment",
+        "java_type": "Integer",
+        "is_id": false,
+        "enum": null,
+        "annotations": [],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=graceOnInterestPayment → GraceOnInterestPayment"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 0,
+        "distinct_sample": [],
+        "inferred_format": null,
+        "null_rate": 1.0,
+        "top_values": {}
+      }
+    },
+    "m_product_loan.grace_interest_free_periods": {
+      "archetype": "자명",
+      "schema": {
+        "table": "m_product_loan",
+        "name": "grace_interest_free_periods",
+        "type": "INTEGER",
+        "nullable": true,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "graceOnInterestCharged",
+        "java_type": "Integer",
+        "is_id": false,
+        "enum": null,
+        "annotations": [],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=graceOnInterestCharged → GraceOnInterestCharged"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 0,
+        "distinct_sample": [],
+        "inferred_format": null,
+        "null_rate": 1.0,
+        "top_values": {}
+      }
+    },
+    "m_product_loan.amortization_method_enum": {
+      "archetype": "enum-clean",
+      "schema": {
+        "table": "m_product_loan",
+        "name": "amortization_method_enum",
+        "type": "INTEGER",
+        "nullable": false,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "amortizationMethod",
+        "java_type": "AmortizationMethod",
+        "is_id": false,
+        "enum": null,
+        "annotations": [
+          "@Enumerated(ORDINAL)"
+        ],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": "exact_name",
+        "group": "amortization_method_enum",
+        "candidates": [
+          "amortization_method_enum"
+        ]
+      },
+      "enum": {
+        "definition": {
+          "found": true,
+          "type": "AmortizationMethod",
+          "source": "corpus/fineract-loan/src/main/java/org/apache/fineract/portfolio/loanproduct/domain/AmortizationMethod.java",
+          "matched_by": "java_type=AmortizationMethod 정확 일치",
+          "values": [
+            {
+              "code": "0",
+              "constant": "EQUAL_PRINCIPAL",
+              "key": "amortizationType.equal.principal"
+            },
+            {
+              "code": "1",
+              "constant": "EQUAL_INSTALLMENTS",
+              "key": "amortizationType.equal.installments"
+            },
+            {
+              "code": "2",
+              "constant": "INVALID",
+              "key": "amortizationType.invalid"
+            }
+          ],
+          "label_note": "values[].key는 i18n 메시지 키다. 사람이 읽는 라벨은 리소스 번들에 있고 코퍼스에 없다."
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 1,
+        "distinct_sample": [
+          1
+        ],
+        "inferred_format": null,
+        "null_rate": 0,
+        "top_values": {
+          "1": 1.0
+        }
+      }
+    },
+    "m_product_loan.arrearstolerance_amount": {
+      "archetype": "자명",
+      "schema": {
+        "table": "m_product_loan",
+        "name": "arrearstolerance_amount",
+        "type": "NUMERIC",
+        "nullable": true,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "inArrearsTolerance",
+        "java_type": "BigDecimal",
+        "is_id": false,
+        "enum": null,
+        "annotations": [],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=inArrearsTolerance → InArrearsTolerance"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 0,
+        "distinct_sample": [],
+        "inferred_format": null,
+        "null_rate": 1.0,
+        "top_values": {}
+      }
+    },
+    "m_product_loan.grace_on_arrears_ageing": {
+      "archetype": "자명",
+      "schema": {
+        "table": "m_product_loan",
+        "name": "grace_on_arrears_ageing",
+        "type": "INTEGER",
+        "nullable": true,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "graceOnArrearsAgeing",
+        "java_type": "Integer",
+        "is_id": false,
+        "enum": null,
+        "annotations": [],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=graceOnArrearsAgeing → GraceOnArrearsAgeing"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 0,
+        "distinct_sample": [],
+        "inferred_format": null,
+        "null_rate": 1.0,
+        "top_values": {}
+      }
+    },
+    "m_product_loan.days_in_month_enum": {
+      "archetype": "충돌-크럭스",
+      "schema": {
+        "table": "m_product_loan",
+        "name": "days_in_month_enum",
+        "type": "INTEGER",
+        "nullable": false,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "daysInMonthType",
+        "java_type": "Integer",
+        "is_id": false,
+        "enum": null,
+        "annotations": [],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "Customer Identifier",
+          "account_type_type_enum",
+          "accrual_accounts_for_loan_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "cash_account_for_shares_type_enum",
+          "cash_accounts_for_loan_type_enum",
+          "cash_accounts_for_savings_type_enum",
+          "client_transaction_type_enum",
+          "entity_account_type_enum",
+          "glaccount_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "journal_entry_type_type_enum",
+          "loan_transaction_strategy_id",
+          "loan_transaction_type_enum",
+          "loan_type_enum",
+          "portfolio_account_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "term_period_frequency_enum",
+          "transaction_type_enum"
+        ]
+      },
+      "enum": {
+        "definition": {
+          "found": true,
+          "type": "DaysInMonthType",
+          "source": "corpus/fineract-core/src/main/java/org/apache/fineract/portfolio/common/domain/DaysInMonthType.java",
+          "matched_by": "field=daysInMonthType 정확 일치",
+          "values": [
+            {
+              "code": "0",
+              "constant": "INVALID",
+              "key": "DaysInMonthType.invalid"
+            },
+            {
+              "code": "1",
+              "constant": "ACTUAL",
+              "key": "DaysInMonthType.actual"
+            },
+            {
+              "code": "30",
+              "constant": "DAYS_30",
+              "key": "DaysInMonthType.days360"
+            }
+          ],
+          "label_note": "values[].key는 i18n 메시지 키다. 사람이 읽는 라벨은 리소스 번들에 있고 코퍼스에 없다."
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 1,
+        "distinct_sample": [
+          1
+        ],
+        "inferred_format": null,
+        "null_rate": 0,
+        "top_values": {
+          "1": 1.0
+        }
+      }
+    },
+    "m_product_loan.days_in_year_enum": {
+      "archetype": "충돌-크럭스",
+      "schema": {
+        "table": "m_product_loan",
+        "name": "days_in_year_enum",
+        "type": "INTEGER",
+        "nullable": false,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "daysInYearType",
+        "java_type": "Integer",
+        "is_id": false,
+        "enum": null,
+        "annotations": [],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "Customer Identifier",
+          "account_type_type_enum",
+          "accrual_accounts_for_loan_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "cash_account_for_shares_type_enum",
+          "cash_accounts_for_loan_type_enum",
+          "cash_accounts_for_savings_type_enum",
+          "client_transaction_type_enum",
+          "entity_account_type_enum",
+          "glaccount_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "journal_entry_type_type_enum",
+          "loan_transaction_strategy_id",
+          "loan_transaction_type_enum",
+          "loan_type_enum",
+          "portfolio_account_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "term_period_frequency_enum",
+          "transaction_type_enum"
+        ]
+      },
+      "enum": {
+        "definition": {
+          "found": true,
+          "type": "DaysInYearType",
+          "source": "corpus/fineract-core/src/main/java/org/apache/fineract/portfolio/common/domain/DaysInYearType.java",
+          "matched_by": "field=daysInYearType 정확 일치",
+          "values": [
+            {
+              "code": "0",
+              "constant": "INVALID",
+              "key": "DaysInYearType.invalid"
+            },
+            {
+              "code": "1",
+              "constant": "ACTUAL",
+              "key": "DaysInYearType.actual"
+            },
+            {
+              "code": "360",
+              "constant": "DAYS_360",
+              "key": "DaysInYearType.days360"
+            },
+            {
+              "code": "364",
+              "constant": "DAYS_364",
+              "key": "DaysInYearType.days364"
+            },
+            {
+              "code": "365",
+              "constant": "DAYS_365",
+              "key": "DaysInYearType.days365"
+            }
+          ],
+          "label_note": "values[].key는 i18n 메시지 키다. 사람이 읽는 라벨은 리소스 번들에 있고 코퍼스에 없다."
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 1,
+        "distinct_sample": [
+          1
+        ],
+        "inferred_format": null,
+        "null_rate": 0,
+        "top_values": {
+          "1": 1.0
+        }
+      }
+    },
+    "m_product_loan.interest_recalculation_enabled": {
+      "archetype": "자명",
+      "schema": {
+        "table": "m_product_loan",
+        "name": "interest_recalculation_enabled",
+        "type": "INTEGER",
+        "nullable": false,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "isInterestRecalculationEnabled",
+        "java_type": "boolean",
+        "is_id": false,
+        "enum": null,
+        "annotations": [],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=boolean",
+            "field=isInterestRecalculationEnabled → IsInterestRecalculationEnabled"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 1,
+        "distinct_sample": [
+          0
+        ],
+        "inferred_format": null,
+        "null_rate": 0,
+        "top_values": {
+          "0": 1.0
+        }
+      }
+    },
+    "m_product_loan.is_equal_amortization": {
+      "archetype": "자명",
+      "schema": {
+        "table": "m_product_loan",
+        "name": "is_equal_amortization",
+        "type": "INTEGER",
+        "nullable": false,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "isEqualAmortization",
+        "java_type": "boolean",
+        "is_id": false,
+        "enum": null,
+        "annotations": [],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=boolean",
+            "field=isEqualAmortization → IsEqualAmortization"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 1,
+        "distinct_sample": [
+          0
+        ],
+        "inferred_format": null,
+        "null_rate": 0,
+        "top_values": {
+          "0": 1.0
+        }
+      }
+    },
+    "m_product_loan.enable_down_payment": {
+      "archetype": "자명",
+      "schema": {
+        "table": "m_product_loan",
+        "name": "enable_down_payment",
+        "type": "INTEGER",
+        "nullable": false,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "enableDownPayment",
+        "java_type": "boolean",
+        "is_id": false,
+        "enum": null,
+        "annotations": [],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=boolean",
+            "field=enableDownPayment → EnableDownPayment"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 1,
+        "distinct_sample": [
+          0
+        ],
+        "inferred_format": null,
+        "null_rate": 0,
+        "top_values": {
+          "0": 1.0
+        }
+      }
+    },
+    "m_product_loan.disbursed_amount_percentage_for_down_payment": {
+      "archetype": "자명",
+      "schema": {
+        "table": "m_product_loan",
+        "name": "disbursed_amount_percentage_for_down_payment",
+        "type": "NUMERIC",
+        "nullable": true,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "disbursedAmountPercentageForDownPayment",
+        "java_type": "BigDecimal",
+        "is_id": false,
+        "enum": null,
+        "annotations": [],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=disbursedAmountPercentageForDownPayment → DisbursedAmountPercentageForDownPayment"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 0,
+        "distinct_sample": [],
+        "inferred_format": null,
+        "null_rate": 1.0,
+        "top_values": {}
+      }
+    },
+    "m_product_loan.enable_accrual_activity_posting": {
+      "archetype": "자명",
+      "schema": {
+        "table": "m_product_loan",
+        "name": "enable_accrual_activity_posting",
+        "type": "INTEGER",
+        "nullable": false,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "enableAccrualActivityPosting",
+        "java_type": "boolean",
+        "is_id": false,
+        "enum": null,
+        "annotations": [],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=boolean",
+            "field=enableAccrualActivityPosting → EnableAccrualActivityPosting"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 1,
+        "distinct_sample": [
+          0
+        ],
+        "inferred_format": null,
+        "null_rate": 0,
+        "top_values": {
+          "0": 1.0
+        }
+      }
+    },
+    "m_product_loan.days_in_year_custom_strategy": {
+      "archetype": "enum-clean",
+      "schema": {
+        "table": "m_product_loan",
+        "name": "days_in_year_custom_strategy",
+        "type": "TEXT",
+        "nullable": true,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "daysInYearCustomStrategy",
+        "java_type": "DaysInYearCustomStrategyType",
+        "is_id": false,
+        "enum": null,
+        "annotations": [
+          "@Enumerated(STRING)"
+        ],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=DaysInYearCustomStrategyType",
+            "field=daysInYearCustomStrategy → DaysInYearCustomStrategy"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 0,
+        "distinct_sample": [],
+        "inferred_format": null,
+        "null_rate": 1.0,
+        "top_values": {}
+      }
+    },
+    "m_product_loan.enable_income_capitalization": {
+      "archetype": "자명",
+      "schema": {
+        "table": "m_product_loan",
+        "name": "enable_income_capitalization",
+        "type": "INTEGER",
+        "nullable": false,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "enableIncomeCapitalization",
+        "java_type": "boolean",
+        "is_id": false,
+        "enum": null,
+        "annotations": [],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=boolean",
+            "field=enableIncomeCapitalization → EnableIncomeCapitalization"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 1,
+        "distinct_sample": [
+          0
+        ],
+        "inferred_format": null,
+        "null_rate": 0,
+        "top_values": {
+          "0": 1.0
+        }
+      }
+    },
+    "m_product_loan.capitalized_income_calculation_type": {
+      "archetype": "enum-clean",
+      "schema": {
+        "table": "m_product_loan",
+        "name": "capitalized_income_calculation_type",
+        "type": "TEXT",
+        "nullable": true,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "capitalizedIncomeCalculationType",
+        "java_type": "LoanCapitalizedIncomeCalculationType",
+        "is_id": false,
+        "enum": null,
+        "annotations": [
+          "@Enumerated(STRING)"
+        ],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LoanCapitalizedIncomeCalculationType",
+            "field=capitalizedIncomeCalculationType → CapitalizedIncomeCalculationType"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 0,
+        "distinct_sample": [],
+        "inferred_format": null,
+        "null_rate": 1.0,
+        "top_values": {}
+      }
+    },
+    "m_product_loan.capitalized_income_strategy": {
+      "archetype": "enum-clean",
+      "schema": {
+        "table": "m_product_loan",
+        "name": "capitalized_income_strategy",
+        "type": "TEXT",
+        "nullable": true,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "capitalizedIncomeStrategy",
+        "java_type": "LoanCapitalizedIncomeStrategy",
+        "is_id": false,
+        "enum": null,
+        "annotations": [
+          "@Enumerated(STRING)"
+        ],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LoanCapitalizedIncomeStrategy",
+            "field=capitalizedIncomeStrategy → CapitalizedIncomeStrategy"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 0,
+        "distinct_sample": [],
+        "inferred_format": null,
+        "null_rate": 1.0,
+        "top_values": {}
+      }
+    },
+    "m_product_loan.capitalized_income_type": {
+      "archetype": "enum-clean",
+      "schema": {
+        "table": "m_product_loan",
+        "name": "capitalized_income_type",
+        "type": "TEXT",
+        "nullable": true,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "capitalizedIncomeType",
+        "java_type": "LoanCapitalizedIncomeType",
+        "is_id": false,
+        "enum": null,
+        "annotations": [
+          "@Enumerated(STRING)"
+        ],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LoanCapitalizedIncomeType",
+            "field=capitalizedIncomeType → CapitalizedIncomeType"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 0,
+        "distinct_sample": [],
+        "inferred_format": null,
+        "null_rate": 1.0,
+        "top_values": {}
+      }
+    },
+    "m_product_loan.enable_buy_down_fee": {
+      "archetype": "자명",
+      "schema": {
+        "table": "m_product_loan",
+        "name": "enable_buy_down_fee",
+        "type": "INTEGER",
+        "nullable": false,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "enableBuyDownFee",
+        "java_type": "boolean",
+        "is_id": false,
+        "enum": null,
+        "annotations": [],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=boolean",
+            "field=enableBuyDownFee → EnableBuyDownFee"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 1,
+        "distinct_sample": [
+          0
+        ],
+        "inferred_format": null,
+        "null_rate": 0,
+        "top_values": {
+          "0": 1.0
+        }
+      }
+    },
+    "m_product_loan.buy_down_fee_calculation_type": {
+      "archetype": "enum-clean",
+      "schema": {
+        "table": "m_product_loan",
+        "name": "buy_down_fee_calculation_type",
+        "type": "TEXT",
+        "nullable": true,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "buyDownFeeCalculationType",
+        "java_type": "LoanBuyDownFeeCalculationType",
+        "is_id": false,
+        "enum": null,
+        "annotations": [
+          "@Enumerated(STRING)"
+        ],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LoanBuyDownFeeCalculationType",
+            "field=buyDownFeeCalculationType → BuyDownFeeCalculationType"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 0,
+        "distinct_sample": [],
+        "inferred_format": null,
+        "null_rate": 1.0,
+        "top_values": {}
+      }
+    },
+    "m_product_loan.buy_down_fee_strategy": {
+      "archetype": "enum-clean",
+      "schema": {
+        "table": "m_product_loan",
+        "name": "buy_down_fee_strategy",
+        "type": "TEXT",
+        "nullable": true,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "buyDownFeeStrategy",
+        "java_type": "LoanBuyDownFeeStrategy",
+        "is_id": false,
+        "enum": null,
+        "annotations": [
+          "@Enumerated(STRING)"
+        ],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LoanBuyDownFeeStrategy",
+            "field=buyDownFeeStrategy → BuyDownFeeStrategy"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 0,
+        "distinct_sample": [],
+        "inferred_format": null,
+        "null_rate": 1.0,
+        "top_values": {}
+      }
+    },
+    "m_product_loan.buy_down_fee_income_type": {
+      "archetype": "enum-clean",
+      "schema": {
+        "table": "m_product_loan",
+        "name": "buy_down_fee_income_type",
+        "type": "TEXT",
+        "nullable": true,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "buyDownFeeIncomeType",
+        "java_type": "LoanBuyDownFeeIncomeType",
+        "is_id": false,
+        "enum": null,
+        "annotations": [
+          "@Enumerated(STRING)"
+        ],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LoanBuyDownFeeIncomeType",
+            "field=buyDownFeeIncomeType → BuyDownFeeIncomeType"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 0,
+        "distinct_sample": [],
+        "inferred_format": null,
+        "null_rate": 1.0,
+        "top_values": {}
+      }
+    },
+    "m_product_loan.min_principal_amount": {
+      "archetype": "자명",
+      "schema": {
+        "table": "m_product_loan",
+        "name": "min_principal_amount",
+        "type": "NUMERIC",
+        "nullable": true,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "minPrincipal",
+        "java_type": "BigDecimal",
+        "is_id": false,
+        "enum": null,
+        "annotations": [],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=minPrincipal → MinPrincipal"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 3,
+        "distinct_sample": [
+          1000000,
+          50000000,
+          300000
+        ],
+        "inferred_format": null,
+        "null_rate": 0,
+        "top_values": {
+          "1000000": 0.5,
+          "50000000": 0.25,
+          "300000": 0.25
+        }
+      }
+    },
+    "m_product_loan.max_principal_amount": {
+      "archetype": "자명",
+      "schema": {
+        "table": "m_product_loan",
+        "name": "max_principal_amount",
+        "type": "NUMERIC",
+        "nullable": true,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "maxPrincipal",
+        "java_type": "BigDecimal",
+        "is_id": false,
+        "enum": null,
+        "annotations": [],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=maxPrincipal → MaxPrincipal"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 4,
+        "distinct_sample": [
+          200000000,
+          10000000,
+          5000000,
+          2000000
+        ],
+        "inferred_format": null,
+        "null_rate": 0,
+        "top_values": {
+          "200000000": 0.25,
+          "10000000": 0.25,
+          "5000000": 0.25,
+          "2000000": 0.25
+        }
+      }
+    },
+    "m_product_loan.min_nominal_interest_rate_per_period": {
+      "archetype": "자명",
+      "schema": {
+        "table": "m_product_loan",
+        "name": "min_nominal_interest_rate_per_period",
+        "type": "NUMERIC",
+        "nullable": true,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "minNominalInterestRatePerPeriod",
+        "java_type": "BigDecimal",
+        "is_id": false,
+        "enum": null,
+        "annotations": [],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=minNominalInterestRatePerPeriod → MinNominalInterestRatePerPeriod"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 0,
+        "distinct_sample": [],
+        "inferred_format": null,
+        "null_rate": 1.0,
+        "top_values": {}
+      }
+    },
+    "m_product_loan.max_nominal_interest_rate_per_period": {
+      "archetype": "자명",
+      "schema": {
+        "table": "m_product_loan",
+        "name": "max_nominal_interest_rate_per_period",
+        "type": "NUMERIC",
+        "nullable": true,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "maxNominalInterestRatePerPeriod",
+        "java_type": "BigDecimal",
+        "is_id": false,
+        "enum": null,
+        "annotations": [],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=maxNominalInterestRatePerPeriod → MaxNominalInterestRatePerPeriod"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 0,
+        "distinct_sample": [],
+        "inferred_format": null,
+        "null_rate": 1.0,
+        "top_values": {}
+      }
+    },
+    "m_product_loan.min_number_of_repayments": {
+      "archetype": "자명",
+      "schema": {
+        "table": "m_product_loan",
+        "name": "min_number_of_repayments",
+        "type": "INTEGER",
+        "nullable": true,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "minNumberOfRepayments",
+        "java_type": "Integer",
+        "is_id": false,
+        "enum": null,
+        "annotations": [],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=minNumberOfRepayments → MinNumberOfRepayments"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 0,
+        "distinct_sample": [],
+        "inferred_format": null,
+        "null_rate": 1.0,
+        "top_values": {}
+      }
+    },
+    "m_product_loan.max_number_of_repayments": {
+      "archetype": "자명",
+      "schema": {
+        "table": "m_product_loan",
+        "name": "max_number_of_repayments",
+        "type": "INTEGER",
+        "nullable": true,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "maxNumberOfRepayments",
+        "java_type": "Integer",
+        "is_id": false,
+        "enum": null,
+        "annotations": [],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=maxNumberOfRepayments → MaxNumberOfRepayments"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 0,
+        "distinct_sample": [],
+        "inferred_format": null,
+        "null_rate": 1.0,
+        "top_values": {}
+      }
+    },
+    "m_product_loan.accounting_type": {
+      "archetype": "enum-clean",
+      "schema": {
+        "table": "m_product_loan",
+        "name": "accounting_type",
+        "type": "INTEGER",
+        "nullable": false,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "accountingRule",
+        "java_type": "AccountingRuleType",
+        "is_id": false,
+        "enum": null,
+        "annotations": [],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "Customer Identifier",
+          "account_type_type_enum",
+          "accrual_accounts_for_loan_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "cash_account_for_shares_type_enum",
+          "cash_accounts_for_loan_type_enum",
+          "cash_accounts_for_savings_type_enum",
+          "client_transaction_type_enum",
+          "entity_account_type_enum",
+          "glaccount_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "journal_entry_type_type_enum",
+          "loan_transaction_strategy_id",
+          "loan_transaction_type_enum",
+          "loan_type_enum",
+          "portfolio_account_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "term_period_frequency_enum",
+          "transaction_type_enum"
+        ]
+      },
+      "enum": {
+        "definition": {
+          "found": true,
+          "type": "AccountingRuleType",
+          "source": "corpus/fineract-core/src/main/java/org/apache/fineract/accounting/common/AccountingRuleType.java",
+          "matched_by": "java_type=AccountingRuleType 정확 일치",
+          "values": [
+            {
+              "code": "1",
+              "constant": "NONE",
+              "key": "accountingRuleType.none"
+            },
+            {
+              "code": "2",
+              "constant": "CASH_BASED",
+              "key": "accountingRuleType.cash"
+            },
+            {
+              "code": "3",
+              "constant": "ACCRUAL_PERIODIC",
+              "key": "accountingRuleType.accrual.periodic"
+            },
+            {
+              "code": "4",
+              "constant": "ACCRUAL_UPFRONT",
+              "key": "accountingRuleType.accrual.upfront"
+            }
+          ],
+          "label_note": "values[].key는 i18n 메시지 키다. 사람이 읽는 라벨은 리소스 번들에 있고 코퍼스에 없다."
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 1,
+        "distinct_sample": [
+          1
+        ],
+        "inferred_format": null,
+        "null_rate": 0,
+        "top_values": {
+          "1": 1.0
+        }
+      }
+    },
+    "m_product_loan.include_in_borrower_cycle": {
+      "archetype": "자명",
+      "schema": {
+        "table": "m_product_loan",
+        "name": "include_in_borrower_cycle",
+        "type": "INTEGER",
+        "nullable": false,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "includeInBorrowerCycle",
+        "java_type": "boolean",
+        "is_id": false,
+        "enum": null,
+        "annotations": [],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=boolean",
+            "field=includeInBorrowerCycle → IncludeInBorrowerCycle"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 1,
+        "distinct_sample": [
+          0
+        ],
+        "inferred_format": null,
+        "null_rate": 0,
+        "top_values": {
+          "0": 1.0
+        }
+      }
+    },
+    "m_product_loan.use_borrower_cycle": {
+      "archetype": "자명",
+      "schema": {
+        "table": "m_product_loan",
+        "name": "use_borrower_cycle",
+        "type": "INTEGER",
+        "nullable": false,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "useBorrowerCycle",
+        "java_type": "boolean",
+        "is_id": false,
+        "enum": null,
+        "annotations": [],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=boolean",
+            "field=useBorrowerCycle → UseBorrowerCycle"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 1,
+        "distinct_sample": [
+          0
+        ],
+        "inferred_format": null,
+        "null_rate": 0,
+        "top_values": {
+          "0": 1.0
+        }
+      }
+    },
+    "m_product_loan.allow_multiple_disbursals": {
+      "archetype": "자명",
+      "schema": {
+        "table": "m_product_loan",
+        "name": "allow_multiple_disbursals",
+        "type": "INTEGER",
+        "nullable": false,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "multiDisburseLoan",
+        "java_type": "boolean",
+        "is_id": false,
+        "enum": null,
+        "annotations": [],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=boolean",
+            "field=multiDisburseLoan → MultiDisburseLoan"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 1,
+        "distinct_sample": [
+          0
+        ],
+        "inferred_format": null,
+        "null_rate": 0,
+        "top_values": {
+          "0": 1.0
+        }
+      }
+    },
+    "m_product_loan.max_disbursals": {
+      "archetype": "자명",
+      "schema": {
+        "table": "m_product_loan",
+        "name": "max_disbursals",
+        "type": "INTEGER",
+        "nullable": true,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "maxTrancheCount",
+        "java_type": "Integer",
+        "is_id": false,
+        "enum": null,
+        "annotations": [],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=maxTrancheCount → MaxTrancheCount"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 0,
+        "distinct_sample": [],
+        "inferred_format": null,
+        "null_rate": 1.0,
+        "top_values": {}
+      }
+    },
+    "m_product_loan.max_outstanding_loan_balance": {
+      "archetype": "lineage",
+      "schema": {
+        "table": "m_product_loan",
+        "name": "max_outstanding_loan_balance",
+        "type": "NUMERIC",
+        "nullable": true,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "outstandingLoanBalance",
+        "java_type": "BigDecimal",
+        "is_id": false,
+        "enum": null,
+        "annotations": [],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=outstandingLoanBalance → OutstandingLoanBalance"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 0,
+        "distinct_sample": [],
+        "inferred_format": null,
+        "null_rate": 1.0,
+        "top_values": {}
+      }
+    },
+    "m_product_loan.allow_full_term_for_tranche": {
+      "archetype": "자명",
+      "schema": {
+        "table": "m_product_loan",
+        "name": "allow_full_term_for_tranche",
+        "type": "INTEGER",
+        "nullable": false,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "allowFullTermForTranche",
+        "java_type": "boolean",
+        "is_id": false,
+        "enum": null,
+        "annotations": [],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=boolean",
+            "field=allowFullTermForTranche → AllowFullTermForTranche"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 1,
+        "distinct_sample": [
+          0
+        ],
+        "inferred_format": null,
+        "null_rate": 0,
+        "top_values": {
+          "0": 1.0
+        }
+      }
+    },
+    "m_product_loan.start_date": {
+      "archetype": "자명",
+      "schema": {
+        "table": "m_product_loan",
+        "name": "start_date",
+        "type": "TEXT",
+        "nullable": true,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "startDate",
+        "java_type": "LocalDate",
+        "is_id": false,
+        "enum": null,
+        "annotations": [],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LocalDate",
+            "field=startDate → StartDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 0,
+        "distinct_sample": [],
+        "inferred_format": null,
+        "null_rate": 1.0,
+        "top_values": {}
+      }
+    },
+    "m_product_loan.close_date": {
+      "archetype": "자명",
+      "schema": {
+        "table": "m_product_loan",
+        "name": "close_date",
+        "type": "TEXT",
+        "nullable": true,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "closeDate",
+        "java_type": "LocalDate",
+        "is_id": false,
+        "enum": null,
+        "annotations": [],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=LocalDate",
+            "field=closeDate → CloseDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 0,
+        "distinct_sample": [],
+        "inferred_format": null,
+        "null_rate": 1.0,
+        "top_values": {}
+      }
+    },
+    "m_product_loan.external_id": {
+      "archetype": "자명",
+      "schema": {
+        "table": "m_product_loan",
+        "name": "external_id",
+        "type": "TEXT",
+        "nullable": true,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "externalId",
+        "java_type": "ExternalId",
+        "is_id": false,
+        "enum": null,
+        "annotations": [],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=ExternalId",
+            "field=externalId → ExternalId"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 0,
+        "distinct_sample": [],
+        "inferred_format": null,
+        "null_rate": 1.0,
+        "top_values": {}
+      }
+    },
+    "m_product_loan.overdue_days_for_npa": {
+      "archetype": "자명",
+      "schema": {
+        "table": "m_product_loan",
+        "name": "overdue_days_for_npa",
+        "type": "INTEGER",
+        "nullable": true,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "overdueDaysForNPA",
+        "java_type": "Integer",
+        "is_id": false,
+        "enum": null,
+        "annotations": [],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=overdueDaysForNPA → OverdueDaysForNPA"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 0,
+        "distinct_sample": [],
+        "inferred_format": null,
+        "null_rate": 1.0,
+        "top_values": {}
+      }
+    },
+    "m_product_loan.min_days_between_disbursal_and_first_repayment": {
+      "archetype": "자명",
+      "schema": {
+        "table": "m_product_loan",
+        "name": "min_days_between_disbursal_and_first_repayment",
+        "type": "INTEGER",
+        "nullable": true,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "minimumDaysBetweenDisbursalAndFirstRepayment",
+        "java_type": "Integer",
+        "is_id": false,
+        "enum": null,
+        "annotations": [],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=minimumDaysBetweenDisbursalAndFirstRepayment → MinimumDaysBetweenDisbursalAndFirstRepayment"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 0,
+        "distinct_sample": [],
+        "inferred_format": null,
+        "null_rate": 1.0,
+        "top_values": {}
+      }
+    },
+    "m_product_loan.hold_guarantee_funds": {
+      "archetype": "자명",
+      "schema": {
+        "table": "m_product_loan",
+        "name": "hold_guarantee_funds",
+        "type": "INTEGER",
+        "nullable": false,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "holdGuaranteeFunds",
+        "java_type": "boolean",
+        "is_id": false,
+        "enum": null,
+        "annotations": [],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=boolean",
+            "field=holdGuaranteeFunds → HoldGuaranteeFunds"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 1,
+        "distinct_sample": [
+          0
+        ],
+        "inferred_format": null,
+        "null_rate": 0,
+        "top_values": {
+          "0": 1.0
+        }
+      }
+    },
+    "m_product_loan.principal_threshold_for_last_installment": {
+      "archetype": "자명",
+      "schema": {
+        "table": "m_product_loan",
+        "name": "principal_threshold_for_last_installment",
+        "type": "NUMERIC",
+        "nullable": false,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "principalThresholdForLastInstallment",
+        "java_type": "BigDecimal",
+        "is_id": false,
+        "enum": null,
+        "annotations": [],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=principalThresholdForLastInstallment → PrincipalThresholdForLastInstallment"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 1,
+        "distinct_sample": [
+          50
+        ],
+        "inferred_format": null,
+        "null_rate": 0,
+        "top_values": {
+          "50": 1.0
+        }
+      }
+    },
+    "m_product_loan.account_moves_out_of_npa_only_on_arrears_completion": {
+      "archetype": "자명",
+      "schema": {
+        "table": "m_product_loan",
+        "name": "account_moves_out_of_npa_only_on_arrears_completion",
+        "type": "INTEGER",
+        "nullable": false,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "accountMovesOutOfNPAOnlyOnArrearsCompletion",
+        "java_type": "boolean",
+        "is_id": false,
+        "enum": null,
+        "annotations": [],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=boolean",
+            "field=accountMovesOutOfNPAOnlyOnArrearsCompletion → AccountMovesOutOfNPAOnlyOnArrearsCompletion"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 1,
+        "distinct_sample": [
+          0
+        ],
+        "inferred_format": null,
+        "null_rate": 0,
+        "top_values": {
+          "0": 1.0
+        }
+      }
+    },
+    "m_product_loan.can_define_fixed_emi_amount": {
+      "archetype": "자명",
+      "schema": {
+        "table": "m_product_loan",
+        "name": "can_define_fixed_emi_amount",
+        "type": "INTEGER",
+        "nullable": false,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "canDefineInstallmentAmount",
+        "java_type": "boolean",
+        "is_id": false,
+        "enum": null,
+        "annotations": [],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=boolean",
+            "field=canDefineInstallmentAmount → CanDefineInstallmentAmount"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 1,
+        "distinct_sample": [
+          0
+        ],
+        "inferred_format": null,
+        "null_rate": 0,
+        "top_values": {
+          "0": 1.0
+        }
+      }
+    },
+    "m_product_loan.is_linked_to_floating_interest_rates": {
+      "archetype": "자명",
+      "schema": {
+        "table": "m_product_loan",
+        "name": "is_linked_to_floating_interest_rates",
+        "type": "INTEGER",
+        "nullable": false,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "isLinkedToFloatingInterestRate",
+        "java_type": "boolean",
+        "is_id": false,
+        "enum": null,
+        "annotations": [],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=boolean",
+            "field=isLinkedToFloatingInterestRate → IsLinkedToFloatingInterestRate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 1,
+        "distinct_sample": [
+          0
+        ],
+        "inferred_format": null,
+        "null_rate": 0,
+        "top_values": {
+          "0": 1.0
+        }
+      }
+    },
+    "m_product_loan.allow_variabe_installments": {
+      "archetype": "자명",
+      "schema": {
+        "table": "m_product_loan",
+        "name": "allow_variabe_installments",
+        "type": "INTEGER",
+        "nullable": false,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "allowVariabeInstallments",
+        "java_type": "boolean",
+        "is_id": false,
+        "enum": null,
+        "annotations": [],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=boolean",
+            "field=allowVariabeInstallments → AllowVariabeInstallments"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 1,
+        "distinct_sample": [
+          0
+        ],
+        "inferred_format": null,
+        "null_rate": 0,
+        "top_values": {
+          "0": 1.0
+        }
+      }
+    },
+    "m_product_loan.sync_expected_with_disbursement_date": {
+      "archetype": "lineage",
+      "schema": {
+        "table": "m_product_loan",
+        "name": "sync_expected_with_disbursement_date",
+        "type": "INTEGER",
+        "nullable": true,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "syncExpectedWithDisbursementDate",
+        "java_type": "boolean",
+        "is_id": false,
+        "enum": null,
+        "annotations": [],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=boolean",
+            "field=syncExpectedWithDisbursementDate → SyncExpectedWithDisbursementDate"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 1,
+        "distinct_sample": [
+          0
+        ],
+        "inferred_format": null,
+        "null_rate": 0,
+        "top_values": {
+          "0": 1.0
+        }
+      }
+    },
+    "m_product_loan.can_use_for_topup": {
+      "archetype": "자명",
+      "schema": {
+        "table": "m_product_loan",
+        "name": "can_use_for_topup",
+        "type": "INTEGER",
+        "nullable": false,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "canUseForTopup",
+        "java_type": "boolean",
+        "is_id": false,
+        "enum": null,
+        "annotations": [],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=boolean",
+            "field=canUseForTopup → CanUseForTopup"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 1,
+        "distinct_sample": [
+          0
+        ],
+        "inferred_format": null,
+        "null_rate": 0,
+        "top_values": {
+          "0": 1.0
+        }
+      }
+    },
+    "m_product_loan.fixed_principal_percentage_per_installment": {
+      "archetype": "자명",
+      "schema": {
+        "table": "m_product_loan",
+        "name": "fixed_principal_percentage_per_installment",
+        "type": "NUMERIC",
+        "nullable": true,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "fixedPrincipalPercentagePerInstallment",
+        "java_type": "BigDecimal",
+        "is_id": false,
+        "enum": null,
+        "annotations": [],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=BigDecimal",
+            "field=fixedPrincipalPercentagePerInstallment → FixedPrincipalPercentagePerInstallment"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 0,
+        "distinct_sample": [],
+        "inferred_format": null,
+        "null_rate": 1.0,
+        "top_values": {}
+      }
+    },
+    "m_product_loan.disallow_expected_disbursements": {
+      "archetype": "lineage",
+      "schema": {
+        "table": "m_product_loan",
+        "name": "disallow_expected_disbursements",
+        "type": "INTEGER",
+        "nullable": false,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "disallowExpectedDisbursements",
+        "java_type": "boolean",
+        "is_id": false,
+        "enum": null,
+        "annotations": [],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=boolean",
+            "field=disallowExpectedDisbursements → DisallowExpectedDisbursements"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 1,
+        "distinct_sample": [
+          0
+        ],
+        "inferred_format": null,
+        "null_rate": 0,
+        "top_values": {
+          "0": 1.0
+        }
+      }
+    },
+    "m_product_loan.allow_approved_disbursed_amounts_over_applied": {
+      "archetype": "자명",
+      "schema": {
+        "table": "m_product_loan",
+        "name": "allow_approved_disbursed_amounts_over_applied",
+        "type": "INTEGER",
+        "nullable": false,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "allowApprovedDisbursedAmountsOverApplied",
+        "java_type": "boolean",
+        "is_id": false,
+        "enum": null,
+        "annotations": [],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=boolean",
+            "field=allowApprovedDisbursedAmountsOverApplied → AllowApprovedDisbursedAmountsOverApplied"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 1,
+        "distinct_sample": [
+          0
+        ],
+        "inferred_format": null,
+        "null_rate": 0,
+        "top_values": {
+          "0": 1.0
+        }
+      }
+    },
+    "m_product_loan.over_applied_calculation_type": {
+      "archetype": "자명",
+      "schema": {
+        "table": "m_product_loan",
+        "name": "over_applied_calculation_type",
+        "type": "TEXT",
+        "nullable": true,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "overAppliedCalculationType",
+        "java_type": "String",
+        "is_id": false,
+        "enum": null,
+        "annotations": [],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=String",
+            "field=overAppliedCalculationType → OverAppliedCalculationType"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 0,
+        "distinct_sample": [],
+        "inferred_format": null,
+        "null_rate": 1.0,
+        "top_values": {}
+      }
+    },
+    "m_product_loan.over_applied_number": {
+      "archetype": "자명",
+      "schema": {
+        "table": "m_product_loan",
+        "name": "over_applied_number",
+        "type": "INTEGER",
+        "nullable": true,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "overAppliedNumber",
+        "java_type": "Integer",
+        "is_id": false,
+        "enum": null,
+        "annotations": [],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=overAppliedNumber → OverAppliedNumber"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 0,
+        "distinct_sample": [],
+        "inferred_format": null,
+        "null_rate": 1.0,
+        "top_values": {}
+      }
+    },
+    "m_product_loan.delinquency_bucket_id": {
+      "archetype": "자명",
+      "schema": {
+        "table": "m_product_loan",
+        "name": "delinquency_bucket_id",
+        "type": "INTEGER",
+        "nullable": true,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "delinquencyBucket",
+        "java_type": "DelinquencyBucket",
+        "is_id": false,
+        "enum": null,
+        "annotations": [
+          "@ManyToOne"
+        ],
+        "format_pattern": null,
+        "join_column": "delinquency_bucket_id",
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": null,
+        "kind": "entity_fk",
+        "note": "참조·감사 컬럼 — 코드사전 대상이 아님(값은 데이터 증가에 따라 늘어남)"
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=DelinquencyBucket",
+            "field=delinquencyBucket → DelinquencyBucket"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 0,
+        "distinct_sample": [],
+        "inferred_format": null,
+        "null_rate": 1.0,
+        "top_values": {}
+      }
+    },
+    "m_product_loan.enable_installment_level_delinquency": {
+      "archetype": "자명",
+      "schema": {
+        "table": "m_product_loan",
+        "name": "enable_installment_level_delinquency",
+        "type": "INTEGER",
+        "nullable": false,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "enableInstallmentLevelDelinquency",
+        "java_type": "boolean",
+        "is_id": false,
+        "enum": null,
+        "annotations": [],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": "value_only",
+        "group": null,
+        "candidates": [
+          "account_type_type_enum",
+          "amortization_method_enum",
+          "calendar_type_enum",
+          "interest_calculated_in_period_enum",
+          "interest_method_enum",
+          "loan_status_id",
+          "loan_transaction_type_enum",
+          "processing_result_enum",
+          "repayment_period_frequency_enum",
+          "savings_transaction_type_enum",
+          "status_enum",
+          "term_period_frequency_enum"
+        ]
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=boolean",
+            "field=enableInstallmentLevelDelinquency → EnableInstallmentLevelDelinquency"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 1,
+        "distinct_sample": [
+          0
+        ],
+        "inferred_format": null,
+        "null_rate": 0,
+        "top_values": {
+          "0": 1.0
+        }
+      }
+    },
+    "m_product_loan.due_days_for_repayment_event": {
+      "archetype": "자명",
+      "schema": {
+        "table": "m_product_loan",
+        "name": "due_days_for_repayment_event",
+        "type": "INTEGER",
+        "nullable": true,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "dueDaysForRepaymentEvent",
+        "java_type": "Integer",
+        "is_id": false,
+        "enum": null,
+        "annotations": [],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=dueDaysForRepaymentEvent → DueDaysForRepaymentEvent"
+          ],
+          "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
+        },
+        "candidates": []
+      },
+      "profile": {
+        "present": true,
+        "cardinality": 0,
+        "distinct_sample": [],
+        "inferred_format": null,
+        "null_rate": 1.0,
+        "top_values": {}
+      }
+    },
+    "m_product_loan.overdue_days_for_repayment_event": {
+      "archetype": "자명",
+      "schema": {
+        "table": "m_product_loan",
+        "name": "overdue_days_for_repayment_event",
+        "type": "INTEGER",
+        "nullable": true,
+        "pk": false,
+        "fk": null
+      },
+      "orm": {
+        "present": true,
+        "field": "overDueDaysForRepaymentEvent",
+        "java_type": "Integer",
+        "is_id": false,
+        "enum": null,
+        "annotations": [],
+        "format_pattern": null,
+        "join_column": null,
+        "deprecated": false
+      },
+      "reftable": {
+        "present": false,
+        "link": null
+      },
+      "enum": {
+        "definition": {
+          "found": false,
+          "searched": [
+            "java_type=Integer",
+            "field=overDueDaysForRepaymentEvent → OverDueDaysForRepaymentEvent"
           ],
           "note": "이름이 일치하는 enum 선언 없음 — 다른 이름의 정의가 있을 수 있다(폐포 미탐색)"
         },

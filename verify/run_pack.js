@@ -62,6 +62,14 @@ async function callModel({ system, user }) {
 
 (async () => {
   let cids = Object.keys(PACKS);
+  // --tables 로 테이블을 좁힌다. 슬라이스를 넓혔을 때 신규 컬럼만 돌리기 위한 것이다 —
+  // 동결된 기존 산출을 다시 만들 이유가 없고, 재실행하면 그 자체가 기준선 변경이 된다
+  // (2026-08-10 차원 테이블 편입: m_office·m_product_loan·m_staff 95컬럼).
+  const ONLY_TABLES = arg("tables", "");
+  if (ONLY_TABLES) {
+    const want = new Set(ONLY_TABLES.split(",").map((s) => s.trim()).filter(Boolean));
+    cids = cids.filter((c) => want.has(c.split(".")[0]));
+  }
   if (LIMIT) cids = cids.slice(0, LIMIT);
   console.log(`model ${MODEL} · prompt ${PROMPT} · 컬럼 ${cids.length} · 동시 ${CONC}`);
   const results = {};
