@@ -1,0 +1,697 @@
+{
+ "snapshot": "verify/audit/render-snapshot-B-agentic-newmat-584__qwen3.5-122b-no-think.json",
+ "columns": 584,
+ "total": 170,
+ "findings": {
+  "X11_어체_명사형": [
+   [
+    "m_client.firstname",
+    "\"…명, 또는 오기)를 확인해야 함.\""
+   ],
+   [
+    "m_client.status_enum",
+    "\"…(직업 분류)과 혼동하지 말 것.\""
+   ],
+   [
+    "m_client.rejectedon_userid",
+    "\"…현재 데이터는 모두 비어 있음.\""
+   ],
+   [
+    "m_client.withdraw_reason_cv_id",
+    "\"…또는 서류 분실(28)인 경우임.\""
+   ],
+   [
+    "m_client.reactivated_on_userid",
+    "\"…활동 처리가 드문 경우에 사용됨.\""
+   ],
+   [
+    "m_client_identifier.status",
+    "\"… 없어 매핑 정의 미확인 상태임.\""
+   ],
+   [
+    "glim_accounts.application_id",
+    "\"…져 있어 실제 사용 이력이 없음.\""
+   ],
+   [
+    "m_loan.loan_type_enum",
+    "\"…터에는 개인 계좌(1)만 존재함.\""
+   ],
+   [
+    "m_loan.loan_transaction_strategy_code",
+    "\"…범주형 차원으로 분류할 수 있음.\""
+   ],
+   [
+    "m_loan.product_id",
+    "\"…로, 상품 명세서를 참조해야 함.\""
+   ],
+   [
+    "m_loan.repayment_period_frequency_enum",
+    "\"… 조회 시 제외 대상일 수 있음.\""
+   ],
+   [
+    "m_loan.grace_on_interest_periods",
+    "\"…현재 데이터는 모두 비어 있음.\""
+   ],
+   [
+    "m_loan.interest_recalculation_enabled",
+    "\"…능이 비활성화되어 있음(값 0).\""
+   ],
+   [
+    "m_loan.grace_interest_free_periods",
+    "\"…사용 이력 부재일 가능성이 높음.\""
+   ],
+   [
+    "m_loan.enable_down_payment",
+    "\"…원 대상 대출')에 활용 가능함.\""
+   ],
+   [
+    "m_loan.is_equal_amortization",
+    "\"…이 값이 참이 되는 것으로 보임.\""
+   ],
+   [
+    "m_loan.enable_income_capitalization",
+    "\"…채워져 있어 기능 미사용 상태임.\""
+   ],
+   [
+    "m_loan.term_frequency",
+    "\"… 없고 수치 자체가 의미를 가짐.\""
+   ],
+   [
+    "m_loan.withdrawnon_date",
+    "\"… 레거시 구조의 잔재일 수 있음.\""
+   ],
+   [
+    "m_loan.disbursedon_date",
+    "\"… 상태이므로 비어 있을 수 있음.\""
+   ],
+   [
+    "m_loan.withdrawnon_userid",
+    "\"…비어 있음(철회된 사례가 적음).\""
+   ],
+   [
+    "m_loan.principal_outstanding_derived",
+    "\"… 데이터가 없음(모든 값이 0).\""
+   ],
+   [
+    "m_loan.fee_charges_repaid_derived",
+    "\"… 분석상 금액 측정값으로 확인됨.\""
+   ],
+   [
+    "m_loan.total_expected_repayment_derived",
+    "\"…되지 않은 상태일 가능성이 높음.\""
+   ],
+   [
+    "m_loan.total_expected_costofloan_derived",
+    "\"…해 전 행이 0으로 채워져 있음.\""
+   ],
+   [
+    "m_loan.is_npa",
+    "\"…만 포함되도록 필터링됨을 확인함.\""
+   ],
+   [
+    "m_loan.is_floating_interest_rate",
+    "\"…서 사용 여부가 제한될 수 있음.\""
+   ],
+   [
+    "m_loan.interest_recalcualated_on",
+    "\"…자 계산 기준점으로 대체 사용됨.\""
+   ],
+   [
+    "m_loan.is_topup",
+    "\"… 없으나, 구조적 정의는 명확함.\""
+   ],
+   [
+    "m_loan.is_fraud",
+    "\"…가 없거나 입력되지 않은 상태임.\""
+   ],
+   [
+    "m_loan.enable_installment_level_delinquency",
+    "\"… 따라 활성화될 수 있는 구조임.\""
+   ],
+   [
+    "m_loan.last_modified_on_utc",
+    "\"…:SS' 형식으로 저장되어 있음.\""
+   ],
+   [
+    "m_loan_amortization_allocation_mapping.loan_id",
+    "\"…여 식별자로서의 정체성은 명확함.\""
+   ],
+   [
+    "m_loan_charge.calculation_percentage",
+    "\"…LL)에는 해당 값이 비어 있음.\""
+   ],
+   [
+    "m_loan_charge.charge_payment_mode_enum",
+    "\"… 내 표준 코드 매핑으로 확인됨.\""
+   ],
+   [
+    "m_loan_charge.amount_paid_derived",
+    "\"…터에서는 미납 상태라 비어 있음.\""
+   ],
+   [
+    "m_loan_charge.is_penalty",
+    "\"… 33%가 벌금 항목으로 분류됨.\""
+   ],
+   [
+    "m_loan_charge.is_paid_derived",
+    "\"…이스에 명시적으로 존재하지 않음.\""
+   ],
+   [
+    "m_loan_charge.waived",
+    "\"…템 정의상 면제(true) 가능.\""
+   ],
+   [
+    "m_loan_charge_paid_by.installment_number",
+    "\"…에 없음)의 분포가 고르지 않음.\""
+   ],
+   [
+    "m_loan_collateral_management.loan_id",
+    "\"… 담보가 존재할 수 있는 구조임.\""
+   ],
+   [
+    "m_loan_installment_charge.amount_outstanding_derived",
+    "\"…있으나, 금액 측정값으로 사용됨.\""
+   ],
+   [
+    "m_loan_installment_charge.amount_writtenoff_derived",
+    "\"…기록되지 않았다(전체 NULL).\""
+   ],
+   [
+    "m_loan_installment_charge.waived",
+    "\"… 면제(true) 상태도 지원함.\""
+   ],
+   [
+    "m_loan_recalculation_details.rest_frequency_nth_day_enum",
+    "\"…, -1(마지막) 의 값을 가짐.\""
+   ],
+   [
+    "m_loan_recalculation_details.compounding_frequency_on_day",
+    "\"…스템 정의상 정수형 날짜 필드임.\""
+   ],
+   [
+    "m_loan_recalculation_details.is_compounding_to_be_posted_as_transaction",
+    "\"…(설정 안 됨)으로 채워져 있음.\""
+   ],
+   [
+    "m_loan_officer_assignment_history.start_date",
+    "\"…YY-MM-DD 형식의 날짜 값.\""
+   ],
+   [
+    "m_loan_officer_assignment_history.end_date",
+    "\"…MM-DD 형식 텍스트로 저장됨.\""
+   ],
+   [
+    "m_loan_officer_assignment_history.createdby_id",
+    "\"…등)에 한정되는지 명확하지 않음.\""
+   ],
+   [
+    "m_loan_overdue_installment_charge.frequency_number",
+    "\"…몇 번째인지를 추적하는 데 쓰임.\""
+   ],
+   [
+    "m_loan_repayment_schedule.principal_writtenoff_derived",
+    "\"… 집계 및 필터링에 사용 가능함.\""
+   ],
+   [
+    "m_loan_repayment_schedule.penalty_charges_writtenoff_derived",
+    "\"… 정의상 금액 측정값으로 사용됨.\""
+   ],
+   [
+    "m_loan_repayment_schedule.recalculated_interest_component",
+    "\"… 미적용(0)으로 고정되어 있음.\""
+   ],
+   [
+    "m_loan_repayment_schedule.created_on_utc",
+    "\"…근 생성 건 필터링 등에 사용됨.\""
+   ],
+   [
+    "m_loan_repayment_schedule.is_down_payment",
+    "\"…럼명 및 ORM 선언으로 명확함.\""
+   ],
+   [
+    "m_loan_repayment_schedule.credited_interest",
+    "\"… 채워지는 measure 컬럼임.\""
+   ],
+   [
+    "m_loan_term_variations.is_active",
+    "\"…시 이 컬럼을 기준으로 필터링함.\""
+   ],
+   [
+    "m_loan_term_variations.is_specific_to_installment",
+    "\"…균등 상환 등) 상태임을 시사함.\""
+   ],
+   [
+    "m_loan_term_variations.parent_id",
+    "\"…건 ID를 참조할 것으로 추정됨.\""
+   ],
+   [
+    "m_loan_term_variations.last_modified_by",
+    "\"…초기 설정 상태일 가능성이 높음.\""
+   ],
+   [
+    "m_loan_term_variations.term_type",
+    "\"…적인 변경 조건의 종류를 나타냄.\""
+   ],
+   [
+    "m_loan_term_variations.created_by",
+    "\"…NULL 허용.\""
+   ],
+   [
+    "m_loan_transaction.transaction_type_enum",
+    "\"…)와 부채상환(6)이 가장 많음.\""
+   ],
+   [
+    "m_loan_transaction.interest_portion_derived",
+    "\"… 다른 상환 구성 요소와 구분됨.\""
+   ],
+   [
+    "m_loan_transaction.reversal_external_id",
+    "\"…스키마에서 역할이 명확히 확인됨.\""
+   ],
+   [
+    "m_loan_transaction_relation.last_modified_on_utc",
+    "\"…실제 DB 저장 형식 확인 필요.\""
+   ],
+   [
+    "m_loan_reage_parameter.created_by",
+    "\"…성하므로 모든 행의 값이 동일함.\""
+   ],
+   [
+    "m_loan_reage_parameter.last_modified_on_utc",
+    "\"…시점의 필터링이나 정렬에 사용됨.\""
+   ],
+   [
+    "m_loan_reage_parameter.frequency_number",
+    "\"…yType enum 정의에 따름.\""
+   ],
+   [
+    "m_loan_reschedule_request.reschedule_reason_cv_id",
+    "\"…ason 공통코드 그룹에 연결됨.\""
+   ],
+   [
+    "m_loan_reschedule_request.submitted_by_user_id",
+    "\"…ManyToOne 관계로 연결됨.\""
+   ],
+   [
+    "m_loan_reschedule_request.rejected_on_date",
+    "\"… 건이 없어 데이터는 비어 있음.\""
+   ],
+   [
+    "m_loan_reschedule_request.rejected_by_user_id",
+    "\"…LL 상태(거절 기록이 희소함).\""
+   ],
+   [
+    "m_deposit_account_on_hold_transaction.is_reversed",
+    "\"… 취소된 거래도 저장됨을 의미함.\""
+   ],
+   [
+    "m_deposit_account_on_hold_transaction.created_on_utc",
+    "\"…샘플 데이터는 2026년 기준임.\""
+   ],
+   [
+    "m_deposit_account_term_and_preclosure.pre_closure_penal_applicable",
+    "\"…래그(1: 적용, 0: 미적용).\""
+   ],
+   [
+    "m_deposit_account_term_and_preclosure.deposit_period",
+    "\"…12, 24, 36개월로 분포함.\""
+   ],
+   [
+    "m_deposit_account_term_and_preclosure.min_deposit_term_type_enum",
+    "\"…적인 정의 매핑은 확인되지 않음.\""
+   ],
+   [
+    "m_deposit_product_recurring_detail.is_mandatory",
+    "\"…가능 여부를 구분하는 데 사용됨.\""
+   ],
+   [
+    "m_deposit_product_term_and_preclosure.min_deposit_term_type_enum",
+    "\"… 있으므로 코드 정의 확인 필요.\""
+   ],
+   [
+    "m_deposit_product_term_and_preclosure.pre_closure_penal_interest_on_enum",
+    "\"…0은 유효하지 않은 값.\""
+   ],
+   [
+    "m_deposit_product_term_and_preclosure.in_multiples_of_deposit_term",
+    "\"… 없어 모든 데이터가 비어 있음.\""
+   ],
+   [
+    "m_deposit_product_term_and_preclosure.max_deposit_term_type_enum",
+    "\"…)을 사용하도록 설계됨을 확인함.\""
+   ],
+   [
+    "m_deposit_product_term_and_preclosure.deposit_amount",
+    "\"…되어 있어 금액 측정치로 사용됨.\""
+   ],
+   [
+    "m_savings_product.description",
+    "\"… name 컬럼에서 확인해야 함.\""
+   ],
+   [
+    "m_savings_product.currency_multiplesof",
+    "\"…현재 데이터는 비어 있음.\""
+   ],
+   [
+    "m_deposit_product_term_and_preclosure.in_multiples_of_deposit_term_type_enum",
+    "\"…주/월/년 등)을 확인하지 못함.\""
+   ],
+   [
+    "m_savings_product.interest_compounding_period_enum",
+    "\"…,5,6,7) 중 하나로 채워짐.\""
+   ],
+   [
+    "m_savings_product.lockin_period_frequency",
+    "\"…인 코드 매핑은 확인할 수 없음.\""
+   ],
+   [
+    "m_savings_product.allow_overdraft",
+    "\"…어 기능이 활성화된 사례가 없음.\""
+   ],
+   [
+    "m_savings_product.enforce_min_required_balance",
+    "\"…서 이 규정이 비활성화되어 있음.\""
+   ],
+   [
+    "m_savings_product.withhold_tax",
+    "\"…성화(0) 상태로 관리되고 있음.\""
+   ],
+   [
+    "gsim_accounts.application_id",
+    "\"…유 값으로 채워질 것으로 예상됨.\""
+   ],
+   [
+    "m_savings_account.rejectedon_userid",
+    "\"…되지 않아 모든 행이 비어 있음.\""
+   ],
+   [
+    "m_savings_account.currency_code",
+    "\"…이 외에도 다수 존재할 수 있음.\""
+   ],
+   [
+    "m_savings_account.interest_calculation_days_in_year_type_enum",
+    "\"…denominator 로 사용됨.\""
+   ],
+   [
+    "m_savings_account.interest_posting_period_enum",
+    "\"…등 다양한 주기가 정의되어 있음.\""
+   ],
+   [
+    "m_savings_account.lockedin_until_date_derived",
+    "\"… 2/3의 계좌에서는 비어 있음.\""
+   ],
+   [
+    "m_savings_account.withdrawal_fee_for_transfer",
+    "\"… 계좌에서 공제 대상임을 나타냄.\""
+   ],
+   [
+    "m_savings_account.overdraft_limit",
+    "\"…는 한도 컬럼들과 구별되어야 함.\""
+   ],
+   [
+    "m_savings_account.enforce_min_required_balance",
+    "\"…을 비활성화(0) 상태로 기록됨.\""
+   ],
+   [
+    "m_savings_account.is_lien_allowed",
+    "\"…능 계좌가 생성되지 않은 상태임.\""
+   ],
+   [
+    "m_savings_account.start_interest_calculation_date",
+    "\"…또는 그룹핑 축으로 사용 가능함.\""
+   ],
+   [
+    "m_savings_account.total_annual_fees_derived",
+    "\"…현재 데이터에는 값이 전혀 없음.\""
+   ],
+   [
+    "m_savings_account.total_penalty_charge_derived",
+    "\"…이터 로드 이력이 확인되지 않음.\""
+   ],
+   [
+    "m_savings_account.total_fees_charge_derived",
+    "\"…현재 데이터는 모두 비어 있음.\""
+   ],
+   [
+    "m_savings_account.total_savings_amount_on_hold",
+    "\"…NULL은 제한이 없음을 나타냄.\""
+   ],
+   [
+    "m_savings_account.tax_group_id",
+    "\"… 그룹을 참조하는 키 역할만 함.\""
+   ],
+   [
+    "m_savings_account.created_by",
+    "\"…운영 감사 추적 용도로만 활용됨.\""
+   ],
+   [
+    "m_savings_account_charge.free_withdrawal_count",
+    "\"…제 횟수를 추적하는 용도로 보임.\""
+   ],
+   [
+    "m_savings_account_charge.calculation_percentage",
+    "\"…스템 내에는 설정된 기록이 없음.\""
+   ],
+   [
+    "m_savings_account_charge.charge_calculation_enum",
+    "\"…코드베이스 내에서 확인되지 않음.\""
+   ],
+   [
+    "m_savings_account_charge.is_active",
+    "\"… 상태(0)의 기록은 현재 없음.\""
+   ],
+   [
+    "m_savings_account_charge.is_penalty",
+    "\"…수료 부과 시 true로 설정됨.\""
+   ],
+   [
+    "m_savings_account_transaction.transaction_date",
+    "\"…M-DD 형식의 문자열로 저장됨.\""
+   ],
+   [
+    "m_savings_account_transaction.running_balance_derived",
+    "\"…나 초기화 상태일 가능성이 높음.\""
+   ],
+   [
+    "m_savings_account_transaction.transaction_type_enum",
+    "\"… 전체를 기준으로 필터링해야 함.\""
+   ],
+   [
+    "m_savings_account_transaction.created_date",
+    "\"… 다른 활성 컬럼을 참조해야 함.\""
+   ],
+   [
+    "m_savings_account_transaction.ref_no",
+    "\"… WHERE 조건의 키로 사용됨.\""
+   ],
+   [
+    "m_savings_account_transaction.is_lien_transaction",
+    "\"…거래가 발생할 경우 1로 채워짐.\""
+   ],
+   [
+    "m_savings_account_transaction.last_modified_by",
+    "\"…추적용 감사(Audit) 필드임.\""
+   ],
+   [
+    "m_savings_account_transaction.created_on_utc",
+    "\"…관련 시간성 분석의 기준점이 됨.\""
+   ]
+  ],
+  "X6_review_note_과다": [
+   [
+    "m_loan_charge.charge_payment_mode_enum",
+    "427자"
+   ]
+  ],
+  "X13_동명컬럼_capability_불일치": [
+   [
+    "m_client.rejectedon_userid",
+    "\"rejectedon_userid\" 3개 → entity / dimension_categorical"
+   ],
+   [
+    "m_client.closedon_userid",
+    "\"closedon_userid\" 3개 → dimension_categorical / entity"
+   ],
+   [
+    "m_client.created_on_utc",
+    "\"created_on_utc\" 13개 → dimension_time / (null)"
+   ],
+   [
+    "m_client.last_modified_by",
+    "\"last_modified_by\" 10개 → entity / (null) / dimension_categorical"
+   ],
+   [
+    "m_client.created_by",
+    "\"created_by\" 9개 → (null) / dimension_categorical / entity"
+   ],
+   [
+    "glim_accounts.group_id",
+    "\"group_id\" 4개 → entity / dimension_categorical"
+   ],
+   [
+    "m_loan.product_id",
+    "\"product_id\" 2개 → dimension_categorical / entity"
+   ],
+   [
+    "m_loan.currency_digits",
+    "\"currency_digits\" 3개 → (null) / dimension_categorical"
+   ],
+   [
+    "m_loan.currency_multiplesof",
+    "\"currency_multiplesof\" 3개 → (null) / dimension_categorical"
+   ],
+   [
+    "m_loan_charge.charge_id",
+    "\"charge_id\" 2개 → dimension_categorical / entity"
+   ],
+   [
+    "m_loan_installment_charge.loan_schedule_id",
+    "\"loan_schedule_id\" 2개 → entity / dimension_categorical"
+   ],
+   [
+    "m_loan_officer_assignment_history.created_date",
+    "\"created_date\" 3개 → dimension_time / (null)"
+   ],
+   [
+    "m_loan_overdue_installment_charge.frequency_number",
+    "\"frequency_number\" 2개 → measure / dimension_categorical"
+   ],
+   [
+    "m_deposit_product_recurring_detail.savings_product_id",
+    "\"savings_product_id\" 2개 → dimension_categorical / entity"
+   ],
+   [
+    "m_savings_product.min_required_opening_balance",
+    "\"min_required_opening_balance\" 2개 → measure / dimension_categorical"
+   ],
+   [
+    "m_savings_product.lockin_period_frequency",
+    "\"lockin_period_frequency\" 2개 → (null) / measure"
+   ],
+   [
+    "m_savings_product.min_overdraft_for_interest_calculation",
+    "\"min_overdraft_for_interest_calculation\" 2개 → dimension_categorical / measure"
+   ],
+   [
+    "m_savings_product.max_allowed_lien_limit",
+    "\"max_allowed_lien_limit\" 2개 → dimension_categorical / measure"
+   ],
+   [
+    "m_savings_account.reason_for_block",
+    "\"reason_for_block\" 2개 → (null) / dimension_categorical"
+   ]
+  ],
+  "X14_동명컬럼_additive_불일치": [
+   [
+    "glim_accounts.child_accounts_count",
+    "\"child_accounts_count\" → yes / semi"
+   ],
+   [
+    "m_loan.principal_writtenoff_derived",
+    "\"principal_writtenoff_derived\" → semi / yes"
+   ],
+   [
+    "m_loan.penalty_charges_writtenoff_derived",
+    "\"penalty_charges_writtenoff_derived\" → semi / yes"
+   ],
+   [
+    "m_loan_charge.amount_outstanding_derived",
+    "\"amount_outstanding_derived\" → semi / yes"
+   ],
+   [
+    "m_loan_charge.amount_writtenoff_derived",
+    "\"amount_writtenoff_derived\" → semi / yes"
+   ],
+   [
+    "m_savings_product.nominal_annual_interest_rate",
+    "\"nominal_annual_interest_rate\" → null / no"
+   ]
+  ],
+  "X7_감사사용자_부류_갈림": [
+   [
+    "m_client.withdraw_on_userid",
+    "capability=(null) (부류 40건 중 다수는 entity)"
+   ],
+   [
+    "m_client.created_by",
+    "capability=(null) (부류 40건 중 다수는 entity)"
+   ],
+   [
+    "m_loan.last_modified_by",
+    "capability=(null) (부류 40건 중 다수는 entity)"
+   ],
+   [
+    "m_loan_amortization_allocation_mapping.created_by",
+    "capability=(null) (부류 40건 중 다수는 entity)"
+   ],
+   [
+    "m_loan_officer_assignment_history.lastmodifiedby_id",
+    "capability=(null) (부류 40건 중 다수는 entity)"
+   ],
+   [
+    "m_loan_officer_assignment_history.createdby_id",
+    "capability=(null) (부류 40건 중 다수는 entity)"
+   ],
+   [
+    "m_loan_term_variations.last_modified_by",
+    "capability=(null) (부류 40건 중 다수는 entity)"
+   ],
+   [
+    "m_loan_transaction_relation.created_by",
+    "capability=(null) (부류 40건 중 다수는 entity)"
+   ],
+   [
+    "m_deposit_account_on_hold_transaction.last_modified_by",
+    "capability=(null) (부류 40건 중 다수는 entity)"
+   ],
+   [
+    "m_savings_account.last_modified_by",
+    "capability=(null) (부류 40건 중 다수는 entity)"
+   ],
+   [
+    "m_savings_account.created_by",
+    "capability=(null) (부류 40건 중 다수는 entity)"
+   ],
+   [
+    "m_savings_account_transaction.last_modified_by",
+    "capability=(null) (부류 40건 중 다수는 entity)"
+   ],
+   [
+    "m_client.closedon_userid",
+    "capability=dimension_categorical (부류 40건 중 다수는 entity)"
+   ],
+   [
+    "m_loan.rejectedon_userid",
+    "capability=dimension_categorical (부류 40건 중 다수는 entity)"
+   ],
+   [
+    "m_loan.approvedon_userid",
+    "capability=dimension_categorical (부류 40건 중 다수는 entity)"
+   ],
+   [
+    "m_loan.disbursedon_userid",
+    "capability=dimension_categorical (부류 40건 중 다수는 entity)"
+   ],
+   [
+    "m_loan.closedon_userid",
+    "capability=dimension_categorical (부류 40건 중 다수는 entity)"
+   ],
+   [
+    "m_loan.created_by",
+    "capability=dimension_categorical (부류 40건 중 다수는 entity)"
+   ],
+   [
+    "m_loan_reage_parameter.last_modified_by",
+    "capability=dimension_categorical (부류 40건 중 다수는 entity)"
+   ],
+   [
+    "m_savings_account.submittedon_userid",
+    "capability=dimension_categorical (부류 40건 중 다수는 entity)"
+   ],
+   [
+    "m_savings_account.approvedon_userid",
+    "capability=dimension_categorical (부류 40건 중 다수는 entity)"
+   ]
+  ]
+ }
+}

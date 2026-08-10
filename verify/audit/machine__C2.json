@@ -1,0 +1,491 @@
+{
+ "snapshot": "verify/audit/render-snapshot-C2-packv2-584__qwen3.5-122b-no-think.json",
+ "columns": 578,
+ "total": 118,
+ "findings": {
+  "X11_어체_명사형": [
+   [
+    "m_client.office_id",
+    "\"…은 별도 테이블에서 확인 필요함.\""
+   ],
+   [
+    "m_client.image_id",
+    "\"…등록되지 않은 고객은 비어 있음.\""
+   ],
+   [
+    "m_client.withdrawn_on_date",
+    "\"…지 않은 고객의 경우 비어 있음.\""
+   ],
+   [
+    "m_client.withdraw_on_userid",
+    "\"…가 발생한 경우에만 값이 들어감.\""
+   ],
+   [
+    "m_client.activatedon_userid",
+    "\"…는 관련 테이블에서 조인해야 함.\""
+   ],
+   [
+    "m_client.reopened_on_date",
+    "\"…현재 데이터는 모두 비어 있음.\""
+   ],
+   [
+    "m_client.proposed_transfer_date",
+    "\"…게만 채워지며 대부분 비어 있음.\""
+   ],
+   [
+    "m_client.sub_status",
+    "\"…그룹과 그 의미는 확인되지 않음.\""
+   ],
+   [
+    "glim_accounts.application_id",
+    "\"…터가 아직 반영되지 않은 상태임.\""
+   ],
+   [
+    "m_loan.currency_multiplesof",
+    "\"…이터에는 값이 채워져 있지 않음.\""
+   ],
+   [
+    "m_loan.interest_recalculation_enabled",
+    "\"…는 현재 모두 비활성화되어 있음.\""
+   ],
+   [
+    "m_loan.enable_accrual_activity_posting",
+    "\"…는 비활성화 상태(0)만 존재함.\""
+   ],
+   [
+    "m_loan.capitalized_income_type",
+    "\"…당 기능 사용 시에만 값을 가짐.\""
+   ],
+   [
+    "m_loan.enable_income_capitalization",
+    "\"… 데이터는 모두 비활성화 상태임.\""
+   ],
+   [
+    "m_loan.rejectedon_date",
+    "\"…거절되지 않은 대출은 비어 있음.\""
+   ],
+   [
+    "m_loan.sync_disbursement_with_meeting",
+    "\"…데이터에는 모든 행이 비어 있음.\""
+   ],
+   [
+    "m_loan.rescheduledon_userid",
+    "\"…현재 데이터는 모두 비어 있음.\""
+   ],
+   [
+    "m_loan.writtenoffon_date",
+    "\"…탕감되지 않은 대출은 비어 있음.\""
+   ],
+   [
+    "m_loan.expected_maturedon_date",
+    "\"…주로 미상환 대출에 값이 들어감.\""
+   ],
+   [
+    "m_loan.create_standing_instruction_at_disbursement",
+    "\"…NULL 인 경우 약 16%.\""
+   ],
+   [
+    "m_loan.writeoff_reason_cv_id",
+    "\"…채워지며 현재 대부분 비어 있음.\""
+   ],
+   [
+    "m_loan_charge.charge_payment_mode_enum",
+    "\"…정의한 라벨 매핑은 재료에 없음.\""
+   ],
+   [
+    "m_loan_charge.min_cap",
+    "\"…000으로 설정된 경우가 확인됨.\""
+   ],
+   [
+    "m_loan_installment_charge.is_paid_derived",
+    "\"…데이터에서는 모두 미지급 상태임.\""
+   ],
+   [
+    "m_loan_recalculation_details.rest_frequency_on_day",
+    "\"…)를 정의한 사전이 재료에 없음.\""
+   ],
+   [
+    "m_loan_recalculation_details.disallow_interest_calc_on_past_due",
+    "\"…업무 라벨 매핑은 확인되지 않음.\""
+   ],
+   [
+    "m_loan_repayment_schedule.principal_writtenoff_derived",
+    "\"…체 계산의 핵심 항목으로 사용됨.\""
+   ],
+   [
+    "m_loan_repayment_schedule.interest_waived_derived",
+    "\"…현재 데이터는 비어 있음.\""
+   ],
+   [
+    "m_loan_repayment_schedule.accrual_penalty_charges_derived",
+    "\"…현재 데이터가 채워져 있지 않음.\""
+   ],
+   [
+    "m_loan_term_variations.parent_id",
+    "\"… 채워지지 않아 비어 있는 상태.\""
+   ],
+   [
+    "m_loan_transaction.payment_detail_id",
+    "\"…현재 데이터는 모두 비어 있음.\""
+   ],
+   [
+    "m_loan_transaction.reversal_external_id",
+    "\"… 대부분의 거래에서는 비어 있음.\""
+   ],
+   [
+    "m_loan_reschedule_request.approved_by_user_id",
+    "\"… 신규 승인이 이루어지면 채워짐.\""
+   ],
+   [
+    "m_deposit_account_on_hold_transaction.created_date",
+    "\"…데이터에서는 비어 있을 수 있음.\""
+   ],
+   [
+    "m_deposit_account_term_and_preclosure.min_deposit_term_type_enum",
+    "\"… 현재 데이터는 모두 비어 있음.\""
+   ],
+   [
+    "m_deposit_account_term_and_preclosure.max_deposit_term_type_enum",
+    "\"…현재 데이터는 모두 비어 있음.\""
+   ],
+   [
+    "m_deposit_account_term_and_preclosure.transfer_interest_to_linked_account",
+    "\"… 모두 '비활성화(0)' 상태임.\""
+   ],
+   [
+    "m_deposit_product_term_and_preclosure.min_deposit_term_type_enum",
+    "\"…아 정확한 라벨 매핑이 불가능함.\""
+   ],
+   [
+    "m_savings_product.tax_group_id",
+    "\"…터가 없어 모든 값이 비어 있음.\""
+   ],
+   [
+    "gsim_accounts.group_id",
+    "\"…컬럼이며 코드사전화 대상이 아님.\""
+   ],
+   [
+    "gsim_accounts.account_number",
+    "\"…식적인 형식 정의는 자료에 없음.\""
+   ],
+   [
+    "m_savings_account.group_id",
+    "\"…재 모든 행에서 값이 비어 있음.\""
+   ],
+   [
+    "m_savings_account.gsim_id",
+    "\"…자이며 현재 모든 행이 비어 있음\""
+   ],
+   [
+    "m_savings_account.withdrawnon_userid",
+    "\"…이 없어서 모든 값이 비어 있음.\""
+   ],
+   [
+    "m_savings_account.lockin_period_frequency",
+    "\"…현재 데이터는 비어 있음.\""
+   ],
+   [
+    "m_savings_account.tax_group_id",
+    "\"…이며 코드사전 매핑 대상이 아님.\""
+   ],
+   [
+    "m_savings_account.withhold_tax",
+    "\"… 계정 또는 시나리오 확인 필요.\""
+   ],
+   [
+    "m_savings_account_charge.fee_on_month",
+    "\"…현재 데이터는 모두 비어 있음.\""
+   ],
+   [
+    "m_savings_account_charge.amount_writtenoff_derived",
+    "\"…현재 데이터는 모두 비어 있음.\""
+   ],
+   [
+    "m_savings_account_transaction.created_date",
+    "\"…으로 채워져 있어 사용되지 않음.\""
+   ]
+  ],
+  "X15_수치인데_attribute": [
+   [
+    "m_client.image_id",
+    "type=INTEGER"
+   ],
+   [
+    "m_client.last_modified_by",
+    "type=INTEGER"
+   ],
+   [
+    "m_loan.currency_digits",
+    "type=INTEGER"
+   ],
+   [
+    "m_loan.grace_on_arrears_ageing",
+    "type=INTEGER"
+   ],
+   [
+    "m_loan.withdrawnon_userid",
+    "type=INTEGER"
+   ],
+   [
+    "m_loan.rejectedon_userid",
+    "type=INTEGER"
+   ],
+   [
+    "m_loan.closedon_userid",
+    "type=INTEGER"
+   ],
+   [
+    "m_loan.loan_product_counter",
+    "type=INTEGER"
+   ],
+   [
+    "m_loan_recalculation_details.rest_frequency_on_day",
+    "type=INTEGER"
+   ],
+   [
+    "m_loan_recalculation_details.compounding_frequency_interval",
+    "type=INTEGER"
+   ],
+   [
+    "m_loan_transaction_relation.last_modified_by",
+    "type=INTEGER"
+   ],
+   [
+    "m_loan_reage_parameter.last_modified_by",
+    "type=INTEGER"
+   ],
+   [
+    "m_deposit_account_term_and_preclosure.pre_closure_penal_applicable",
+    "type=INTEGER"
+   ],
+   [
+    "m_savings_product.currency_digits",
+    "type=INTEGER"
+   ],
+   [
+    "m_savings_product.currency_multiplesof",
+    "type=INTEGER"
+   ],
+   [
+    "m_savings_product.days_to_dormancy",
+    "type=INTEGER"
+   ],
+   [
+    "m_savings_product.days_to_escheat",
+    "type=INTEGER"
+   ],
+   [
+    "m_savings_account.currency_multiplesof",
+    "type=INTEGER"
+   ],
+   [
+    "m_savings_account.currency_digits",
+    "type=INTEGER"
+   ],
+   [
+    "m_savings_account.created_by",
+    "type=INTEGER"
+   ],
+   [
+    "m_savings_account_charge.fee_on_month",
+    "type=INTEGER"
+   ],
+   [
+    "m_savings_account_transaction.last_modified_by",
+    "type=INTEGER"
+   ]
+  ],
+  "X3_codedict가_boolean리터럴": [
+   [
+    "m_loan.is_floating_interest_rate",
+    "type=INTEGER, value=[\"true\",\"false\"]"
+   ],
+   [
+    "m_loan.is_topup",
+    "type=INTEGER, value=[false,true]"
+   ],
+   [
+    "m_loan.is_charged_off",
+    "type=INTEGER, value=[\"false\",\"true\"]"
+   ],
+   [
+    "m_loan_repayment_schedule.recalculated_interest_component",
+    "type=INTEGER, value=[false,true]"
+   ],
+   [
+    "m_loan_transaction.is_reversed",
+    "type=INTEGER, value=[false,true]"
+   ]
+  ],
+  "X13_동명컬럼_capability_불일치": [
+   [
+    "m_client.account_no",
+    "\"account_no\" 3개 → attribute / entity"
+   ],
+   [
+    "m_client.office_id",
+    "\"office_id\" 3개 → dimension_categorical / entity"
+   ],
+   [
+    "m_client.external_id",
+    "\"external_id\" 5개 → attribute / entity"
+   ],
+   [
+    "m_client.rejectedon_userid",
+    "\"rejectedon_userid\" 3개 → entity / attribute"
+   ],
+   [
+    "m_client.closedon_userid",
+    "\"closedon_userid\" 3개 → dimension_categorical / attribute / entity"
+   ],
+   [
+    "m_client.created_by",
+    "\"created_by\" 9개 → entity / dimension_categorical / attribute"
+   ],
+   [
+    "m_client.last_modified_by",
+    "\"last_modified_by\" 10개 → attribute / entity"
+   ],
+   [
+    "glim_accounts.group_id",
+    "\"group_id\" 4개 → entity / dimension_categorical"
+   ],
+   [
+    "glim_accounts.application_id",
+    "\"application_id\" 2개 → (null) / measure"
+   ],
+   [
+    "m_loan.currency_multiplesof",
+    "\"currency_multiplesof\" 3개 → (null) / attribute"
+   ],
+   [
+    "m_loan.withdrawnon_userid",
+    "\"withdrawnon_userid\" 2개 → attribute / entity"
+   ],
+   [
+    "m_loan_officer_assignment_history.created_date",
+    "\"created_date\" 3개 → dimension_time / (null)"
+   ],
+   [
+    "m_deposit_account_term_and_preclosure.min_deposit_term",
+    "\"min_deposit_term\" 2개 → dimension_categorical / measure"
+   ],
+   [
+    "m_deposit_account_term_and_preclosure.pre_closure_penal_applicable",
+    "\"pre_closure_penal_applicable\" 2개 → attribute / dimension_categorical"
+   ],
+   [
+    "m_savings_product.lockin_period_frequency",
+    "\"lockin_period_frequency\" 2개 → measure / dimension_categorical"
+   ],
+   [
+    "m_savings_product.tax_group_id",
+    "\"tax_group_id\" 2개 → dimension_categorical / (null)"
+   ]
+  ],
+  "X14_동명컬럼_additive_불일치": [
+   [
+    "glim_accounts.child_accounts_count",
+    "\"child_accounts_count\" → yes / no"
+   ],
+   [
+    "glim_accounts.principal_amount",
+    "\"principal_amount\" → semi / yes"
+   ],
+   [
+    "m_loan.interest_writtenoff_derived",
+    "\"interest_writtenoff_derived\" → semi / yes"
+   ],
+   [
+    "m_loan.principal_writtenoff_derived",
+    "\"principal_writtenoff_derived\" → semi / yes"
+   ],
+   [
+    "m_loan.penalty_charges_writtenoff_derived",
+    "\"penalty_charges_writtenoff_derived\" → semi / yes"
+   ],
+   [
+    "m_loan_amortization_allocation_mapping.amount",
+    "\"amount\" → yes / semi"
+   ],
+   [
+    "m_loan_charge.amount_writtenoff_derived",
+    "\"amount_writtenoff_derived\" → semi / yes"
+   ],
+   [
+    "m_loan_charge.amount_outstanding_derived",
+    "\"amount_outstanding_derived\" → yes / semi"
+   ],
+   [
+    "m_deposit_account_term_and_preclosure.in_multiples_of_deposit_term",
+    "\"in_multiples_of_deposit_term\" → null / no"
+   ],
+   [
+    "m_savings_product.min_overdraft_for_interest_calculation",
+    "\"min_overdraft_for_interest_calculation\" → null / no"
+   ]
+  ],
+  "X7_감사사용자_부류_갈림": [
+   [
+    "m_client.last_modified_by",
+    "capability=attribute (부류 40건 중 다수는 entity)"
+   ],
+   [
+    "m_loan.withdrawnon_userid",
+    "capability=attribute (부류 40건 중 다수는 entity)"
+   ],
+   [
+    "m_loan.rejectedon_userid",
+    "capability=attribute (부류 40건 중 다수는 entity)"
+   ],
+   [
+    "m_loan.closedon_userid",
+    "capability=attribute (부류 40건 중 다수는 entity)"
+   ],
+   [
+    "m_loan_transaction_relation.last_modified_by",
+    "capability=attribute (부류 40건 중 다수는 entity)"
+   ],
+   [
+    "m_loan_reage_parameter.last_modified_by",
+    "capability=attribute (부류 40건 중 다수는 entity)"
+   ],
+   [
+    "m_savings_account.created_by",
+    "capability=attribute (부류 40건 중 다수는 entity)"
+   ],
+   [
+    "m_savings_account_transaction.last_modified_by",
+    "capability=attribute (부류 40건 중 다수는 entity)"
+   ],
+   [
+    "m_client.withdraw_on_userid",
+    "capability=dimension_categorical (부류 40건 중 다수는 entity)"
+   ],
+   [
+    "m_client.closedon_userid",
+    "capability=dimension_categorical (부류 40건 중 다수는 entity)"
+   ],
+   [
+    "m_loan.approvedon_userid",
+    "capability=dimension_categorical (부류 40건 중 다수는 entity)"
+   ],
+   [
+    "m_loan_amortization_allocation_mapping.created_by",
+    "capability=dimension_categorical (부류 40건 중 다수는 entity)"
+   ],
+   [
+    "m_loan_term_variations.created_by",
+    "capability=dimension_categorical (부류 40건 중 다수는 entity)"
+   ],
+   [
+    "m_loan_reage_parameter.created_by",
+    "capability=dimension_categorical (부류 40건 중 다수는 entity)"
+   ],
+   [
+    "m_savings_account.approvedon_userid",
+    "capability=dimension_categorical (부류 40건 중 다수는 entity)"
+   ]
+  ]
+ }
+}

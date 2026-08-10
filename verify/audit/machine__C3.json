@@ -1,7 +1,7 @@
 {
  "snapshot": "verify/audit/render-snapshot-C3-packv2b-584__qwen3.5-122b-no-think.json",
  "columns": 581,
- "total": 148,
+ "total": 120,
  "findings": {
   "X15_수치인데_attribute": [
    [
@@ -275,118 +275,6 @@
     "\"…이터에는 값이 채워져 있지 않음.\""
    ]
   ],
-  "X4_라벨을_description이_되풀이": [
-   [
-    "m_client.reject_reason_cv_id",
-    "[KYC 실패, 블랙리스트]"
-   ],
-   [
-    "m_client.client_classification_cv_id",
-    "[임금소득자, 자영업자, 학생, 퇴직자]"
-   ],
-   [
-    "m_client.client_type_cv_id",
-    "[일반, VIP, 법인]"
-   ],
-   [
-    "m_client_identifier.status",
-    "[무효, 대기, 활성, 폐지]"
-   ],
-   [
-    "m_client_identifier.document_type_id",
-    "[여권, 신분증, 운전면허증]"
-   ],
-   [
-    "m_loan.interest_method_enum",
-    "[소멸균등, 균등분할]"
-   ],
-   [
-    "m_loan.loan_sub_status_id",
-    "[폐쇄, 계약 종료]"
-   ],
-   [
-    "m_loan_charge.charge_time_enum",
-    "[마지막 납부일, 정기 납부 주기]"
-   ],
-   [
-    "m_loan_recalculation_details.compound_type_enum",
-    "[이자, 수수료]"
-   ],
-   [
-    "m_loan_recalculation_details.compounding_frequency_type_enum",
-    "[일별, 주별, 월별]"
-   ],
-   [
-    "m_loan_recalculation_details.reschedule_strategy_enum",
-    "[이후 상환 일정 재조정, 회수 횟수 감소, 월 상환금 감소, 미지급 마지막 기간 조정]"
-   ],
-   [
-    "m_loan_recalculation_details.rest_frequency_weekday_enum",
-    "[월요일, 일요일]"
-   ],
-   [
-    "m_loan_term_variations.term_type",
-    "[상환액 변경, 이자율 변경, 만기일 변경, 분할 납입 추가]"
-   ],
-   [
-    "m_loan_transaction_relation.relation_type_enum",
-    "[차비백, 수수료 조정, 재처리, 연관]"
-   ],
-   [
-    "m_savings_product.accounting_type",
-    "[누락, 현금식]"
-   ],
-   [
-    "m_savings_product.interest_posting_period_enum",
-    "[분기별, 연간]"
-   ],
-   [
-    "m_savings_account.account_type_enum",
-    "[개인, 그룹, 연대보증, GLIM]"
-   ],
-   [
-    "m_savings_account.interest_calculation_type_enum",
-    "[일일 잔고, 평균 일일 잔고]"
-   ],
-   [
-    "m_savings_account.interest_compounding_period_enum",
-    "[일별, 월별, 분기별, 반기별]"
-   ],
-   [
-    "m_savings_account.status_enum",
-    "[승인, 활성화, 폐쇄]"
-   ]
-  ],
-  "X1_additive_no인데_SUM제안": [
-   [
-    "m_loan.grace_on_interest_periods",
-    "suggested=[\"SUM\",\"AVG\",\"MIN\",\"MAX\"]"
-   ],
-   [
-    "m_loan.recurring_moratorium_principal_periods",
-    "suggested=[\"SUM\",\"AVG\",\"MIN\",\"MAX\"]"
-   ],
-   [
-    "m_loan_charge.charge_amount_or_percentage",
-    "suggested=[\"SUM\",\"AVG\",\"MIN\",\"MAX\"]"
-   ],
-   [
-    "m_deposit_product_term_and_preclosure.deposit_amount",
-    "suggested=[\"SUM\",\"AVG\",\"MIN\",\"MAX\"]"
-   ],
-   [
-    "m_savings_product.min_required_balance",
-    "suggested=[\"SUM\",\"AVG\",\"MIN\",\"MAX\"]"
-   ],
-   [
-    "gsim_accounts.child_accounts_count",
-    "suggested=[\"SUM\",\"AVG\",\"MAX\",\"MIN\"]"
-   ],
-   [
-    "m_savings_account_transaction.overdraft_amount_derived",
-    "suggested=[\"SUM\",\"MAX\",\"MIN\"]"
-   ]
-  ],
   "X5_thinking_비었음": [
    [
     "m_loan_reage_parameter.frequency_number",
@@ -397,12 +285,6 @@
    [
     "m_loan_reschedule_request.recalculate_interest",
     "type=INTEGER, value=[true,false]"
-   ]
-  ],
-  "X2_additive없는데_suggested있음": [
-   [
-    "m_savings_account_transaction.cumulative_balance_derived",
-    "suggested=[\"MAX\",\"MIN\"]"
    ]
   ],
   "X13_동명컬럼_capability_불일치": [
@@ -615,27 +497,5 @@
     "capability=dimension_categorical (부류 40건 중 다수는 entity)"
    ]
   ]
- },
- "suggested_shapes": {
-  "yes": {
-   "AVG,MAX,MIN,SUM": 65,
-   "MAX,MIN,SUM": 4,
-   "SUM": 14,
-   "AVG,SUM": 8,
-   "AVG,COUNT,MAX,MIN,SUM": 5
-  },
-  "no": {
-   "AVG,MAX,MIN": 26,
-   "MAX,MIN": 10,
-   "AVG,MAX,MIN,SUM": 6,
-   "AVG,COUNT,MAX,MIN": 1,
-   "MAX,MIN,SUM": 1
-  },
-  "semi": {
-   "SUM": 3,
-   "AVG,SUM": 1,
-   "AVG,MAX,MIN,SUM": 9,
-   "MAX,MIN,SUM": 5
-  }
  }
 }
