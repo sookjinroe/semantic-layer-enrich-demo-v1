@@ -28,7 +28,6 @@ const snap = JSON.parse(fs.readFileSync(path.join(ROOT, SNAP), "utf8"));
 const F = {};
 const add = (r, cid, msg) => (F[r] = F[r] || []).push([cid, msg]);
 
-const AGG_FUNCS = ["SUM", "AVG", "MIN", "MAX", "COUNT"];
 // 해라체 종결. 명사형(…음/…됨)과 합쇼체(…합니다)를 둘 다 잡는다.
 const HAERA = /(다|가)\.?$/;
 const HAPSYO = /(습니다|입니다|합니다|됩니다|십시오)\.?$/;
@@ -44,19 +43,17 @@ for (const cid of ids) {
   const sch = col.schema || {}, prof = col.profile || {}, rt = col.reftable || {};
   const cap = (a.capability || {}).primary || null;
   const agg = a.aggregation || {};
-  const sug = agg.suggested || [];
   const cd = a.codedict || [];
   const desc = String(a.description || "");
   const note = String(a.review_note || "");
   const think = String(a.thinking || "");
 
-  // M1 — additive 와 suggested 가 서로를 부정한다.
-  //   gsim_accounts.child_accounts_count: additive="no" 인데 suggested 에 SUM.
-  //   같은 산출 안에서 "합은 무의미하다"와 "합을 써라"가 같이 있다.
-  if (agg.additive === "no" && sug.includes("SUM"))
-    add("X1_additive_no인데_SUM제안", cid, `suggested=${JSON.stringify(sug)}`);
-  if (agg.additive == null && sug.length)
-    add("X2_additive없는데_suggested있음", cid, `suggested=${JSON.stringify(sug)}`);
+  // M1(X1·X2) 은 뺐다 — suggested 슬롯 자체를 폐기했다(2026-08-10).
+  //   suggested 는 additive 에서 100% 유도되는 파생 필드였다. 프롬프트가 유도 규칙을
+  //   그대로 적고 있었고(yes→SUM 포함, no→SUM 제외, null→비움), 그래서 LLM 이 채울
+  //   일이 아니었다. 산출 실측도 같은 말을 했다 — 구 세대는 값이 오염됐고("SEMI",
+  //   "SUM(최대 동일 기준일 범위 내에서만)", 소문자 18건), 팩 세대는 163건 중 90건이
+  //   [AVG,MAX,MIN,SUM] 한 조합이라 변별력이 없었다. 필드가 없으니 두 규칙도 없다.
 
   // M2 — codedict 의 value 가 DB 저장 표현과 다르다.
   //   NL 은 이 값을 그대로 WHERE 에 넣는다. INTEGER 컬럼에 true/false 를 담으면
@@ -67,14 +64,15 @@ for (const cid of ids) {
   if (boolLit.length && /INT|NUMERIC|REAL/i.test(String(sch.type || "")))
     add("X3_codedict가_boolean리터럴", cid, `type=${sch.type}, value=${JSON.stringify(boolLit.map((e) => e.value))}`);
 
-  // M3 — codedict 의 라벨을 description 이 되풀이한다.
-  //   프롬프트 §description 이 금한 것이다. NL 은 슬롯을 읽지 문장을 파싱하지 않으므로
-  //   중복은 정보를 늘리지 않고 검수자가 두 곳을 대조하게 만든다.
-  if (cd.length >= 3) {
-    const echoed = cd.map((e) => String(e.label || "")).filter((l) => l.length >= 2 && desc.includes(l));
-    if (echoed.length >= 2)
-      add("X4_라벨을_description이_되풀이", cid, `[${echoed.slice(0, 4).join(", ")}]`);
-  }
+  // M3(X4) 는 뺐다 — 라벨 되풀이 금지 규약을 폐기했다(2026-08-10).
+  //   근거였던 "NL 은 슬롯을 읽지 문장을 파싱하지 않는다"가 실제 소비 코드와 달랐다.
+  //   layer-ops-v2.js 의 search 는 컬럼을 id + description 앞 80자로 색인하고 codedict 는
+  //   색인 대상이 아니다. 사전 보유 137컬럼 중 Term 자산으로 등재된 것은 40개뿐이라,
+  //   나머지 97개는 description 이 유일한 도달 경로다.
+  //   그리고 이 규칙은 형식만 벌했다 — 나열형([일반, VIP, 법인])은 잡고 서술형("개인 또는
+  //   법인 여부를 구분한다")은 통과시킨다. C5 는 실제로 후자로 우회했고, 라벨이 앞 80자
+  //   안에 든 컬럼은 76→87 로 오히려 늘었다. 규칙이 가르친 것은 "문장으로 풀어 써라"였다.
+  //   "라벨을 빼면 남는 게 없는" 진짜 결함은 judge 의 informative 축이 본다(C3 16건 bad).
 
   // M4 — thinking 은 프롬프트가 요구한 슬롯인데 비었다.
   if (think.trim().length < 10) add("X5_thinking_비었음", cid, `길이=${think.trim().length}`);
@@ -100,11 +98,7 @@ for (const cid of ids) {
   if (a.format && cap !== "dimension_time")
     add("X8_format인데_시간차원아님", cid, `capability=${cap}, format=${a.format}`);
 
-  // M8 — 집계 함수 표기. 대문자는 baseline_check 가 잡으므로 여기서는 미지의
-  //   함수명만 본다(소비자가 그대로 SQL 에 넣기 때문이다).
-  for (const s of sug)
-    if (!AGG_FUNCS.includes(String(s).toUpperCase()))
-      add("X9_알수없는_집계함수", cid, `"${s}"`);
+  // M8(X9) 도 뺐다 — suggested 값을 검사하던 규칙이라 슬롯과 함께 사라진다.
 
   // M9 — 어체. 카탈로그 한 권 안에서 문체가 갈리면 사람이 읽을 때 걸린다.
   //   프롬프트 v2 가 해라체로 고정했다.
@@ -162,17 +156,7 @@ const AUDIT_USER = /\.(created_by|last_modified_by|createdby_id|lastmodifiedby_i
   }
 }
 
-// 같은 additive 인데 제안 집합이 갈린다. 순서 차이는 집합으로 흡수한다 —
-// 소비자가 순서까지 비교하지는 않을 것이므로 내용만 본다.
-const byAdd = {};
-for (const cid of ids) {
-  const a = answers[cid];
-  if (((a.capability || {}).primary) !== "measure") continue;
-  const ad = (a.aggregation || {}).additive;
-  if (!ad) continue;
-  const key = [...new Set((a.aggregation.suggested || []).map((s) => String(s).toUpperCase()))].sort().join(",");
-  (byAdd[ad] = byAdd[ad] || {})[key] = ((byAdd[ad] || {})[key] || 0) + 1;
-}
+// "같은 additive 인데 제안 집합이 갈린다"는 참고 분포도 뺐다 — suggested 폐기와 함께.
 
 // ── 보고 ─────────────────────────────────────────────────────
 const sum = (ks) => ks.reduce((s, k) => s + (F[k] || []).length, 0);
@@ -181,14 +165,6 @@ console.log(`\n스냅샷 : ${SNAP}`);
 console.log(`컬럼   : ${ids.length}`);
 console.log(`\n── 산출물 내부 정합·일관 ── 합계 ${sum(keys)}`);
 for (const k of keys) console.log(`  ${k.padEnd(34)}${String((F[k] || []).length).padStart(4)}`);
-
-console.log(`\n── measure 의 suggested 집합 분포(일관성 참고) ──`);
-for (const [ad, m] of Object.entries(byAdd)) {
-  const tot = Object.values(m).reduce((s, v) => s + v, 0);
-  console.log(`  additive="${ad}" (${tot}건) → 서로 다른 조합 ${Object.keys(m).length}가지`);
-  for (const [k, v] of Object.entries(m).sort((a, b) => b[1] - a[1]).slice(0, 4))
-    console.log(`      ${String(v).padStart(3)}회  [${k}]`);
-}
 
 const li = argv.indexOf("--list");
 if (li >= 0 && argv[li + 1]) {
@@ -199,6 +175,6 @@ if (li >= 0 && argv[li + 1]) {
 const ji = argv.indexOf("--json");
 if (ji >= 0 && argv[ji + 1]) {
   fs.writeFileSync(path.join(ROOT, argv[ji + 1]),
-    JSON.stringify({ snapshot: SNAP, columns: ids.length, total: sum(keys), findings: F, suggested_shapes: byAdd }, null, 1));
+    JSON.stringify({ snapshot: SNAP, columns: ids.length, total: sum(keys), findings: F }, null, 1));
   console.log(`\n저장: ${argv[ji + 1]}`);
 }

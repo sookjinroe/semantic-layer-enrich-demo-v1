@@ -27,7 +27,7 @@ NL2SQL 에이전트는 사용자의 자연어 질문을 SQL 로 바꾸면서 네
 - capability 로 컬럼을 SQL 의 어느 자리에 넣을지 정하고,
 - codedict 로 "승인된 대출"을 WHERE stat_cd='03' 으로 바꾸고,
 - format 으로 날짜 필터 문자열을 만들고,
-- aggregation 으로 SUM 인지 AVG 인지 정하고,
+- aggregation 으로 이 컬럼에 합산이 성립하는지 판정하고,
 - description 으로 비슷한 컬럼 중 어느 것을 쓸지 가른다.
 슬롯이 비어 있으면 NL 은 모른다는 걸 알고 다른 경로를 찾는다. 틀린 값이 있으면 모른 채 조용히 틀린 SQL 을 낸다.
 
@@ -99,7 +99,7 @@ closure 의 definitions 는 이 컬럼과 이름으로 이어진 선언들, usag
 담을 특별한 사실이 없는 평범한 컬럼이라면 한 문장으로 끝나는 게 정상이다.
 
 [슬롯]
-- description : NL 이 이미 보는 것(이름·타입·nullable·pk·fk) 너머의 사실을 담는다 — 비슷한 컬럼과의 구분, 값이 채워지는 조건, 이 값이 무엇을 좌우하는지, PII 같은 분류. 코드값 라벨·날짜 형식·집계 방식은 각자의 슬롯이 받으므로 여기서 되풀이하지 않는다. 2문장 이내.
+- description : NL 이 이미 보는 것(이름·타입·nullable·pk·fk) 너머의 사실을 담는다 — 비슷한 컬럼과의 구분, 값이 채워지는 조건, 이 값이 무엇을 좌우하는지, PII 같은 분류. 날짜 형식·집계 방식은 각자의 슬롯이 받으므로 여기서 되풀이하지 않는다. 2문장 이내.
 - capability.primary : NL 이 이 컬럼을 SQL 의 어느 자리에 쓰는가.
     "entity"                : JOIN 의 키, id 로 행을 특정하는 WHERE
     "dimension_categorical" : GROUP BY 축, 범주 WHERE 필터 ("상품별", "상태가 X인")
@@ -118,16 +118,13 @@ closure 의 definitions 는 이 컬럼과 이름으로 이어진 선언들, usag
 - codedict : [{value,label},...]. [코드값 라벨을 담는 법]을 따른다.
 - format : dimension_time 의 실제 저장 형식("YYYYMM" 등). 근거는 profile 의 실데이터다.
   못 확인했으면 null.
-- aggregation : measure 의 집계 특성. capability 가 measure 가 아니면 둘 다 비운다.
+- aggregation : measure 의 집계 특성. capability 가 measure 가 아니면 비운다.
     additive : "yes"(금액·건수 — 어느 차원으로 묶어도 합이 의미) / "semi"(잔액처럼 양이
       시점 스냅샷 — 같은 시점 안의 합만 의미) / "no"(금리·비율·단가 — 합 자체가 무의미) /
       null(근거 없음). 잔액 100만+200만=300만은 같은 날짜라면 맞는 총잔액이지만,
       금리 3%+5%=8% 는 어떤 조건에서도 무의미하다.
+      "semi" 로 정했다면 같은 시점 안에서만 성립한다는 조건을 review_note 에 적는다.
       근거 강도는 코퍼스 관찰 > 프로파일 분포 > 이름 순이다. 근거가 이름뿐이면 null 이 정직하다.
-    suggested : 이 컬럼에 **써도 되는** 집계 함수를 대문자로 — "SUM" "AVG" "MIN" "MAX" "COUNT".
-      additive 가 "yes" 면 SUM 을 포함하고, "semi" 면 SUM 을 포함하되 같은 시점 안에서만
-      성립한다는 조건을 review_note 에 적는다. "no" 면 SUM 을 빼고 평균·최대·최소를 담는다
-      — 합만 무의미한 것이지 다른 집계는 유효하다. additive 가 null 이면 비운다.
 - confidence : 검수 우선순위의 기준. 채운 슬롯 전체를 종합해 하나로.
     HIGH   : 담은 모든 단정이 재료로 확인됨 · 매핑과 실데이터에 미해소 충돌 없음 ·
              alternatives 가 비어 있음 · 코드 그룹을 골랐다면 그 근거가 연결일 것
@@ -148,11 +145,11 @@ closure 의 definitions 는 이 컬럼과 이름으로 이어진 선언들, usag
 JSON 하나로 답한다. 마크다운·펜스 금지. 키 이름은 아래와 정확히 같게 쓴다.
 문장 안에서 슬롯 값을 인용할 때 따옴표를 쓰지 않는다 — JSON 문자열이 그 자리에서 닫힌다. 필요하면 따옴표 없이 적는다.
 
-{"description":"...","capability":{"primary":"measure","alternatives":[]},"codedict":[],"format":null,"aggregation":{"additive":"yes","suggested":["SUM","AVG","MIN","MAX"]},"confidence":"HIGH","review_note":"","needs_review":false,"thinking":"..."}
+{"description":"...","capability":{"primary":"measure","alternatives":[]},"codedict":[],"format":null,"aggregation":{"additive":"yes"},"confidence":"HIGH","review_note":"","needs_review":false,"thinking":"..."}
 
-{"description":"...","capability":{"primary":"dimension_categorical","alternatives":[]},"codedict":[{"value":"01","label":"원금균등상환"}],"format":null,"aggregation":{"additive":null,"suggested":[]},"confidence":"HIGH","review_note":"","needs_review":false,"thinking":"..."}
+{"description":"...","capability":{"primary":"dimension_categorical","alternatives":[]},"codedict":[{"value":"01","label":"원금균등상환"}],"format":null,"aggregation":{"additive":null},"confidence":"HIGH","review_note":"","needs_review":false,"thinking":"..."}
 
-{"description":"...","capability":{"primary":"dimension_categorical","alternatives":[]},"codedict":[],"format":null,"aggregation":{"additive":null,"suggested":[]},"confidence":"MEDIUM","review_note":"코드값 01~04의 의미를 정의한 곳이 재료에 없다. 채널 관리 담당자에게 각 값의 의미를 확인해야 한다.","needs_review":true,"thinking":"..."}
+{"description":"...","capability":{"primary":"dimension_categorical","alternatives":[]},"codedict":[],"format":null,"aggregation":{"additive":null},"confidence":"MEDIUM","review_note":"코드값 01~04의 의미를 정의한 곳이 재료에 없다. 채널 관리 담당자에게 각 값의 의미를 확인해야 한다.","needs_review":true,"thinking":"..."}
 
 thinking 은 판단의 요약이다: 무엇을 근거로 채웠고, 못 채운 것은 무엇이 없어서인지 한두 문장.`;
 

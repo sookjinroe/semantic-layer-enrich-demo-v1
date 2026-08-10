@@ -205,10 +205,8 @@ function check(snap, store) {
       if (lk && lk.link === "codevalue_ids" && !cd.length)
         add("V9_코드값그룹_확정인데_codedict비움", cid, `group=${lk.group}`);
     }
-    // ③ 집계 함수 표기. 소비자가 문자열을 그대로 SQL 에 넣으므로 소문자는 못 쓴다.
-    for (const s of (a.aggregation || {}).suggested || [])
-      if (s !== String(s).toUpperCase())
-        add("W12_suggested_소문자", cid, `suggested=${JSON.stringify((a.aggregation || {}).suggested)}`);
+    // ③(W12_suggested_소문자) 는 뺐다 — suggested 슬롯을 폐기했다(2026-08-10).
+    //   additive 에서 유도되는 파생 필드였고, 소비 프롬프트는 additive 만 안내한다.
     // ④ 슬롯 키가 어긋난 채로 남은 경우. 파서가 정규화하므로 여기 걸리면 정규화 실패다.
     for (const k of Object.keys(a))
       if (!SLOT_KEYS.includes(k)) add("W13_슬롯키_오염", cid, `키="${k}"`);
